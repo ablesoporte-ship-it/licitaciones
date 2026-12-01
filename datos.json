@@ -160865,12 +160865,35 @@
       "creado": "2026-11-20T16:20:49.410Z"
     },
     {
-      "preadj_fecha": "",
-      "preadj_empate_ok": "",
-      "preadj_pref_ok": "",
-      "renglones_preadj": null,
-      "gestion_pre": "",
-      "gestion_pre_resultado": "",
+      "preadj_fecha": "2026-12-01",
+      "preadj_empate_ok": "No",
+      "preadj_pref_ok": "No",
+      "renglones_preadj": [
+        {
+          "reng": "2",
+          "desc": "Paquete de 100 bajalenguas adultos, marca ABLE (Industria argentina)",
+          "cant": 3000,
+          "precio_able": 977,
+          "marca": "ABLE",
+          "resultado": "no_adj",
+          "precio_siguiente": 10.96,
+          "ganador_sig": "Propato Hnos. S.A.I.C.",
+          "motivo": "menor_precio"
+        },
+        {
+          "reng": "4",
+          "desc": "Camisolín no estéril, no hemorrepelente de 30 g, descartable, desde cuello hasta debajo de las rodillas, manga larga con tiras de ajuste en cuello y cintura, con puños de elástico, ajustables en muñeca, marca ArgentCare",
+          "cant": 2000,
+          "precio_able": 650,
+          "marca": "ArgentCare",
+          "resultado": "adj",
+          "precio_siguiente": 752.2,
+          "ganador_sig": "Droguería Martorani S.A.",
+          "motivo": "menor_precio"
+        }
+      ],
+      "gestion_pre": "Acta ACTA-2026-42941946-GDEBA-HZGADRCSVMSALGP, preadjudicación PA 17/2026 SAMO aprobada. ABLE preadjudicada en R4 (camisolín, alternativa original 30 g/m²) por $1.300.000 (2.000 u × $650), por cumplir con los gramajes solicitados. R2 (bajalenguas) se preadjudica a Propato por mejor precio ($10,96 por 3.000 u = $32.880): era el precio por unidad que Propato cotizó; el hospital lo tomó como precio del renglón. R1 y R3 no son de ABLE (R1 fracasado/rechazado por precio excesivo; R3 a Propato).",
+      "gestion_pre_resultado": "Parcial: gana R4 ($1.300.000), pierde R2 (Propato)",
       "gestion_post": "",
       "gestion_post_resultado": "",
       "adj_recibida": false,
@@ -161069,7 +161092,7 @@
       "mayor": "No",
       "zona": "Zona Sur",
       "agente": "Noe",
-      "etapa": "Comparativa",
+      "etapa": "Pre-adjudicación",
       "empate": "No",
       "pref": "No",
       "obs": "Precios tal cual figuran en cada oferta; Propato indica precios C/IVA y el resto no discrimina IVA (el pliego pide precio neto con impuestos incluidos). Se cruzó contra el Anexo III del pliego. Solo se incluyen R2 y R4, los renglones donde ABLE cotiza. R1 y R3 no se comparan. Bhaurac cotiza solo R4. R4: el pliego pide gramaje 30 g/m², tela TNT SMS y puño ajustado. La base de ABLE ($650) es de 30 g, no hemorrepelente, y no declara SMS; la ALT 2 ($795, SMS 30 g) es la que cumple. La ALT 1 es de 20 g y no cumple el gramaje. R4: Martorani (obj) cotiza SMS de 22 g ($752,20) contra los 30 g que pide el pliego. Queda por debajo de la ALT 2 de ABLE ($795) y por encima de la base ($650). R4: Bhaurac cotiza $983 y Propato $1.544,53 (ambos Dimex, 30 g). Ninguno declara origen. R2: el renglón es caja de 100 bajalenguas. Martorani cotiza $995,90 (Aurinco), +1,9% sobre ABLE. Propato (obj) cotiza $10,96 con total de $32.880 por 3.000 cajas, que es precio por unidad: si el hospital lo toma como precio del renglón, Propato queda más barato. Conviene revisarlo en el acta. Ningún oferente declara origen del producto: no se aplica preferencia nacional ni empate por origen (art. 9.4). Ninguno de los renglones queda dentro del 2% a favor de otro oferente. Pliego: renglones sin muestra; mantenimiento de oferta 30 días; entrega a pedido en Farmacia (8 a 14 hs); pago a 10 días hábiles; vigencia mínima de 6 meses; el art. 1 dice sin opción de prórroga ni ampliación. Presupuesto estimado $5.007.380. Monto base ABLE $4.231.000 (R2 + R4 base); el total de $6.891.000 de su Excel suma también las dos ALT.",
