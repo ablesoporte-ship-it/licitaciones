@@ -166726,47 +166726,6 @@
       "gestion_manual_nota": "",
       "ampliaciones": [],
       "tabla": null,
-      "id": 481,
-      "entidad": "Htal E. en Oncologia de Lanus",
-      "nro": "PA 3",
-      "tipo": "Procedimiento Abreviado",
-      "fecha": "2026-12-01",
-      "monto": 2504246,
-      "mayor": "No",
-      "zona": "Zona Sur",
-      "agente": "Noe",
-      "etapa": "Pendiente",
-      "empate": "",
-      "pref": "",
-      "obs": "",
-      "creado": "2026-11-26T11:57:09.594Z"
-    },
-    {
-      "preadj_fecha": "",
-      "preadj_empate_ok": "",
-      "preadj_pref_ok": "",
-      "renglones_preadj": null,
-      "gestion_pre": "",
-      "gestion_pre_resultado": "",
-      "gestion_post": "",
-      "gestion_post_resultado": "",
-      "adj_recibida": false,
-      "adj_fecha": "",
-      "adj_monto_able": 0,
-      "adj_resumen": "",
-      "adj_alertas": "",
-      "adj_tiene_alerta": false,
-      "oc": "Pendiente",
-      "oc_fecha": "",
-      "oc_alertas": "",
-      "adelanto": false,
-      "adelanto_monto": 0,
-      "adelanto_total_preadj": 0,
-      "adelanto_obs": "",
-      "gestion_manual": false,
-      "gestion_manual_nota": "",
-      "ampliaciones": [],
-      "tabla": null,
       "id": 482,
       "entidad": "PAMI UGL X Lanus",
       "nro": "CA 2765",
@@ -170614,6 +170573,31 @@
       "creado": "2026-11-30T19:48:06.233Z"
     },
     {
+      "preadj_fecha": "",
+      "preadj_empate_ok": "",
+      "preadj_pref_ok": "",
+      "renglones_preadj": null,
+      "gestion_pre": "",
+      "gestion_pre_resultado": "",
+      "gestion_post": "",
+      "gestion_post_resultado": "",
+      "adj_recibida": false,
+      "adj_fecha": "",
+      "adj_monto_able": 0,
+      "adj_resumen": "",
+      "adj_alertas": "",
+      "adj_tiene_alerta": false,
+      "oc": "Pendiente",
+      "oc_fecha": "",
+      "oc_alertas": "",
+      "adelanto": false,
+      "adelanto_monto": 0,
+      "adelanto_total_preadj": 0,
+      "adelanto_obs": "",
+      "gestion_manual": false,
+      "gestion_manual_nota": "",
+      "ampliaciones": [],
+      "tabla": null,
       "id": 507,
       "entidad": "Htal Ntra Sra de Pilar",
       "nro": "PA 25",
@@ -170627,6 +170611,153 @@
       "empate": "",
       "pref": "",
       "obs": "",
+      "creado": "2026-11-30T20:58:09.986Z"
+    },
+    {
+      "id": 508,
+      "entidad": "Htal Especializado en Oncologia de Lanus",
+      "nro": "PA 3",
+      "tipo": "Procedimiento Abreviado",
+      "fecha": "2026-12-01",
+      "monto": 2504250,
+      "mayor": "No",
+      "zona": "Zona Oeste",
+      "agente": "Gonzalo",
+      "etapa": "Comparativa",
+      "empate": "No",
+      "pref": "No",
+      "obs": "Precios tal cual de cada planilla: Martorani (\"neto-neto\"), Dealer Médica y Euro Swiss no discriminan IVA; ABLE sin discriminar. A confirmar. Cruce contra Anexo III realizado. R51: Martorani PEMED $699,90 es +19,3% más barato que ABLE: sin empate ni preferencia nacional. Cotiza SMS 22gr y puños elastizados sin aclarar algodón (pliego: puños de algodón elastizados), obs. ABLE base lleva puños de elástico (pliego pide algodón); la ALT 1 con puños de algodón cumple. R51 pide muestra. ABLE solo cotiza R51. Monto base $2.504.250 (sin ALT); total con ALT $9.229.500.",
+      "tabla": {
+        "oferentes": [
+          "ABLE S.A.",
+          "Dealer Médica S.R.L.",
+          "Euro Swiss S.A.",
+          "Droguería Martorani S.A."
+        ],
+        "renglones": [
+          {
+            "reng": "51",
+            "cant": 3000,
+            "desc": "Camisolín no estéril, hemorrepelente tela SMS de 30Grs., descartable, desde cuello hasta debajo de las rodillas, manga larga- c/tiras de ajuste en cuello y cintura, con puños de elástico, ajustables en muñeca - marca ArgentCare",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 834.75,
+                "marca": "ArgentCare",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Dealer Médica S.R.L.",
+                "precio": 1713.36,
+                "marca": "MCLOTHIER 30g",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss S.A.",
+                "precio": 1958.34,
+                "marca": "KRATEC 45g",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Droguería Martorani S.A.",
+                "precio": 699.9,
+                "marca": "PEMED SMS 22gr obs. puños elastizados s/algodón",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "51 ALT 1",
+            "cant": 3000,
+            "desc": "Camisolín no estéril, hemorrepelente tela SMS de 30Grs., descartable, desde cuello hasta debajo de las rodillas, manga larga- c/tiras de ajuste en cuello y cintura, con puños de algodón, ajustables en muñeca - marca ArgentCare",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 897.75,
+                "marca": "ArgentCare",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Dealer Médica S.R.L.",
+                "precio": null,
+                "marca": null,
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss S.A.",
+                "precio": null,
+                "marca": null,
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Droguería Martorani S.A.",
+                "precio": null,
+                "marca": null,
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "51 ALT 2",
+            "cant": 3000,
+            "desc": "Camisolin no esteril, hemorrepelente tela SMS de 45Grs., descartable, desde cuello hasta debajo de las rodillas, manga larga- c/tiras de ajuste en cuello y cintura, con puños de algodón, ajustables en muñeca - marca ArgentCare",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 1344,
+                "marca": "ArgentCare",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Dealer Médica S.R.L.",
+                "precio": null,
+                "marca": null,
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss S.A.",
+                "precio": null,
+                "marca": null,
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Droguería Martorani S.A.",
+                "precio": null,
+                "marca": null,
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          }
+        ],
+        "notas": "Precios tal cual de cada planilla: Martorani (\"neto-neto\"), Dealer Médica y Euro Swiss no discriminan IVA; ABLE sin discriminar. A confirmar. Cruce contra Anexo III realizado. R51: Martorani PEMED $699,90 es +19,3% más barato que ABLE: sin empate ni preferencia nacional. Cotiza SMS 22gr y puños elastizados sin aclarar algodón (pliego: puños de algodón elastizados), obs. ABLE base lleva puños de elástico (pliego pide algodón); la ALT 1 con puños de algodón cumple. R51 pide muestra. ABLE solo cotiza R51. Monto base $2.504.250 (sin ALT); total con ALT $9.229.500."
+      },
       "preadj_fecha": "",
       "preadj_empate_ok": "",
       "preadj_pref_ok": "",
@@ -170643,7 +170774,7 @@
       "oc": "Pendiente",
       "oc_fecha": "",
       "oc_alertas": "",
-      "creado": "2026-11-30T20:58:09.986Z",
+      "creado": "2026-12-01T13:32:54.090Z",
       "gestion_manual": false,
       "gestion_manual_nota": "",
       "adelanto": false,
@@ -170653,5 +170784,5 @@
       "ampliaciones": []
     }
   ],
-  "nextId": 508
+  "nextId": 509
 }
