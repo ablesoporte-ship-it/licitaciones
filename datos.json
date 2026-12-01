@@ -169023,31 +169023,6 @@
       "creado": "2026-11-30T14:33:40.080Z"
     },
     {
-      "preadj_fecha": "",
-      "preadj_empate_ok": "",
-      "preadj_pref_ok": "",
-      "renglones_preadj": null,
-      "gestion_pre": "",
-      "gestion_pre_resultado": "",
-      "gestion_post": "",
-      "gestion_post_resultado": "",
-      "adj_recibida": false,
-      "adj_fecha": "",
-      "adj_monto_able": 0,
-      "adj_resumen": "",
-      "adj_alertas": "",
-      "adj_tiene_alerta": false,
-      "oc": "Pendiente",
-      "oc_fecha": "",
-      "oc_alertas": "",
-      "adelanto": false,
-      "adelanto_monto": 0,
-      "adelanto_total_preadj": 0,
-      "adelanto_obs": "",
-      "gestion_manual": false,
-      "gestion_manual_nota": "",
-      "ampliaciones": [],
-      "tabla": null,
       "id": 503,
       "entidad": "Htal Cetrangolo",
       "nro": "PA 19",
@@ -169055,13 +169030,432 @@
       "fecha": "2026-12-01",
       "monto": 10024290,
       "mayor": "Sí",
-      "zona": "Zona Norte",
-      "agente": "Diego",
-      "etapa": "Pendiente",
+      "zona": "Zona Oeste",
+      "agente": "Gonzalo",
+      "etapa": "Comparativa",
       "empate": "",
-      "pref": "",
-      "obs": "",
-      "creado": "2026-11-30T14:33:40.235Z"
+      "pref": "No",
+      "obs": "Precios tal cual de cada planilla: ningún oferente discrimina IVA (Healthy Lab, Euro Swiss, Poggi, Farmatec); ABLE sin discriminar. A confirmar. Cruce contra Anexo III realizado. R66: empate técnico con Euro Swiss (+1,8%), que ofrece el mismo producto de Suturas Argentinas. R86 y R89: Healthy Lab (origen nacional) queda +7,2% y +6,2% por debajo de ABLE: no hay preferencia nacional. R98: Euro Swiss (FEMMTO) +30,4% sobre ABLE. R86: el pliego pide puños de algodón elastizados; la base de ABLE lleva puños de elástico y la ALT 1 (puños de algodón, $895) es la que cumple. R89: el pliego pide TNT SMS de 30 g/m²; la base de ABLE es tela SP y la ALT 1 (SMS, $850) es la que cumple. Healthy Lab R89 no declara SMS ni gramaje; Euro Swiss R89 es SP 30gr (obs.). Farmatec: en el PDF solo está una página de su planilla (hasta R76, cortada a la izquierda), por eso solo se carga su R66; R29, R86, R89 y R98 pueden estar en páginas faltantes. Cotizan R29/R66/R86/R89/R98: ABLE, Healthy Lab, Euro Swiss y Poggi (solo R98). Papelera, Liberty, Unic, Gavamax y Biofórum no cotizan renglones de ABLE. Monto base ABLE $10.024.290 (igual al stub); total con ALT $22.457.290.",
+      "tabla": {
+        "oferentes": [
+          "ABLE S.A.",
+          "Live in BA S.A. (Healthy Lab)",
+          "Euro Swiss S.A.",
+          "Poggi Raúl Jorge León",
+          "Droguería Farmatec S.A."
+        ],
+        "renglones": [
+          {
+            "reng": "29",
+            "cant": 1500,
+            "desc": "Cofia descartable elastizada, marca ArgentCare",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 32.5,
+                "marca": "ArgentCare",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Live in BA S.A. (Healthy Lab)",
+                "precio": 40.52,
+                "marca": "HEALTHY LAB (nacional)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss S.A.",
+                "precio": 38,
+                "marca": "EUROMIX 15gr",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Poggi Raúl Jorge León",
+                "precio": null,
+                "marca": null,
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Droguería Farmatec S.A.",
+                "precio": null,
+                "marca": null,
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "66",
+            "cant": 30,
+            "desc": "Bajalenguas adultos por 100 unidades - Marca ABLE (Industria argentina)",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 1018,
+                "marca": "ABLE",
+                "bg_precio": "amarillo",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Live in BA S.A. (Healthy Lab)",
+                "precio": null,
+                "marca": null,
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss S.A.",
+                "precio": 1000,
+                "marca": "SUTURAS ARGENTINAS (ABLE)",
+                "bg_precio": "amarillo",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Poggi Raúl Jorge León",
+                "precio": null,
+                "marca": null,
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Droguería Farmatec S.A.",
+                "precio": 1152,
+                "marca": "SEDEME/CLERICOT/LISFAR",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "86",
+            "cant": 1200,
+            "desc": "Camisolin no estéril, hemorrepelente tela SMS de 30Grs., descartable, desde cuello hasta debajo de las rodillas, manga larga- c/tiras de ajuste en cuello y cintura, con puños de elástico, ajustables en muñeca - marca ArgentCare",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 850,
+                "marca": "ArgentCare",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Live in BA S.A. (Healthy Lab)",
+                "precio": 793.25,
+                "marca": "HEALTHY LAB (nacional)",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss S.A.",
+                "precio": 1352.35,
+                "marca": "KRATEC SMS 30gr",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Poggi Raúl Jorge León",
+                "precio": null,
+                "marca": null,
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Droguería Farmatec S.A.",
+                "precio": null,
+                "marca": null,
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "86 ALT 1",
+            "cant": 1200,
+            "desc": "Camisolin no estéril, hemorrepelente tela SMS de 30Grs., descartable, desde cuello hasta debajo de las rodillas, manga larga- c/tiras de ajuste en cuello y cintura, con puños de algodón, ajustables en muñeca - marca ArgentCare",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 895,
+                "marca": "ArgentCare",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Live in BA S.A. (Healthy Lab)",
+                "precio": null,
+                "marca": null,
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss S.A.",
+                "precio": null,
+                "marca": null,
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Poggi Raúl Jorge León",
+                "precio": null,
+                "marca": null,
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Droguería Farmatec S.A.",
+                "precio": null,
+                "marca": null,
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "86 ALT 2",
+            "cant": 1200,
+            "desc": "Camisolin no esteril, hemorrepelente tela SMS de 45Grs., descartable, desde cuello hasta debajo de las rodillas, manga larga- c/tiras de ajuste en cuello y cintura, con puños de algodón, ajustables en muñeca - marca ArgentCare",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 1320,
+                "marca": "ArgentCare",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Live in BA S.A. (Healthy Lab)",
+                "precio": null,
+                "marca": null,
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss S.A.",
+                "precio": null,
+                "marca": null,
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Poggi Raúl Jorge León",
+                "precio": null,
+                "marca": null,
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Droguería Farmatec S.A.",
+                "precio": null,
+                "marca": null,
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "89",
+            "cant": 11500,
+            "desc": "Camisolin no estéril, no hemorrepelente tela SP de 30Grs., descartable, desde cuello hasta debajo de las rodillas, manga larga- c/tiras de ajuste en cuello y cintura, con puños de elástico, ajustables en muñeca - marca ArgentCare",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 690,
+                "marca": "ArgentCare",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Live in BA S.A. (Healthy Lab)",
+                "precio": 649.98,
+                "marca": "HEALTHY LAB (nacional) obs. no declara SMS ni gramaje",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss S.A.",
+                "precio": 884.23,
+                "marca": "KRATEC SP 30gr",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Poggi Raúl Jorge León",
+                "precio": null,
+                "marca": null,
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Droguería Farmatec S.A.",
+                "precio": null,
+                "marca": null,
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "89 ALT 1",
+            "cant": 11500,
+            "desc": "Camisolin no estéril, hemorrepelente tela SMS de 30Grs., descartable, desde cuello hasta debajo de las rodillas, manga larga- c/tiras de ajuste en cuello y cintura, con puños de elástico, ajustables en muñeca - marca ArgentCare",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 850,
+                "marca": "ArgentCare",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Live in BA S.A. (Healthy Lab)",
+                "precio": null,
+                "marca": null,
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss S.A.",
+                "precio": null,
+                "marca": null,
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Poggi Raúl Jorge León",
+                "precio": null,
+                "marca": null,
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Droguería Farmatec S.A.",
+                "precio": null,
+                "marca": null,
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "98",
+            "cant": 3000,
+            "desc": "Tiras reactivas para la medición de glucosa en sangre con equipos bonificados Marca On Call Plus",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 330,
+                "marca": "On Call Plus",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Live in BA S.A. (Healthy Lab)",
+                "precio": null,
+                "marca": null,
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss S.A.",
+                "precio": 253,
+                "marca": "FEMMTO",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Poggi Raúl Jorge León",
+                "precio": 499,
+                "marca": "POGGI",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Droguería Farmatec S.A.",
+                "precio": null,
+                "marca": null,
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          }
+        ],
+        "notas": "Precios tal cual de cada planilla: ningún oferente discrimina IVA (Healthy Lab, Euro Swiss, Poggi, Farmatec); ABLE sin discriminar. A confirmar. Cruce contra Anexo III realizado. R66: empate técnico con Euro Swiss (+1,8%), que ofrece el mismo producto de Suturas Argentinas. R86 y R89: Healthy Lab (origen nacional) queda +7,2% y +6,2% por debajo de ABLE: no hay preferencia nacional. R98: Euro Swiss (FEMMTO) +30,4% sobre ABLE. R86: el pliego pide puños de algodón elastizados; la base de ABLE lleva puños de elástico y la ALT 1 (puños de algodón, $895) es la que cumple. R89: el pliego pide TNT SMS de 30 g/m²; la base de ABLE es tela SP y la ALT 1 (SMS, $850) es la que cumple. Healthy Lab R89 no declara SMS ni gramaje; Euro Swiss R89 es SP 30gr (obs.). Farmatec: en el PDF solo está una página de su planilla (hasta R76, cortada a la izquierda), por eso solo se carga su R66; R29, R86, R89 y R98 pueden estar en páginas faltantes. Cotizan R29/R66/R86/R89/R98: ABLE, Healthy Lab, Euro Swiss y Poggi (solo R98). Papelera, Liberty, Unic, Gavamax y Biofórum no cotizan renglones de ABLE. Monto base ABLE $10.024.290 (igual al stub); total con ALT $22.457.290."
+      },
+      "preadj_fecha": "",
+      "preadj_empate_ok": "",
+      "preadj_pref_ok": "",
+      "gestion_pre": "",
+      "gestion_pre_resultado": "",
+      "adj_recibida": false,
+      "adj_fecha": "",
+      "adj_monto_able": 0,
+      "adj_resumen": "",
+      "adj_alertas": "",
+      "adj_tiene_alerta": false,
+      "gestion_post": "",
+      "gestion_post_resultado": "",
+      "oc": "Pendiente",
+      "oc_fecha": "",
+      "oc_alertas": "",
+      "creado": "2026-11-30T14:33:40.235Z",
+      "gestion_manual": false,
+      "gestion_manual_nota": "",
+      "adelanto": false,
+      "adelanto_monto": 0,
+      "adelanto_total_preadj": 0,
+      "adelanto_obs": "",
+      "ampliaciones": []
     },
     {
       "preadj_fecha": "",
