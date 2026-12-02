@@ -150120,23 +150120,46 @@
       "creado": "2026-11-02T14:18:13.470Z"
     },
     {
-      "preadj_fecha": "",
-      "preadj_empate_ok": "",
-      "preadj_pref_ok": "",
-      "renglones_preadj": null,
-      "gestion_pre": "",
+      "preadj_fecha": "2026-11-18",
+      "preadj_empate_ok": "No",
+      "preadj_pref_ok": "No",
+      "renglones_preadj": [
+        {
+          "reng": "2",
+          "desc": "Bolsa de papel grado médico 140mm x 50mm x 330mm c/indicador químico calor húmedo - Marca ABLE (cód. BOX140X050X330)",
+          "cant": 10000,
+          "precio_able": 75.46,
+          "marca": "ABLE",
+          "resultado": "no_adj",
+          "precio_siguiente": 67.8,
+          "ganador_sig": "Laboratorios Igaltex S.R.L. (Sterilys)",
+          "motivo": "superado"
+        },
+        {
+          "reng": "5",
+          "desc": "Bolsa de papel grado médico 140mm x 50mm x 330mm c/indicador químico calor húmedo - Marca ABLE (cód. BOX140X050X330) - pliego pide 90x250x50 mm",
+          "cant": 6000,
+          "precio_able": 75.46,
+          "marca": "ABLE",
+          "resultado": "no_adj",
+          "precio_siguiente": 42.1,
+          "ganador_sig": "Sin adjudicatario - KIMS S.R.L. ($42,10) rechazado por precio excesivo",
+          "motivo": "fracasado - ABLE no preadjudicada (acta no indica motivo; medida cotizada distinta al pliego)"
+        }
+      ],
+      "gestion_pre": "Acta 18/11/2026 (Preadjudicación aprobada, Dispo-2026-527). ABLE no figura en aprobados ni en rechazados. R2: preadjudicado Igaltex (Sterilys) $67,80; ABLE $75,46 (+11,3%): fuera de empate técnico (2%) y de preferencia nacional (10%). R5: preadjudicación sin adjudicatario: KIMS rechazado por precio excesivo ($42,10) y ABLE no preadjudicada; el acta no da el motivo. ABLE cotizó en R5 bolsa 140x50x330 mm, el pliego pide 90x250x50 mm (posible medida no conforme). Total adjudicado a terceros $2.952.908,56 (KIMS $563.986,56 + Igaltex $2.388.922,00).",
       "gestion_pre_resultado": "",
       "gestion_post": "",
       "gestion_post_resultado": "",
       "adj_recibida": false,
-      "adj_fecha": "",
+      "adj_fecha": "2026-11-18",
       "adj_monto_able": 0,
-      "adj_resumen": "",
+      "adj_resumen": "ABLE no adjudicada. R2 a Laboratorios Igaltex S.R.L. ($67,80, Sterilys); R5 fracasado (KIMS rechazado por precio excesivo). Fecha tomada de la preadjudicación (18/11/2026).",
       "adj_alertas": "",
       "adj_tiene_alerta": false,
-      "oc": "Pendiente",
-      "oc_fecha": "",
-      "oc_alertas": "",
+      "oc": "No otorgada",
+      "oc_fecha": "2026-11-18",
+      "oc_alertas": "ABLE no adjudicada en R2 ni R5; no se emitió OC. Fecha tomada de la preadjudicación.",
       "adelanto": false,
       "adelanto_monto": 0,
       "adelanto_total_preadj": 0,
@@ -150154,11 +150177,35 @@
       "mayor": "No",
       "zona": "Zona Sur",
       "agente": "Noe",
-      "etapa": "Pendiente",
+      "etapa": "OC",
       "empate": "",
       "pref": "",
       "obs": "",
-      "creado": "2026-11-03T14:53:53.596Z"
+      "creado": "2026-11-03T14:53:53.596Z",
+      "renglones_adj": [
+        {
+          "reng": "2",
+          "desc": "Bolsa de papel grado médico 140mm x 50mm x 330mm c/indicador químico calor húmedo - Marca ABLE (cód. BOX140X050X330)",
+          "cant": 10000,
+          "precio_able": 75.46,
+          "marca": "ABLE",
+          "resultado": "no_adj",
+          "precio_siguiente": 67.8,
+          "ganador_sig": "Laboratorios Igaltex S.R.L. (Sterilys)",
+          "motivo": ""
+        },
+        {
+          "reng": "5",
+          "desc": "Bolsa de papel grado médico 140mm x 50mm x 330mm c/indicador químico calor húmedo - Marca ABLE (cód. BOX140X050X330) - pliego pide 90x250x50 mm",
+          "cant": 6000,
+          "precio_able": 75.46,
+          "marca": "ABLE",
+          "resultado": "no_adj",
+          "precio_siguiente": 42.1,
+          "ganador_sig": "Sin adjudicatario - KIMS S.R.L. ($42,10) rechazado por precio excesivo",
+          "motivo": ""
+        }
+      ]
     },
     {
       "preadj_fecha": "",
@@ -171336,45 +171383,245 @@
       "creado": "2026-11-30T17:04:55.127Z"
     },
     {
+      "id": 505,
+      "entidad": "Htal Gandulfo",
+      "nro": "PA 22",
+      "tipo": "Procedimiento Abreviado",
+      "fecha": "2026-12-02",
+      "monto": 327480,
+      "mayor": "No",
+      "zona": "Zona Sur",
+      "agente": "Noe",
+      "etapa": "Comparativa",
+      "empate": "No",
+      "pref": "No",
+      "obs": "Precios con IVA según cada planilla: Martorani es \"neto-neto\" y ABLE no discrimina IVA (a confirmar). Cruce contra Anexo III realizado; el pliego no pide muestras. ABLE gana los 6 renglones. Siguiente: Cirugía Argentina $1.210 (R1-R5, +52,2%) y $3.360 (R6); Martorani $1.348,10 y $2.448,80. Sin empate técnico ni preferencia nacional. R6: Martorani cotiza PGA violeta (pliego pide incoloro): (obj). R1: el pliego pide aguja 1/2 círculo; ABLE y Cirugía Argentina cotizan 3/8. Riesgo de observación para ambos. Monto $327.480 (acta). El stub dice $327.482.",
+      "tabla": {
+        "oferentes": [
+          "ABLE S.A.",
+          "Droguería Martorani S.A.",
+          "Cirugía Argentina S.A."
+        ],
+        "renglones": [
+          {
+            "reng": "1",
+            "cant": 36,
+            "desc": "Sutura de Nylon Monofilamento N° 3/0 con aguja, 3/8 circ., punta Rev. cort., hebra de 45cm - Marca Surgimax (Industria argentina)",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 795,
+                "marca": "Surgimax",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Droguería Martorani S.A.",
+                "precio": 1348.1,
+                "marca": "MERIL",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cirugía Argentina S.A.",
+                "precio": 1210,
+                "marca": "TAGUM (Origen: Perú) obs. aguja 3/8 (pliego 1/2 círc.)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "2",
+            "cant": 108,
+            "desc": "Sutura de Nylon Monofilamento N° 2/0 con aguja, 3/8 circ., punta Rev. cort., hebra de 45cm - Marca Surgimax (Industria argentina)",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 795,
+                "marca": "Surgimax",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Droguería Martorani S.A.",
+                "precio": 1348.1,
+                "marca": "MERIL",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cirugía Argentina S.A.",
+                "precio": 1210,
+                "marca": "TAGUM (Origen: Perú)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "3",
+            "cant": 108,
+            "desc": "Sutura de Nylon Monofilamento N° 3/0 con aguja de 60mm, recta, punta Rev. cort., hebra de 75cm - Marca Surgimax (Industria argentina)",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 795,
+                "marca": "Surgimax",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Droguería Martorani S.A.",
+                "precio": 1348.1,
+                "marca": "MERIL",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cirugía Argentina S.A.",
+                "precio": 1210,
+                "marca": "TAGUM (Origen: Perú)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "4",
+            "cant": 36,
+            "desc": "Sutura de Nylon Monofilamento N° 4/0 con aguja, 3/8 circ., punta Rev. cort., hebra de 45cm - Marca Surgimax (Industria argentina)",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 795,
+                "marca": "Surgimax",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Droguería Martorani S.A.",
+                "precio": 1348.1,
+                "marca": "MERIL",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cirugía Argentina S.A.",
+                "precio": 1210,
+                "marca": "TAGUM (Origen: Perú)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "5",
+            "cant": 72,
+            "desc": "Sutura de Nylon Monofilamento N° 2/0 con aguja, 3/8 circ., punta Rev. cort., hebra de 45cm - Marca Surgimax (Industria argentina)",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 795,
+                "marca": "Surgimax",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Droguería Martorani S.A.",
+                "precio": 1348.1,
+                "marca": "MERIL",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cirugía Argentina S.A.",
+                "precio": 1210,
+                "marca": "TAGUM (Origen: Perú)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "6",
+            "cant": 24,
+            "desc": "Sutura de Ácido Poliglicólico N° 3/0 con aguja de 30mm, 3/8 Circ., reverso cortante, hebra de 70cm - Marca Surgimax (Industria argentina)",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 1720,
+                "marca": "Surgimax",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Droguería Martorani S.A.",
+                "precio": 2448.8,
+                "marca": "MERIL (obj) violeta ≠ pliego (incoloro)",
+                "bg_precio": "obj",
+                "bg_marca": "",
+                "obj": true
+              },
+              {
+                "oferente": "Cirugía Argentina S.A.",
+                "precio": 3360,
+                "marca": "TAGUM (Origen: Perú)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          }
+        ],
+        "notas": "Precios con IVA según cada planilla: Martorani es \"neto-neto\" y ABLE no discrimina IVA (a confirmar). Cruce contra Anexo III realizado; el pliego no pide muestras. ABLE gana los 6 renglones. Siguiente: Cirugía Argentina $1.210 (R1-R5, +52,2%) y $3.360 (R6); Martorani $1.348,10 y $2.448,80. Sin empate técnico ni preferencia nacional. R6: Martorani cotiza PGA violeta (pliego pide incoloro): (obj). R1: el pliego pide aguja 1/2 círculo; ABLE y Cirugía Argentina cotizan 3/8. Riesgo de observación para ambos. Monto $327.480 (acta). El stub dice $327.482."
+      },
       "preadj_fecha": "",
       "preadj_empate_ok": "",
       "preadj_pref_ok": "",
-      "renglones_preadj": null,
       "gestion_pre": "",
       "gestion_pre_resultado": "",
-      "gestion_post": "",
-      "gestion_post_resultado": "",
       "adj_recibida": false,
       "adj_fecha": "",
       "adj_monto_able": 0,
       "adj_resumen": "",
       "adj_alertas": "",
       "adj_tiene_alerta": false,
+      "gestion_post": "",
+      "gestion_post_resultado": "",
       "oc": "Pendiente",
       "oc_fecha": "",
       "oc_alertas": "",
+      "creado": "2026-11-30T19:46:10.115Z",
+      "gestion_manual": false,
+      "gestion_manual_nota": "",
       "adelanto": false,
       "adelanto_monto": 0,
       "adelanto_total_preadj": 0,
       "adelanto_obs": "",
-      "gestion_manual": false,
-      "gestion_manual_nota": "",
-      "ampliaciones": [],
-      "tabla": null,
-      "id": 505,
-      "entidad": "Htal Gandulfo",
-      "nro": "PA 22",
-      "tipo": "Procedimiento Abreviado",
-      "fecha": "2026-12-02",
-      "monto": 327482,
-      "mayor": "No",
-      "zona": "Zona Sur",
-      "agente": "Noe",
-      "etapa": "Pendiente",
-      "empate": "",
-      "pref": "",
-      "obs": "",
-      "creado": "2026-11-30T19:46:10.115Z"
+      "ampliaciones": []
     },
     {
       "preadj_fecha": "",
