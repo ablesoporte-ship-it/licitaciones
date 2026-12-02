@@ -141357,23 +141357,68 @@
       "creado": "2026-10-22T11:20:23.286Z"
     },
     {
-      "preadj_fecha": "",
-      "preadj_empate_ok": "",
-      "preadj_pref_ok": "",
-      "renglones_preadj": null,
-      "gestion_pre": "",
-      "gestion_pre_resultado": "",
+      "preadj_fecha": "2026-11-02",
+      "preadj_empate_ok": "No",
+      "preadj_pref_ok": "No",
+      "renglones_preadj": [
+        {
+          "reng": "46",
+          "desc": "Camisolin no esteril, hemorrepelente tela SMS de 30Grs., descartable, desde cuello hasta debajo de las rodillas, manga larga- c/tiras de ajuste en cuello y cintura, con puños de algodón, ajustables en muñeca - marca ArgentCare",
+          "cant": 500,
+          "precio_able": 815,
+          "marca": "ArgentCare",
+          "resultado": "no_adj",
+          "precio_siguiente": 796,
+          "ganador_sig": "Live In BA S.A. (Healthy Lab)",
+          "motivo": "empate_tecnico"
+        },
+        {
+          "reng": "46 ALT 1",
+          "desc": "Camisolin no esteril, hemorrepelente tela SMS de 45Grs., descartable, desde cuello hasta debajo de las rodillas, manga larga- c/tiras de ajuste en cuello y cintura, con puños de algodón, ajustables en muñeca - marca ArgentCare",
+          "cant": 500,
+          "precio_able": 1322.5,
+          "marca": "ArgentCare",
+          "resultado": "no_adj",
+          "precio_siguiente": null,
+          "ganador_sig": null,
+          "motivo": "alternativa no preadjudicada"
+        },
+        {
+          "reng": "61",
+          "desc": "Bolsa de colostomía cerrada, 1 pieza con aro recortable de 15 a 70mm (contiene filtro) - Marca ABLE (Industria argentina)",
+          "cant": 420,
+          "precio_able": 1355,
+          "marca": "ABLE",
+          "resultado": "no_adj",
+          "precio_siguiente": 1239.68,
+          "ganador_sig": "Euro Swiss S.A.",
+          "motivo": "superado"
+        },
+        {
+          "reng": "78",
+          "desc": "Equipo de cirugía de tela SMS descartable, estéril que contiene 4 camisolines, 2 campos grandes, 2 campos medianos, 2 campos chicos, marca Ebano",
+          "cant": 75,
+          "precio_able": 26000,
+          "marca": "Ebano",
+          "resultado": "no_adj",
+          "precio_siguiente": 18300,
+          "ganador_sig": "Aupres S.R.L.",
+          "motivo": "menor_precio"
+        }
+      ],
+      "gestion_pre": "Dictamen aprobado 02/11/2026 (Hospital Evita, Lanús). ABLE no figura en aprobados ni en rechazados: no fue preadjudicada en R46, R61 ni R78. R46: empate técnico con Healthy Lab; el acta lo resuelve por desempate a favor de LIVE IN BA S.A. a $796 (en la comparativa cotizaba $811; ABLE $815). R61: preadjudicado Euro Swiss S.A. a $1.239,68 por oferta más baja; ABLE quedó +9,3% ($1.355) y el acta no aplica preferencia nacional (Euro Swiss figura como fabricante: EUROMIX, EURO SWISS S.A.). R78: Aupres S.R.L. $18.300 por menor precio (ABLE $26.000). Total general preadjudicado $39.284.262,82. Hay 3 días hábiles para observaciones.",
+      "gestion_pre_resultado": "ABLE no preadjudicada. R46 desempate a Live in BA ($796); R61 Euro Swiss ($1.239,68); R78 Aupres ($18.300).",
       "gestion_post": "",
       "gestion_post_resultado": "",
       "adj_recibida": false,
-      "adj_fecha": "",
+      "adj_fecha": "2026-11-02",
       "adj_monto_able": 0,
-      "adj_resumen": "",
+      "adj_resumen": "ABLE no adjudicada. R46 a Live in BA S.A. ($796, por desempate), R61 a Euro Swiss S.A. ($1.239,68) y R78 a Aupres S.R.L. ($18.300). Fecha tomada de la preadjudicación.",
       "adj_alertas": "",
       "adj_tiene_alerta": false,
-      "oc": "Pendiente",
-      "oc_fecha": "",
-      "oc_alertas": "",
+      "oc": "No otorgada",
+      "oc_fecha": "2026-11-02",
+      "oc_alertas": "ABLE no adjudicada en R46, R61 ni R78; no se emitió OC. Fecha tomada de la preadjudicación.",
       "adelanto": false,
       "adelanto_monto": 0,
       "adelanto_total_preadj": 0,
@@ -141759,11 +141804,57 @@
       "mayor": "No",
       "zona": "Zona Sur",
       "agente": "Noe",
-      "etapa": "Comparativa",
+      "etapa": "OC",
       "empate": "Si",
       "pref": "Si",
       "obs": "R46: empate técnico con Healthy Lab ($811, +0,5%). R61: preferencia nacional, Euro Swiss importada $1.239,68 (+9,3%). R78: gana Aupres $18.300 (+42%). Cruce pliego: texto ABLE R46 no menciona talle XL ni antiestática; R61 pliego pide bordes adhesivos. IVA: solo Max y Propato lo indican. Monto base ABLE $2.926.600 (sin ALT).",
-      "creado": "2026-10-22T11:20:23.363Z"
+      "creado": "2026-10-22T11:20:23.363Z",
+      "renglones_adj": [
+        {
+          "reng": "46",
+          "desc": "Camisolin no esteril, hemorrepelente tela SMS de 30Grs., descartable, desde cuello hasta debajo de las rodillas, manga larga- c/tiras de ajuste en cuello y cintura, con puños de algodón, ajustables en muñeca - marca ArgentCare",
+          "cant": 500,
+          "precio_able": 815,
+          "marca": "ArgentCare",
+          "resultado": "no_adj",
+          "precio_siguiente": 796,
+          "ganador_sig": "Live In BA S.A. (Healthy Lab)",
+          "motivo": ""
+        },
+        {
+          "reng": "46 ALT 1",
+          "desc": "Camisolin no esteril, hemorrepelente tela SMS de 45Grs., descartable, desde cuello hasta debajo de las rodillas, manga larga- c/tiras de ajuste en cuello y cintura, con puños de algodón, ajustables en muñeca - marca ArgentCare",
+          "cant": 500,
+          "precio_able": 1322.5,
+          "marca": "ArgentCare",
+          "resultado": "no_adj",
+          "precio_siguiente": null,
+          "ganador_sig": null,
+          "motivo": ""
+        },
+        {
+          "reng": "61",
+          "desc": "Bolsa de colostomía cerrada, 1 pieza con aro recortable de 15 a 70mm (contiene filtro) - Marca ABLE (Industria argentina)",
+          "cant": 420,
+          "precio_able": 1355,
+          "marca": "ABLE",
+          "resultado": "no_adj",
+          "precio_siguiente": 1239.68,
+          "ganador_sig": "Euro Swiss S.A.",
+          "motivo": ""
+        },
+        {
+          "reng": "78",
+          "desc": "Equipo de cirugía de tela SMS descartable, estéril que contiene 4 camisolines, 2 campos grandes, 2 campos medianos, 2 campos chicos, marca Ebano",
+          "cant": 75,
+          "precio_able": 26000,
+          "marca": "Ebano",
+          "resultado": "no_adj",
+          "precio_siguiente": 18300,
+          "ganador_sig": "Aupres S.R.L.",
+          "motivo": ""
+        }
+      ]
     },
     {
       "preadj_fecha": "2026-11-13",
@@ -151453,47 +151544,6 @@
       "gestion_manual": false,
       "gestion_manual_nota": "",
       "ampliaciones": [],
-      "tabla": null,
-      "id": 414,
-      "entidad": "Mun. Vicente Lopez",
-      "nro": "LP 68",
-      "tipo": "Privada",
-      "fecha": "2026-12-02",
-      "monto": 2979364,
-      "mayor": "No",
-      "zona": "Zona Norte",
-      "agente": "Diego",
-      "etapa": "Pendiente",
-      "empate": "",
-      "pref": "",
-      "obs": "",
-      "creado": "2026-11-12T15:14:37.695Z"
-    },
-    {
-      "preadj_fecha": "",
-      "preadj_empate_ok": "",
-      "preadj_pref_ok": "",
-      "renglones_preadj": null,
-      "gestion_pre": "",
-      "gestion_pre_resultado": "",
-      "gestion_post": "",
-      "gestion_post_resultado": "",
-      "adj_recibida": false,
-      "adj_fecha": "",
-      "adj_monto_able": 0,
-      "adj_resumen": "",
-      "adj_alertas": "",
-      "adj_tiene_alerta": false,
-      "oc": "Pendiente",
-      "oc_fecha": "",
-      "oc_alertas": "",
-      "adelanto": false,
-      "adelanto_monto": 0,
-      "adelanto_total_preadj": 0,
-      "adelanto_obs": "",
-      "gestion_manual": false,
-      "gestion_manual_nota": "",
-      "ampliaciones": [],
       "tabla": {
         "oferentes": [
           "ABLE S.A.",
@@ -154817,11 +154867,78 @@
       "creado": "2026-11-13T15:18:39.568Z"
     },
     {
-      "preadj_fecha": "",
-      "preadj_empate_ok": "",
-      "preadj_pref_ok": "",
-      "renglones_preadj": null,
-      "gestion_pre": "",
+      "preadj_fecha": "2026-11-24",
+      "preadj_empate_ok": "No",
+      "preadj_pref_ok": "No",
+      "renglones_preadj": [
+        {
+          "reng": "14",
+          "desc": "Cartucho con 6 clips de titanio - Tamaño mediano/grande Tipo LT300 - Marca ABLE (Industria argentina)",
+          "cant": 600,
+          "precio_able": 5350,
+          "marca": "ABLE",
+          "resultado": "no_adj",
+          "precio_siguiente": 6375,
+          "ganador_sig": "Synergya SRL",
+          "motivo": "asesoramiento_tecnico - el insumo de menor valor (ABLE) no cierra correctamente en el intraoperatorio con las clipadoras del hospital"
+        },
+        {
+          "reng": "19",
+          "desc": "Cartucho con 6 clips de titanio – Tamaño grande Tipo LT400 - Marca ABLE (Industria argentina)",
+          "cant": 100,
+          "precio_able": 6500,
+          "marca": "ABLE",
+          "resultado": "no_adj",
+          "precio_siguiente": 7280,
+          "ganador_sig": "Cirugía Argentina S.A.",
+          "motivo": "asesoramiento_tecnico - el insumo de menor valor (ABLE) no cierra correctamente en el intraoperatorio con las clipadoras del hospital"
+        },
+        {
+          "reng": "44",
+          "desc": "Camisolín no estéril, hemorrepelente tela SMS de 45 g, descartable, desde cuello hasta debajo de las rodillas, manga larga con tiras de ajuste en cuello y cintura, con puños de algodón ajustables en muñeca, marca ArgentCare",
+          "cant": 3600,
+          "precio_able": 1280,
+          "marca": "ArgentCare",
+          "resultado": "adj",
+          "precio_siguiente": null,
+          "ganador_sig": null,
+          "motivo": "menor_precio"
+        },
+        {
+          "reng": "47",
+          "desc": "Cofia descartable elastizada, marca ArgentCare",
+          "cant": 5000,
+          "precio_able": 29.5,
+          "marca": "ArgentCare",
+          "resultado": "adj",
+          "precio_siguiente": null,
+          "ganador_sig": null,
+          "motivo": "menor_precio"
+        },
+        {
+          "reng": "48",
+          "desc": "Cubrecalzado con elástico, descartable, no estéril, con tela no tejida, no deslizable y resistente a las rasgaduras, marca ArgentCare",
+          "cant": 5000,
+          "precio_able": 70.25,
+          "marca": "ArgentCare",
+          "resultado": "adj",
+          "precio_siguiente": null,
+          "ganador_sig": null,
+          "motivo": "menor_precio"
+        },
+        {
+          "reng": "48 ALT 1",
+          "desc": "Par de cubrecalzados con elástico, descartables, no estériles, con tela no tejida, no deslizables y resistentes a las rasgaduras, marca ArgentCare",
+          "cant": 5000,
+          "precio_able": 130,
+          "marca": "ArgentCare",
+          "resultado": "no_adj",
+          "precio_siguiente": null,
+          "ganador_sig": null,
+          "motivo": "alternativa no preadjudicada - se preadjudica la oferta base"
+        }
+      ],
+      "gestion_pre": "Dictamen aprobado (acta del 24/11/2026, Hospital Wilde). ABLE preadjudicada por menor precio en R44 ($1.280), R47 ($29,50) y R48 ($70,25): total $5.106.750. R14 y R19: ABLE tenía el menor precio ($5.350 y $6.500) pero se preadjudicó por asesoramiento técnico a Synergya ($6.375) y a Cirugía Argentina ($7.280): el acta dice que el insumo de menor valor no cierra bien en el intraoperatorio con las clipadoras del hospital. Posible observación dentro de los 3 días hábiles. La ALT de R48 (par, $130) no se preadjudica. Total general preadjudicado $42.715.326,80.",
       "gestion_pre_resultado": "",
       "gestion_post": "",
       "gestion_post_resultado": "",
@@ -154836,7 +154953,7 @@
       "oc_alertas": "",
       "adelanto": false,
       "adelanto_monto": 0,
-      "adelanto_total_preadj": 0,
+      "adelanto_total_preadj": 5106750,
       "adelanto_obs": "",
       "gestion_manual": false,
       "gestion_manual_nota": "",
@@ -155199,7 +155316,7 @@
       "mayor": "Sí",
       "zona": "Zona Sur",
       "agente": "Noe",
-      "etapa": "Comparativa",
+      "etapa": "Pre-adjudicación",
       "empate": "No",
       "pref": "No",
       "obs": "Precios tal cual figuran en cada oferta; Cirugía Argentina indica C/IVA y el resto no discrimina IVA (el pliego pide IVA incluido). Se cruzó contra el Anexo III del pliego. R14: ABLE $5.350; Synergya $6.375 (+19,2%), Cirugía Argentina $7.280, Aupres $9.276 y Sedesa $17.302,62. R19: ABLE $6.500; Cirugía Argentina (Kangji, China) $7.280 (+12,0%) y Sedesa $17.302,62. R44: ABLE $1.280; Aupres $1.944 (+51,9%). El pliego pide refuerzo en pechera y ni ABLE ni Aupres lo indican. R47: ABLE $29,50; Martorani $39,90 (+35,3%). Martorani repite la descripción del pliego sin detallar producto. R48: el pliego pide cintas ajustables y hemorrepelente; ABLE cotiza con elástico y no indica hemorrepelente. R48: Martorani cotiza por PAR ($143,30) y se compara con la ALT 1 de ABLE (par, $130; Martorani +10,2%). Monto base ABLE $8.966.750 (sin ALT); el total de $9.616.750 de su Excel incluye la ALT 1 de R48.",
@@ -173493,7 +173610,346 @@
       "adelanto_total_preadj": 0,
       "adelanto_obs": "",
       "ampliaciones": []
+    },
+    {
+      "id": 520,
+      "entidad": "Mun. Vicente Lopez",
+      "nro": "LP 68",
+      "tipo": "Publica",
+      "fecha": "2026-12-02",
+      "monto": 2979364,
+      "mayor": "No",
+      "zona": "Zona Norte",
+      "agente": "Diego",
+      "etapa": "Comparativa",
+      "empate": "No",
+      "pref": "No",
+      "obs": "Licitación municipal: sin empate técnico ni preferencia nacional. Precios tal cual figuran en las planillas; no discriminan IVA (a confirmar). Pliego cruzado (muestras de todos los renglones en 48 hs hábiles, ANMAT y vencimiento mín. 18 meses en la oferta). ABLE gana R20 ($5.885; sigue American Fiure $7.500), R25 ($1.205; sigue Cardiopack $1.488,30), R26 ($1.800; sigue B.Braun $7.333) y R27 ($1.800; sigue Cardiopack $3.175,04). R28: gana Cardiopack $5.417,17 vs ABLE $6.578 (+21,4%). R25 ALT 1: ABLE ofrece marca propia a $1.410. Paseo Liniers cotiza unidades distintas: R20 36 u (pliego 20) y R25 468 u (pliego 480). Medibel (solo R19 entre otros) no cotiza renglones de ABLE; no figura. Monto ABLE $2.979.364 (suma de renglones base, sin ALT).",
+      "tabla": {
+        "oferentes": [
+          "ABLE S.A.",
+          "Cardiopack Argentina S.A.",
+          "Paseo Liniers S.A.",
+          "American Fiure S.A.",
+          "Sedesa S.A."
+        ],
+        "renglones": [
+          {
+            "reng": "20",
+            "cant": 20,
+            "desc": "CLIPS MEDIUM 200 (BLANCO)",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 5885,
+                "marca": "ABLE",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack Argentina S.A.",
+                "precio": 11906.4,
+                "marca": "UNIMED",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Paseo Liniers S.A.",
+                "precio": 14849,
+                "marca": "Welfare (36 u)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "American Fiure S.A.",
+                "precio": 7500,
+                "marca": "WECK",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa S.A.",
+                "precio": 20930.58,
+                "marca": "J&J LIGACLIP LT200",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "25",
+            "cant": 480,
+            "desc": "POLIGLACTINA 910 RECUBIERTA CALIBRE 2/0 CON AGUJA 1/2 CÍRCULO DE 37 MM PUNTA AHUSADA HEBRA DE 70 CM",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 1205,
+                "marca": "SURGIMAX",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack Argentina S.A.",
+                "precio": 1488.3,
+                "marca": "SURGIKAL",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Paseo Liniers S.A.",
+                "precio": 4681,
+                "marca": "B.Braun (468 u)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "American Fiure S.A.",
+                "precio": null,
+                "marca": null,
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa S.A.",
+                "precio": 3822.93,
+                "marca": "J&J VICRYL PLUS VCP339H",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "25 ALT",
+            "cant": 480,
+            "desc": "POLIGLACTINA 910 RECUBIERTA CALIBRE 2/0 CON AGUJA 1/2 CÍRCULO DE 37 MM PUNTA AHUSADA HEBRA DE 70 CM (Alternativa 1)",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 1410,
+                "marca": "ABLE",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack Argentina S.A.",
+                "precio": null,
+                "marca": null,
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Paseo Liniers S.A.",
+                "precio": null,
+                "marca": null,
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "American Fiure S.A.",
+                "precio": null,
+                "marca": null,
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa S.A.",
+                "precio": null,
+                "marca": null,
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "26",
+            "cant": 72,
+            "desc": "POLIPROPILENO CALIBRE 4/0 CON DOBLE AGUJA 1/2 CÍRCULO PUNTA AHUSADA DE 22 MM HEBRA DE 90 CM",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 1800,
+                "marca": "SURGIMAX",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack Argentina S.A.",
+                "precio": null,
+                "marca": null,
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Paseo Liniers S.A.",
+                "precio": 7333,
+                "marca": "B.Braun",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "American Fiure S.A.",
+                "precio": null,
+                "marca": null,
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa S.A.",
+                "precio": 8015.04,
+                "marca": "J&J PROLENE 9521T",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "27",
+            "cant": 144,
+            "desc": "POLIPROPILENO CALIBRE 4/0 CON DOBLE AGUJA 1/2 CÍRCULO PUNTA AHUSADA DE 26 MM HEBRA DE 90 CM",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 1800,
+                "marca": "SURGIMAX",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack Argentina S.A.",
+                "precio": 3175.04,
+                "marca": "SURGIKAL",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Paseo Liniers S.A.",
+                "precio": 7333,
+                "marca": "B.Braun",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "American Fiure S.A.",
+                "precio": null,
+                "marca": null,
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa S.A.",
+                "precio": 8015.04,
+                "marca": "J&J PROLENE 8521T",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "28",
+            "cant": 288,
+            "desc": "POLIPROPILENO CALIBRE 7/0 CON DOBLE AGUJA 3/8 CÍRCULO PUNTA AHUSADA DE 9.3 MM HEBRA DE 75 CM",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 6578,
+                "marca": "ABLE",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack Argentina S.A.",
+                "precio": 5417.17,
+                "marca": "SURGIKAL",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Paseo Liniers S.A.",
+                "precio": 18975,
+                "marca": "B.Braun",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "American Fiure S.A.",
+                "precio": null,
+                "marca": null,
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa S.A.",
+                "precio": 14928.38,
+                "marca": "J&J PROLENE M8703T",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          }
+        ],
+        "notas": "Licitación municipal: sin empate técnico ni preferencia nacional. Precios tal cual figuran en las planillas; no discriminan IVA (a confirmar). Pliego cruzado (muestras de todos los renglones en 48 hs hábiles, ANMAT y vencimiento mín. 18 meses en la oferta). ABLE gana R20 ($5.885; sigue American Fiure $7.500), R25 ($1.205; sigue Cardiopack $1.488,30), R26 ($1.800; sigue B.Braun $7.333) y R27 ($1.800; sigue Cardiopack $3.175,04). R28: gana Cardiopack $5.417,17 vs ABLE $6.578 (+21,4%). R25 ALT 1: ABLE ofrece marca propia a $1.410. Paseo Liniers cotiza unidades distintas: R20 36 u (pliego 20) y R25 468 u (pliego 480). Medibel (solo R19 entre otros) no cotiza renglones de ABLE; no figura. Monto ABLE $2.979.364 (suma de renglones base, sin ALT)."
+      },
+      "preadj_fecha": "",
+      "preadj_empate_ok": "",
+      "preadj_pref_ok": "",
+      "gestion_pre": "",
+      "gestion_pre_resultado": "",
+      "adj_recibida": false,
+      "adj_fecha": "",
+      "adj_monto_able": 0,
+      "adj_resumen": "",
+      "adj_alertas": "",
+      "adj_tiene_alerta": false,
+      "gestion_post": "",
+      "gestion_post_resultado": "",
+      "oc": "Pendiente",
+      "oc_fecha": "",
+      "oc_alertas": "",
+      "creado": "2026-12-02T18:07:12.635Z",
+      "gestion_manual": false,
+      "gestion_manual_nota": "",
+      "adelanto": false,
+      "adelanto_monto": 0,
+      "adelanto_total_preadj": 0,
+      "adelanto_obs": "",
+      "ampliaciones": []
     }
   ],
-  "nextId": 520
+  "nextId": 521
 }
