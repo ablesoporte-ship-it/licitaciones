@@ -166,7 +166,7 @@ body.modo-lectura .modal-body select:disabled{
 .bg-verde{background:#d4efdf !important;color:#1e8449 !important}
 .bg-amarillo{background:#fef9e7 !important;color:#9a7c00 !important}
 .bg-naranja{background:#fde8d8 !important;color:#c0542a !important}
-.bg-rosado{background:#fde8d8 !important;color:#c0392b !important}
+.bg-rosado{background:#ffc7ce !important;color:#9c0006 !important}
 .sep-row td{background:#f8f8f8;height:5px;padding:0}
 .comp-note{margin-top:14px;padding:11px 14px;background:#fff8e1;border-left:4px solid #f39c12;font-size:12px;line-height:1.6;border-radius:0 4px 4px 0}
 
@@ -2342,8 +2342,12 @@ function buildCompHTML(t){
       <td style="padding:8px 10px;vertical-align:top;font-size:11.5px;line-height:1.5;border-bottom:1px solid #f0f0f0">${row.desc||''}</td>
       ${ofs.map(o=>{
         const c=cm[o]||{};
-        const bgP=c.bg_precio?`bg-${c.bg_precio}`:'';
-        const bgM=c.bg_marca?`bg-${c.bg_marca}`:''; // aplica verde/amarillo/naranja/rosado
+        // Objetado: puede venir como obj:true, "(obj)" en la marca o color "obj"
+        const esObj=!!c.obj||/\(obj/i.test(c.marca||'')||c.bg_precio==='obj'||c.bg_marca==='obj';
+        const colP=c.bg_precio==='obj'?'':c.bg_precio;
+        const colM=c.bg_marca==='obj'?'':c.bg_marca;
+        const bgP=colP?`bg-${colP}`:(esObj?'bg-rosado':'');
+        const bgM=esObj?'bg-rosado':(colM?`bg-${colM}`:''); // verde/amarillo/naranja/rosado
         return `<td class="comp-td" style="border-bottom:1px solid #f0f0f0">
           <div class="comp-price ${bgP}">${fmtP(c.precio)}</div>
           <div class="comp-marca ${bgM}">${c.marca||''}${c.obj?` <b style="color:#c0392b">(obj)</b>`:''}</div>
