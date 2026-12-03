@@ -155364,12 +155364,79 @@
       "creado": "2026-11-13T19:06:41.791Z"
     },
     {
-      "preadj_fecha": "",
+      "preadj_fecha": "2026-11-27",
       "preadj_empate_ok": "",
       "preadj_pref_ok": "",
-      "renglones_preadj": null,
-      "gestion_pre": "",
-      "gestion_pre_resultado": "",
+      "renglones_preadj": [
+        {
+          "reng": "3",
+          "desc": "Sutura de Nylon Monofilamento N° 3/0 con aguja de 60mm, recta, punta Rev. cort., hebra de 75cm",
+          "cant": 48,
+          "precio_able": 604,
+          "marca": "Surgimax",
+          "resultado": "no_adj",
+          "precio_siguiente": 1280,
+          "ganador_sig": "Medic Tools S.R.L. (rechazado: precio excesivo)",
+          "motivo": "asesoramiento_tecnico"
+        },
+        {
+          "reng": "5",
+          "desc": "Sutura de Ácido Poliglicólico N° 2/0 con aguja de 35mm, 1/2 Círc., punta Redonda, hebra de 70cm",
+          "cant": 48,
+          "precio_able": 1205,
+          "marca": "Surgimax",
+          "resultado": "no_adj",
+          "precio_siguiente": 3480,
+          "ganador_sig": "Medic Tools S.R.L.",
+          "motivo": "ajustarse_a_lo_solicitado"
+        },
+        {
+          "reng": "8",
+          "desc": "Sutura de Ácido Poliglicólico N° 1 con aguja de 35mm, 1/2 Círc., punta Redonda, hebra de 70cm",
+          "cant": 96,
+          "precio_able": 1250,
+          "marca": "Surgimax",
+          "resultado": "no_adj",
+          "precio_siguiente": 1219.68,
+          "ganador_sig": "Cardiopack Argentina S.A.",
+          "motivo": "menor_precio"
+        },
+        {
+          "reng": "10",
+          "desc": "Cartucho con 6 clips de titanio - Tamaño mediano Tipo LT200",
+          "cant": 20,
+          "precio_able": 5885,
+          "marca": "ABLE",
+          "resultado": "no_adj",
+          "precio_siguiente": 8580,
+          "ganador_sig": "Medic Tools S.R.L.",
+          "motivo": "ajustarse_a_lo_solicitado"
+        },
+        {
+          "reng": "11",
+          "desc": "Sutura de Nylon Monofilamento N° 2/0 con aguja de 60mm, recta, punta Rev. cort., hebra de 75cm",
+          "cant": 72,
+          "precio_able": 604,
+          "marca": "Surgimax",
+          "resultado": "no_adj",
+          "precio_siguiente": 609.84,
+          "ganador_sig": "Cardiopack Argentina S.A.",
+          "motivo": "asesoramiento_tecnico"
+        },
+        {
+          "reng": "14",
+          "desc": "Sutura de Polipropileno N° 6/0 con doble aguja de 12mm, 3/8 Círc. (2 Ag.), punta Redonda, hebra de 75cm",
+          "cant": 36,
+          "precio_able": 4000,
+          "marca": "Surgimax",
+          "resultado": "no_adj",
+          "precio_siguiente": 12187.26,
+          "ganador_sig": "Sedesa S.A.",
+          "motivo": "ajustarse_a_lo_solicitado"
+        }
+      ],
+      "gestion_pre": "Acta del 27/11/2026: ABLE sin renglones preadjudicados (monto cotizado $512.020). R3 y R11: se desestima Surgimax (agujas débiles, criterio técnico). R3 además quedó fracasado (Medic Tools rechazado por precio excesivo). R5: ABLE desestimada por cotizar sin triclosán. R10: desestimada por no cotizar clipadora en comodato (ABLE $5.885 contra Medic Tools $8.580). R14: desestimada por aguja de 12 mm (se pide 13 mm). R8: pierde por menor precio contra Cardiopack $1.219,68 (+2,5%); Cardiopack declara origen India (Surgikal) y el acta no aplica preferencia nacional: revisar posible impugnación. Se asume que el Oferente 2 del acta es ABLE.",
+      "gestion_pre_resultado": "Perdido",
       "gestion_post": "",
       "gestion_post_resultado": "",
       "adj_recibida": false,
@@ -155398,7 +155465,7 @@
       "mayor": "No",
       "zona": "Zona Sur",
       "agente": "Noe",
-      "etapa": "Pendiente",
+      "etapa": "Pre-adjudicación",
       "empate": "",
       "pref": "",
       "obs": "",
