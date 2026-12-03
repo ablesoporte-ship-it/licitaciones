@@ -166806,31 +166806,6 @@
       "creado": "2026-11-26T16:48:19.681Z"
     },
     {
-      "preadj_fecha": "",
-      "preadj_empate_ok": "",
-      "preadj_pref_ok": "",
-      "renglones_preadj": null,
-      "gestion_pre": "",
-      "gestion_pre_resultado": "",
-      "gestion_post": "",
-      "gestion_post_resultado": "",
-      "adj_recibida": false,
-      "adj_fecha": "",
-      "adj_monto_able": 0,
-      "adj_resumen": "",
-      "adj_alertas": "",
-      "adj_tiene_alerta": false,
-      "oc": "Pendiente",
-      "oc_fecha": "",
-      "oc_alertas": "",
-      "adelanto": false,
-      "adelanto_monto": 0,
-      "adelanto_total_preadj": 0,
-      "adelanto_obs": "",
-      "gestion_manual": false,
-      "gestion_manual_nota": "",
-      "ampliaciones": [],
-      "tabla": null,
       "id": 495,
       "entidad": "Htal Balestrini",
       "nro": "PA 277",
@@ -166840,10 +166815,82 @@
       "mayor": "No",
       "zona": "Zona Oeste",
       "agente": "Gonzalo",
-      "etapa": "Pendiente",
-      "empate": "",
-      "pref": "",
-      "obs": "",
+      "etapa": "Comparativa",
+      "empate": "No",
+      "pref": "No",
+      "obs": "Solo ABLE cotiza R7, R11 y R26: no hay precios de competidores para comparar (sin colores). Papelera E.P. cotiza solo R14 ($4.473, IVA exento) y Terragene R1, 12, 13, 15, 17 ALT, 22 ALT y 23; ninguno de esos renglones es de ABLE. Cruce contra Anexo III: ABLE cotiza la misma bolsa 140x50x330 en R7 y R11, pero el pliego pide R7 bolsa 90x250x50 y R11 bolsa 140x250x40-75. Riesgo de desestimación por no ajustarse a lo solicitado. R26 (pouch 300x200) coincide. Pliego: vencimiento mín. 12 meses, ANMAT y envases con leyenda PROHIBIDA SU VENTA. Muestras solo en R14; la oferta de ABLE lleva nota \"con muestras\". IVA no discriminado (a confirmar). Monto $2.760.440 (coincide con el stub).",
+      "tabla": {
+        "oferentes": [
+          "ABLE S.A."
+        ],
+        "renglones": [
+          {
+            "reng": "7",
+            "cant": 17000,
+            "desc": "Bolsa de papel grado médico de 140mm x50mm x330mm con indicador químico de calor húmedo, marca Able",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 75.46,
+                "marca": "Able",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "11",
+            "cant": 18000,
+            "desc": "Bolsa de papel grado médico de 140mm x50mm x330mm con indicador químico de calor húmedo, marca Able",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 75.46,
+                "marca": "Able",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "26",
+            "cant": 2,
+            "desc": "Bobina de pouch de papel de uso médico liso y lámina transparente de 300mm x200mts con indicador químico de calor húmedo + ETO, marca Able",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 59670,
+                "marca": "Able",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          }
+        ],
+        "notas": "Solo ABLE cotiza R7, R11 y R26: no hay precios de competidores para comparar (sin colores). Papelera E.P. cotiza solo R14 ($4.473, IVA exento) y Terragene R1, 12, 13, 15, 17 ALT, 22 ALT y 23; ninguno de esos renglones es de ABLE. Cruce contra Anexo III: ABLE cotiza la misma bolsa 140x50x330 en R7 y R11, pero el pliego pide R7 bolsa 90x250x50 y R11 bolsa 140x250x40-75. Riesgo de desestimación por no ajustarse a lo solicitado. R26 (pouch 300x200) coincide. Pliego: vencimiento mín. 12 meses, ANMAT y envases con leyenda PROHIBIDA SU VENTA. Muestras solo en R14; la oferta de ABLE lleva nota \"con muestras\". IVA no discriminado (a confirmar). Monto $2.760.440 (coincide con el stub)."
+      },
+      "preadj_fecha": "",
+      "preadj_empate_ok": "",
+      "preadj_pref_ok": "",
+      "gestion_pre": "",
+      "gestion_pre_resultado": "",
+      "adj_recibida": false,
+      "adj_fecha": "",
+      "adj_monto_able": 0,
+      "adj_resumen": "",
+      "adj_alertas": "",
+      "adj_tiene_alerta": false,
+      "gestion_post": "",
+      "gestion_post_resultado": "",
+      "oc": "Pendiente",
+      "oc_fecha": "",
+      "oc_alertas": "",
       "creado": "2026-11-26T18:25:16.441Z"
     },
     {
