@@ -137364,7 +137364,7 @@
     {
       "preadj_fecha": "2026-12-04",
       "preadj_empate_ok": "",
-      "preadj_pref_ok": "",
+      "preadj_pref_ok": "No",
       "renglones_preadj": [
         {
           "reng": "40",
@@ -137401,18 +137401,18 @@
         }
       ],
       "gestion_pre": "ABLE no preadjudicada. R40: Euro Swiss ($1.825) por mejor precio. R42: Euro Swiss ($1.251) por desempate. R43: desestimado por no ajustarse a lo solicitado. Observaciones: 3 días hábiles desde la notificación.",
-      "gestion_pre_resultado": "",
+      "gestion_pre_resultado": "Sin resultado",
       "gestion_post": "",
       "gestion_post_resultado": "",
       "adj_recibida": false,
-      "adj_fecha": "",
+      "adj_fecha": "2026-12-04",
       "adj_monto_able": 0,
-      "adj_resumen": "",
-      "adj_alertas": "",
+      "adj_resumen": "ABLE no resultó adjudicada: R40 perdido por menor precio ante Euro Swiss ($1.825 contra $1.870), R42 perdido por desempate ante Euro Swiss ($1.251 contra $1.355) y R43 desestimado por no ajustarse a lo solicitado.",
+      "adj_alertas": "R40 (+2,5%) y R42 (+8,3%): Euro Swiss figura como importado y el acta no aplica preferencia nacional (revisar observaciones). Fecha de adjudicación asumida igual a la del acta de preadjudicación (04/12/2026).",
       "adj_tiene_alerta": false,
-      "oc": "Pendiente",
-      "oc_fecha": "",
-      "oc_alertas": "",
+      "oc": "No otorgada",
+      "oc_fecha": "2026-12-04",
+      "oc_alertas": "ABLE no fue adjudicada en ningún renglón: no se emite orden de compra. Fecha asumida igual a la del acta de preadjudicación (04/12/2026).",
       "adelanto": false,
       "adelanto_monto": 0,
       "adelanto_total_preadj": 0,
@@ -137585,11 +137585,46 @@
       "mayor": "No",
       "zona": "Zona Oeste",
       "agente": "Gonzalo",
-      "etapa": "Pre-adjudicación",
+      "etapa": "OC",
       "empate": "No",
       "pref": "",
       "obs": "Reng.40 y 43: Euro Swiss $1.825 vs ABLE $1.870 (+2,5%); reng.42: Euro Swiss $1.251 vs ABLE $1.355 (+8,3%). Preferencia nacional (Euro Swiss importado): ABLE y Euro Swiss en naranja en los 3 renglones. Faltan hojas del presupuesto de Max Continental (solo pág. 1 de 2; cotiza reng.42) y de Euro Swiss/Martorani (primeras páginas). Reng.40 y 43 de Max sin datos. Monto base ABLE $2.528.500.",
-      "creado": "2026-10-20T20:12:52.976Z"
+      "creado": "2026-10-20T20:12:52.976Z",
+      "renglones_adj": [
+        {
+          "reng": "40",
+          "desc": "Bolsa de ileostomía con desagote, transparente, de 1 pieza con aro recortable de 15 a 70mm (contiene filtro) - Marca ABLE (Industria argentina)",
+          "cant": 550,
+          "precio_able": 1870,
+          "marca": "ABLE",
+          "resultado": "no_adj",
+          "precio_siguiente": 1825,
+          "ganador_sig": "Euro Swiss S.A.",
+          "motivo": "superado"
+        },
+        {
+          "reng": "42",
+          "desc": "Bolsa de colostomía cerrada, transparente, 1 pieza con aro recortable de 15 a 70mm (contiene filtro) - Marca ABLE (Industria argentina)",
+          "cant": 900,
+          "precio_able": 1355,
+          "marca": "ABLE",
+          "resultado": "no_adj",
+          "precio_siguiente": 1251,
+          "ganador_sig": "Euro Swiss S.A.",
+          "motivo": "empate_tecnico"
+        },
+        {
+          "reng": "43",
+          "desc": "Bolsa de ileostomía con desagote, transparente, de 1 pieza con aro recortable de 15 a 70mm (contiene filtro) - Marca ABLE (Industria argentina)",
+          "cant": 150,
+          "precio_able": 1870,
+          "marca": "ABLE",
+          "resultado": "no_adj",
+          "precio_siguiente": null,
+          "ganador_sig": "",
+          "motivo": "ajustarse_a_lo_solicitado"
+        }
+      ]
     },
     {
       "preadj_fecha": "",
@@ -170885,31 +170920,6 @@
       "creado": "2026-11-30T19:48:06.233Z"
     },
     {
-      "preadj_fecha": "",
-      "preadj_empate_ok": "",
-      "preadj_pref_ok": "",
-      "renglones_preadj": null,
-      "gestion_pre": "",
-      "gestion_pre_resultado": "",
-      "gestion_post": "",
-      "gestion_post_resultado": "",
-      "adj_recibida": false,
-      "adj_fecha": "",
-      "adj_monto_able": 0,
-      "adj_resumen": "",
-      "adj_alertas": "",
-      "adj_tiene_alerta": false,
-      "oc": "Pendiente",
-      "oc_fecha": "",
-      "oc_alertas": "",
-      "adelanto": false,
-      "adelanto_monto": 0,
-      "adelanto_total_preadj": 0,
-      "adelanto_obs": "",
-      "gestion_manual": false,
-      "gestion_manual_nota": "",
-      "ampliaciones": [],
-      "tabla": null,
       "id": 507,
       "entidad": "Htal Ntra Sra de Pilar",
       "nro": "PA 25",
@@ -170919,11 +170929,115 @@
       "mayor": "No",
       "zona": "Zona Norte",
       "agente": "Diego",
-      "etapa": "Pendiente",
-      "empate": "",
-      "pref": "",
-      "obs": "",
-      "creado": "2026-11-30T20:58:09.986Z"
+      "etapa": "Comparativa",
+      "empate": "No",
+      "pref": "No",
+      "obs": "Procedimiento Abreviado PBA. IVA no discriminado en ABLE ni Varadero (a confirmar). Cruce solo contra Anexo III. Pliego pide puños de algodón: la base de ABLE lleva elástico (ALT 1 y ALT 2 sí). Varadero no detalla hemorrepelente ni puños. Pliego exige muestra en R6: el acta solo registra certificado de muestra de Varadero.",
+      "tabla": {
+        "oferentes": [
+          "ABLE S.A.",
+          "Droguería Varadero S.A."
+        ],
+        "renglones": [
+          {
+            "reng": "6",
+            "cant": 600,
+            "desc": "Camisolin no esteril, hemorrepelente tela SMS de 30Grs., descartable, desde cuello hasta debajo de las rodillas, manga larga- c/tiras de ajuste en cuello y cintura, con puños de elástico, ajustables en muñeca - marca ArgentCare",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 850,
+                "marca": "ArgentCare",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Droguería Varadero S.A.",
+                "precio": 977.5,
+                "marca": "GROW/EBANO",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "6 ALT 1",
+            "cant": 600,
+            "desc": "Camisolin no esteril, hemorrepelente tela SMS de 30Grs., descartable, desde cuello hasta debajo de las rodillas, manga larga- c/tiras de ajuste en cuello y cintura, con puños de algodón, ajustables en muñeca - marca ArgentCare",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 893,
+                "marca": "ArgentCare",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Droguería Varadero S.A.",
+                "precio": null,
+                "marca": null,
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "6 ALT 2",
+            "cant": 600,
+            "desc": "Camisolin no esteril, hemorrepelente tela SMS de 45Grs., descartable, desde cuello hasta debajo de las rodillas, manga larga- c/tiras de ajuste en cuello y cintura, con puños de algodón, ajustables en muñeca - marca ArgentCare",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 1320,
+                "marca": "ArgentCare",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Droguería Varadero S.A.",
+                "precio": null,
+                "marca": null,
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          }
+        ],
+        "notas": "Procedimiento Abreviado PBA. IVA no discriminado en ABLE ni Varadero (a confirmar). Cruce solo contra Anexo III. Pliego pide puños de algodón: la base de ABLE lleva elástico (ALT 1 y ALT 2 sí). Varadero no detalla hemorrepelente ni puños. Pliego exige muestra en R6: el acta solo registra certificado de muestra de Varadero."
+      },
+      "preadj_fecha": "",
+      "preadj_empate_ok": "",
+      "preadj_pref_ok": "",
+      "gestion_pre": "",
+      "gestion_pre_resultado": "",
+      "adj_recibida": false,
+      "adj_fecha": "",
+      "adj_monto_able": 0,
+      "adj_resumen": "",
+      "adj_alertas": "",
+      "adj_tiene_alerta": false,
+      "gestion_post": "",
+      "gestion_post_resultado": "",
+      "oc": "Pendiente",
+      "oc_fecha": "",
+      "oc_alertas": "",
+      "creado": "2026-11-30T20:58:09.986Z",
+      "gestion_manual": false,
+      "gestion_manual_nota": "",
+      "adelanto": false,
+      "adelanto_monto": 0,
+      "adelanto_total_preadj": 0,
+      "adelanto_obs": "",
+      "ampliaciones": []
     },
     {
       "preadj_fecha": "",
@@ -181399,7 +181513,46 @@
       "adelanto_total_preadj": 0,
       "adelanto_obs": "",
       "ampliaciones": []
+    },
+    {
+      "id": 540,
+      "entidad": "Htal Gandulfo",
+      "nro": "PA 26",
+      "tipo": "Procedimiento Abreviado",
+      "fecha": "2026-12-03",
+      "monto": 20274800,
+      "mayor": "Sí",
+      "zona": "Zona Sur",
+      "agente": "Noe",
+      "etapa": "Pendiente",
+      "empate": "",
+      "pref": "",
+      "obs": "",
+      "preadj_fecha": "",
+      "preadj_empate_ok": "",
+      "preadj_pref_ok": "",
+      "gestion_pre": "",
+      "gestion_pre_resultado": "",
+      "adj_recibida": false,
+      "adj_fecha": "",
+      "adj_monto_able": 0,
+      "adj_resumen": "",
+      "adj_alertas": "",
+      "adj_tiene_alerta": false,
+      "gestion_post": "",
+      "gestion_post_resultado": "",
+      "oc": "Pendiente",
+      "oc_fecha": "",
+      "oc_alertas": "",
+      "creado": "2026-12-04T14:51:58.926Z",
+      "gestion_manual": false,
+      "gestion_manual_nota": "",
+      "adelanto": false,
+      "adelanto_monto": 0,
+      "adelanto_total_preadj": 0,
+      "adelanto_obs": "",
+      "ampliaciones": []
     }
   ],
-  "nextId": 540
+  "nextId": 541
 }
