@@ -137362,11 +137362,45 @@
       ]
     },
     {
-      "preadj_fecha": "",
+      "preadj_fecha": "2026-12-04",
       "preadj_empate_ok": "",
       "preadj_pref_ok": "",
-      "renglones_preadj": null,
-      "gestion_pre": "",
+      "renglones_preadj": [
+        {
+          "reng": "40",
+          "desc": "Bolsa de ileostomía con desagote, transparente, de 1 pieza con aro recortable de 15 a 70mm (contiene filtro) - Marca ABLE (Industria argentina)",
+          "cant": 550,
+          "precio_able": 1870,
+          "marca": "ABLE",
+          "resultado": "no_adj",
+          "precio_siguiente": 1825,
+          "ganador_sig": "Euro Swiss S.A.",
+          "motivo": "superado"
+        },
+        {
+          "reng": "42",
+          "desc": "Bolsa de colostomía cerrada, transparente, 1 pieza con aro recortable de 15 a 70mm (contiene filtro) - Marca ABLE (Industria argentina)",
+          "cant": 900,
+          "precio_able": 1355,
+          "marca": "ABLE",
+          "resultado": "no_adj",
+          "precio_siguiente": 1251,
+          "ganador_sig": "Euro Swiss S.A.",
+          "motivo": "empate_tecnico"
+        },
+        {
+          "reng": "43",
+          "desc": "Bolsa de ileostomía con desagote, transparente, de 1 pieza con aro recortable de 15 a 70mm (contiene filtro) - Marca ABLE (Industria argentina)",
+          "cant": 150,
+          "precio_able": 1870,
+          "marca": "ABLE",
+          "resultado": "no_adj",
+          "precio_siguiente": null,
+          "ganador_sig": "",
+          "motivo": "ajustarse_a_lo_solicitado"
+        }
+      ],
+      "gestion_pre": "ABLE no preadjudicada. R40: Euro Swiss ($1.825) por mejor precio. R42: Euro Swiss ($1.251) por desempate. R43: desestimado por no ajustarse a lo solicitado. Observaciones: 3 días hábiles desde la notificación.",
       "gestion_pre_resultado": "",
       "gestion_post": "",
       "gestion_post_resultado": "",
@@ -137551,7 +137585,7 @@
       "mayor": "No",
       "zona": "Zona Oeste",
       "agente": "Gonzalo",
-      "etapa": "Comparativa",
+      "etapa": "Pre-adjudicación",
       "empate": "No",
       "pref": "",
       "obs": "Reng.40 y 43: Euro Swiss $1.825 vs ABLE $1.870 (+2,5%); reng.42: Euro Swiss $1.251 vs ABLE $1.355 (+8,3%). Preferencia nacional (Euro Swiss importado): ABLE y Euro Swiss en naranja en los 3 renglones. Faltan hojas del presupuesto de Max Continental (solo pág. 1 de 2; cotiza reng.42) y de Euro Swiss/Martorani (primeras páginas). Reng.40 y 43 de Max sin datos. Monto base ABLE $2.528.500.",
