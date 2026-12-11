@@ -167090,47 +167090,6 @@
       "gestion_manual_nota": "",
       "ampliaciones": [],
       "tabla": null,
-      "id": 479,
-      "entidad": "Htal Lobos",
-      "nro": "PA 49",
-      "tipo": "Procedimiento Abreviado",
-      "fecha": "2026-12-02",
-      "monto": 1056440,
-      "mayor": "No",
-      "zona": "Zona Sur",
-      "agente": "Noe",
-      "etapa": "Pendiente",
-      "empate": "",
-      "pref": "",
-      "obs": "",
-      "creado": "2026-11-25T20:21:52.045Z"
-    },
-    {
-      "preadj_fecha": "",
-      "preadj_empate_ok": "",
-      "preadj_pref_ok": "",
-      "renglones_preadj": null,
-      "gestion_pre": "",
-      "gestion_pre_resultado": "",
-      "gestion_post": "",
-      "gestion_post_resultado": "",
-      "adj_recibida": false,
-      "adj_fecha": "",
-      "adj_monto_able": 0,
-      "adj_resumen": "",
-      "adj_alertas": "",
-      "adj_tiene_alerta": false,
-      "oc": "Pendiente",
-      "oc_fecha": "",
-      "oc_alertas": "",
-      "adelanto": false,
-      "adelanto_monto": 0,
-      "adelanto_total_preadj": 0,
-      "adelanto_obs": "",
-      "gestion_manual": false,
-      "gestion_manual_nota": "",
-      "ampliaciones": [],
-      "tabla": null,
       "id": 480,
       "entidad": "PAMI UGL X Lanus",
       "nro": "CA 2764",
@@ -188969,7 +188928,103 @@
       "adelanto_total_preadj": 0,
       "adelanto_obs": "",
       "ampliaciones": []
+    },
+    {
+      "id": 570,
+      "entidad": "Htal Lobos",
+      "nro": "PA 49",
+      "tipo": "Procedimiento Abreviado",
+      "fecha": "2026-12-02",
+      "monto": 1056440,
+      "mayor": "No",
+      "zona": "Zona Sur",
+      "agente": "Noe",
+      "etapa": "Comparativa",
+      "empate": "No",
+      "pref": "No",
+      "obs": "Datos tomados del cuadro comparativo de ofertas del hospital (precio bonificado = precio unitario); no se recibieron las ofertas ni el pliego: marcas, origen e IVA de ambos oferentes no figuran y no se cruzó contra el pliego. Poggi ofrece también R2, R3 y R7, que ABLE no cotizó; R4, R5 y R6 quedaron desiertos. Solo se cargan los renglones de ABLE. R1: ABLE $75,46 contra Poggi $266,00; R8: ABLE $75,46 contra Poggi $399,00. Monto $1.056.440 (igual al stub).",
+      "tabla": {
+        "oferentes": [
+          "ABLE S.A.",
+          "Poggi Raúl Jorge León"
+        ],
+        "renglones": [
+          {
+            "reng": "1",
+            "cant": 8000,
+            "desc": "PAPEL USO MEDICO LISO C/INDICADOR QUIMICO-BOLSA-BOLSAS-125 X 250 X 50-90 MM",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 75.46,
+                "marca": "ABLE",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Poggi Raúl Jorge León",
+                "precio": 266,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "8",
+            "cant": 6000,
+            "desc": "PAPEL USO MEDICO LISO C/INDICADOR QUIMICO-BOLSA-BOLSAS-140-145 X 320X 40MM",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 75.46,
+                "marca": "ABLE",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Poggi Raúl Jorge León",
+                "precio": 399,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          }
+        ],
+        "notas": "Datos tomados del cuadro comparativo de ofertas del hospital (precio bonificado = precio unitario); no se recibieron las ofertas : marcas, origen e IVA de ambos oferentes no figuran. Solo se cargan los renglones de ABLE. R1: ABLE $75,46 contra Poggi $266,00; R8: ABLE $75,46 contra Poggi $399,00. Monto $1.056.440 (igual al stub)."
+      },
+      "preadj_fecha": "",
+      "preadj_empate_ok": "",
+      "preadj_pref_ok": "",
+      "gestion_pre": "",
+      "gestion_pre_resultado": "",
+      "adj_recibida": false,
+      "adj_fecha": "",
+      "adj_monto_able": 0,
+      "adj_resumen": "",
+      "adj_alertas": "",
+      "adj_tiene_alerta": false,
+      "gestion_post": "",
+      "gestion_post_resultado": "",
+      "oc": "Pendiente",
+      "oc_fecha": "",
+      "oc_alertas": "",
+      "creado": "2026-12-11T16:12:27.429Z",
+      "gestion_manual": false,
+      "gestion_manual_nota": "",
+      "adelanto": false,
+      "adelanto_monto": 0,
+      "adelanto_total_preadj": 0,
+      "adelanto_obs": "",
+      "ampliaciones": []
     }
   ],
-  "nextId": 570
+  "nextId": 571
 }
