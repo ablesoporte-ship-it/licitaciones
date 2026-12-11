@@ -898,6 +898,9 @@ function tienePanelGestion(r){
     return renglones.some(rp=>{
       const resultado = (rp.resultado||'').toLowerCase();
       if(resultado!=='adj' && resultado!=='ganado') return false;
+      // Adjudicado por menor precio = ganó sin gestión, aunque la celda de la
+      // comparativa no esté pintada de verde (ej. oferente único o sin colorear).
+      if(/menor_precio/i.test(String(rp.motivo||''))) return false;
       const reng = String(rp.reng);
       const tablaRow = tabla.renglones.find(tr=>String(tr.reng)===reng || Number(tr.reng)===Number(reng));
       if(!tablaRow) return false;
@@ -2143,37 +2146,16 @@ function buildRengPreadjHTML(renglones, r){
     </div>
   </div>` : ''}
   ${(()=>{
-    if(!r.gestion_pre) return '';
-    // Solo mostrar si algun renglon adjudicado (adj) no era verde en la comparativa
-    const tabla = typeof r.tabla==='string'?JSON.parse(r.tabla):r.tabla;
-    const rengsAdj = (r.renglones_preadj||renglones).filter(rp=>rp.resultado==='adj').map(rp=>String(rp.reng));
-    const fueGestion = rengsAdj.some(reng=>{
-      if(!tabla||!tabla.renglones) return false;
-      const tablaRow = tabla.renglones.find(tr=>String(tr.reng)===reng);
-      if(!tablaRow) return false;
-      const ableCell = (tablaRow.celdas||[]).find(c=>{
-        const n=(c.oferente||'').toLowerCase();
-        return n.includes('able');
-      });
-      if(!ableCell) return false;
-      // Solo mostrar cuando bg_precio es vacio (ABLE pierde por precio pero gana por gestion PAS)
-      // Naranja y amarelo ya los cubre buildAlertasHTML en el cruce comparativa vs preadj
-      return !ableCell.bg_precio || ableCell.bg_precio === '';
-    });
-    if(!fueGestion) return '';
+    // gestion_pre guarda el texto/resumen del acta de preadjudicación, NO una gestión del agente.
+    // La gestión real se muestra arriba (confirmada a mano) o en el cruce comparativa vs preadj.
+    if(!r.gestion_pre && !r.gestion_pre_resultado) return '';
     return `<div style="margin-bottom:16px">
     <div style="font-size:13px;font-weight:700;color:#1a3a5c;margin-bottom:10px;text-transform:uppercase;letter-spacing:.5px">
-      🏅 Gestión del agente
+      📋 Resumen de preadjudicación
     </div>
-    <div style="background:#eafaf1;border-left:4px solid #27ae60;border-radius:8px;padding:10px 14px;margin-bottom:8px">
-      <div style="font-size:11px;font-weight:700;color:#27ae60;text-transform:uppercase;letter-spacing:.4px;margin-bottom:6px">Gestión del agente — ${r.gestion_pre}</div>
-      <div style="font-size:12.5px;color:#1a1a2e;padding:3px 0;display:flex;gap:8px;align-items:flex-start">
-        <span>🤝</span>
-        <div>
-          <span>${r.gestion_pre_resultado||'—'}</span>
-          ${r.gestion_pre && r.gestion_pre !== r.gestion_pre_resultado ? `<br><small style="color:#888;font-size:11px">${r.gestion_pre}</small>` : ''}
-        </div>
-      </div>
+    <div style="background:#eef3f9;border-left:4px solid #2e6da4;border-radius:8px;padding:10px 14px;margin-bottom:8px">
+      <div style="font-size:12.5px;color:#1a1a2e">${esc(r.gestion_pre||'')}</div>
+      ${r.gestion_pre_resultado?`<div style="font-size:11.5px;color:#555;margin-top:4px">Resultado: <strong>${esc(r.gestion_pre_resultado)}</strong></div>`:''}
     </div>
   </div>`;
   })()}
