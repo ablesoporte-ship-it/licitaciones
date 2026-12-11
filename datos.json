@@ -182856,47 +182856,6 @@
       "gestion_manual_nota": "",
       "ampliaciones": [],
       "tabla": null,
-      "id": 536,
-      "entidad": "Htal Belgrano",
-      "nro": "PA 10",
-      "tipo": "Procedimiento Abreviado",
-      "fecha": "2026-12-11",
-      "monto": 935400,
-      "mayor": "No",
-      "zona": "Zona Norte",
-      "agente": "Diego",
-      "etapa": "Pendiente",
-      "empate": "",
-      "pref": "",
-      "obs": "",
-      "creado": "2026-12-03T19:07:49.392Z"
-    },
-    {
-      "preadj_fecha": "",
-      "preadj_empate_ok": "",
-      "preadj_pref_ok": "",
-      "renglones_preadj": null,
-      "gestion_pre": "",
-      "gestion_pre_resultado": "",
-      "gestion_post": "",
-      "gestion_post_resultado": "",
-      "adj_recibida": false,
-      "adj_fecha": "",
-      "adj_monto_able": 0,
-      "adj_resumen": "",
-      "adj_alertas": "",
-      "adj_tiene_alerta": false,
-      "oc": "Pendiente",
-      "oc_fecha": "",
-      "oc_alertas": "",
-      "adelanto": false,
-      "adelanto_monto": 0,
-      "adelanto_total_preadj": 0,
-      "adelanto_obs": "",
-      "gestion_manual": false,
-      "gestion_manual_nota": "",
-      "ampliaciones": [],
-      "tabla": null,
       "id": 537,
       "entidad": "Htal Mi Pueblo",
       "nro": "PA 191",
@@ -191242,7 +191201,137 @@
       "adelanto_total_preadj": 0,
       "adelanto_obs": "",
       "ampliaciones": []
+    },
+    {
+      "id": 572,
+      "entidad": "Htal Belgrano",
+      "nro": "PA 10",
+      "tipo": "Procedimiento Abreviado",
+      "fecha": "2026-12-11",
+      "monto": 935400,
+      "mayor": "No",
+      "zona": "Zona Norte",
+      "agente": "Diego",
+      "etapa": "Comparativa",
+      "empate": "",
+      "pref": "No",
+      "obs": "Precios tal cual de cada oferta. Igaltex es exento de IVA (precio final); Farmatec, Martorani y ABLE no discriminan IVA (a confirmar). Cruce contra Anexo III: R4 y R10 solo piden 'cofia descartable elastizada' y 'bajalengua caja 100 unidades', sin otras especificaciones; ofertas presentadas sin desvíos visibles. No se recibieron muestras ni fichas. R4: empate técnico, Igaltex $31,03 contra ABLE $31,50 (+1,5%); ninguno declara origen en la oferta. R10: Martorani $995,90 contra ABLE $1.018 (+2,2%); no declara origen, por eso no se marcó preferencia nacional. Solo se incluyen oferentes que cotizaron R4 o R10. Monto $935.400 (igual al stub).",
+      "tabla": {
+        "oferentes": [
+          "ABLE S.A.",
+          "Laboratorios Igaltex S.R.L.",
+          "Droguería Farmatec S.A.",
+          "Droguería Martorani S.A."
+        ],
+        "renglones": [
+          {
+            "reng": "4",
+            "cant": 20000,
+            "desc": "COFIA DESCARTABLE ELASTIZADA",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 31.5,
+                "marca": "ArgentCare",
+                "bg_precio": "amarillo",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Laboratorios Igaltex S.R.L.",
+                "precio": 31.03,
+                "marca": "GLOBAL PROTECTIVE",
+                "bg_precio": "amarillo",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Droguería Farmatec S.A.",
+                "precio": 39,
+                "marca": "NOVAMED",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Droguería Martorani S.A.",
+                "precio": 39.9,
+                "marca": "PEMED",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "10",
+            "cant": 300,
+            "desc": "BAJALENGUA CAJA 100 UNIDADES",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 1018,
+                "marca": "ABLE (Industria argentina)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Laboratorios Igaltex S.R.L.",
+                "precio": null,
+                "marca": null,
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Droguería Farmatec S.A.",
+                "precio": 1200,
+                "marca": "SEDEME/CLERICOT",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Droguería Martorani S.A.",
+                "precio": 995.9,
+                "marca": "AURINCO",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          }
+        ],
+        "notas": "Precios tal cual de cada oferta. Igaltex es exento de IVA (precio final); Farmatec, Martorani y ABLE no discriminan IVA (a confirmar). Cruce contra Anexo III: R4 y R10 solo piden 'cofia descartable elastizada' y 'bajalengua caja 100 unidades', sin otras especificaciones; ofertas presentadas sin desvíos visibles. No se recibieron muestras ni fichas. R4: empate técnico, Igaltex $31,03 contra ABLE $31,50 (+1,5%); ninguno declara origen en la oferta. R10: Martorani $995,90 contra ABLE $1.018 (+2,2%); no declara origen, por eso no se marcó preferencia nacional. Solo se incluyen oferentes que cotizaron R4 o R10. Monto $935.400 (igual al stub)."
+      },
+      "preadj_fecha": "",
+      "preadj_empate_ok": "",
+      "preadj_pref_ok": "",
+      "gestion_pre": "",
+      "gestion_pre_resultado": "",
+      "adj_recibida": false,
+      "adj_fecha": "",
+      "adj_monto_able": 0,
+      "adj_resumen": "",
+      "adj_alertas": "",
+      "adj_tiene_alerta": false,
+      "gestion_post": "",
+      "gestion_post_resultado": "",
+      "oc": "Pendiente",
+      "oc_fecha": "",
+      "oc_alertas": "",
+      "creado": "2026-12-11T18:31:08.517Z",
+      "gestion_manual": false,
+      "gestion_manual_nota": "",
+      "adelanto": false,
+      "adelanto_monto": 0,
+      "adelanto_total_preadj": 0,
+      "adelanto_obs": "",
+      "ampliaciones": []
     }
   ],
-  "nextId": 572
+  "nextId": 573
 }
