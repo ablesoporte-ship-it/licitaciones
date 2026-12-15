@@ -174820,10 +174820,10 @@
           "cant": 500,
           "precio_able": 1180,
           "marca": "Surgimax",
-          "resultado": "no_adj",
+          "resultado": "adj",
           "precio_siguiente": null,
           "ganador_sig": "",
-          "motivo": "no_preadjudicado - no figura en el acta aunque ABLE era el menor precio (revisar con el hospital)"
+          "motivo": "menor_precio"
         },
         {
           "reng": "8 ALT 1",
@@ -174834,7 +174834,7 @@
           "resultado": "no_adj",
           "precio_siguiente": null,
           "ganador_sig": "ABLE S.A. (oferta base)",
-          "motivo": "alternativa no preadjudicada"
+          "motivo": "alternativa no preadjudicada - se preadjudica la oferta base"
         },
         {
           "reng": "9",
@@ -174991,8 +174991,8 @@
           "motivo": "alternativa no preadjudicada - se preadjudica la oferta base"
         }
       ],
-      "gestion_pre": "Acta ACTA-2026-44410455-GDEBA-HZGAHMMSALGP (11/12/2026). ABLE: $10.549.720 en 14 renglones. Empate con Max Continental resuelto a favor de ABLE por origen nacional en R2, R12, R15, R20, R21. R15 se preadjudica la ALT 1 ($785, aguja recta 60 mm) en lugar de la base. R8 no aparece en el acta pese a ser ABLE el menor precio.",
-      "gestion_pre_resultado": "Ganado: 14 renglones $10.549.720; falta aclarar R8 ($590.000)",
+      "gestion_pre": "Acta de preadjudicación modificada (11/12/2026): el hospital agregó el R8 a ABLE, que faltaba en la primera versión. ABLE: $11.139.720 en 15 renglones. Empate con Max Continental resuelto a favor de ABLE por origen nacional en R2, R12, R15, R20, R21. R15 se preadjudica la ALT 1 ($785, aguja recta 60 mm) en lugar de la base.",
+      "gestion_pre_resultado": "Ganado: 15 renglones $11.139.720 (R8 incorporado en el acta modificada)",
       "gestion_post": "",
       "gestion_post_resultado": "",
       "adj_recibida": false,
