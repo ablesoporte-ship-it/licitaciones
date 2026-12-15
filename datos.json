@@ -103057,23 +103057,63 @@
       "creado": "2026-09-18T19:45:40.640Z"
     },
     {
-      "preadj_fecha": "",
-      "preadj_empate_ok": "",
-      "preadj_pref_ok": "",
-      "renglones_preadj": null,
-      "gestion_pre": "",
-      "gestion_pre_resultado": "",
+      "preadj_fecha": "2026-12-14",
+      "preadj_empate_ok": "N/A",
+      "preadj_pref_ok": "N/A",
+      "renglones_preadj": [
+        {
+          "reng": "15",
+          "desc": "Camisolin no esteril, hemorrepelente tela SMS de 45Grs., descartable, desde cuello hasta debajo de las rodillas, manga larga- c/tiras de ajuste en cuello y cintura, con puños de algodón, ajustables en muñeca - marca ArgentCare",
+          "cant": 2500,
+          "precio_able": 1322.5,
+          "marca": "ArgentCare",
+          "resultado": "adj",
+          "precio_siguiente": 1612,
+          "ganador_sig": "Bio Protec S.R.L.",
+          "motivo": "menor_precio",
+          "gestion_pre": "",
+          "gestion_pre_resultado": ""
+        },
+        {
+          "reng": "16",
+          "desc": "Camisolin esteril, hemorrepelente tela SMS de 45Grs., descartable, desde cuello hasta debajo de las rodillas, manga larga- c/tiras de ajuste en cuello y cintura, con puños de algodón, ajustables en muñeca - marca ArgentCare",
+          "cant": 1200,
+          "precio_able": 1930,
+          "marca": "ArgentCare",
+          "resultado": "no_adj",
+          "precio_siguiente": 2206,
+          "ganador_sig": "Sin dato (no figura en la OC de ABLE; ABLE era el menor precio)",
+          "motivo": "No figura en la OC abierta 84/8-3215-OCA26; ABLE tenía el menor precio. Consultar al hospital",
+          "gestion_pre": "",
+          "gestion_pre_resultado": ""
+        },
+        {
+          "reng": "62",
+          "desc": "Bobina de pouch de papel de uso médico liso y lamina transparente de 200mm x 200mts con indicador químico de calor húmedo + ETO, marca Able",
+          "cant": 4,
+          "precio_able": 39780,
+          "marca": "Able",
+          "resultado": "adj",
+          "precio_siguiente": 116500,
+          "ganador_sig": "Raúl Quintela S.R.L.",
+          "motivo": "menor_precio",
+          "gestion_pre": "",
+          "gestion_pre_resultado": ""
+        }
+      ],
+      "gestion_pre": "Sin acta de preadjudicación: armada desde la Orden de Compra Abierta 84/8-3215-OCA26 (14/12/2026), proceso 84/8-0614-LPU26, EX-2026-80346281- -APN-HMCM#EA. ABLE gana R15 y R62 por $3.465.370. R16 (camisolín estéril SMS 45 g, 1.200 u × $1.930 = $2.316.000) no figura en la OC, aunque ABLE tenía el menor precio (siguiente Bio Protec $2.206): consultar al hospital. R62: ABLE cotizó bobina de 200 mm × 200 m y la OC dice rollo de 20 cm × 100 m al mismo precio ($39.780): confirmar qué medida se entrega.",
+      "gestion_pre_resultado": "Ganado",
       "gestion_post": "",
       "gestion_post_resultado": "",
       "adj_recibida": false,
-      "adj_fecha": "",
-      "adj_monto_able": 0,
-      "adj_resumen": "",
-      "adj_alertas": "",
-      "adj_tiene_alerta": false,
-      "oc": "Pendiente",
-      "oc_fecha": "",
-      "oc_alertas": "",
+      "adj_fecha": "2026-12-14",
+      "adj_monto_able": 3465370,
+      "adj_resumen": "ABLE adjudicada en R15 (camisolín hemorrepelente SMS 45 g ArgentCare, 2.500 u × $1.322,50 = $3.306.250) y R62 (papel pouch, 4 rollos × $39.780 = $159.120). Total $3.465.370. Fecha tomada de la OC (autorización y perfeccionamiento 14/12/2026). R16 no adjudicado a ABLE.",
+      "adj_alertas": "R16 (camisolín estéril SMS 45 g, 1.200 u × $1.930 = $2.316.000) no figura en la OC, aunque ABLE tenía el menor precio (siguiente Bio Protec $2.206): consultar al hospital. R62: ABLE cotizó bobina de 200 mm × 200 m y la OC dice rollo de 20 cm × 100 m al mismo precio ($39.780): confirmar qué medida se entrega.",
+      "adj_tiene_alerta": true,
+      "oc": "Correcta",
+      "oc_fecha": "2026-12-14",
+      "oc_alertas": "OC Nro. 84/8-3215-OCA26 (Orden de Compra Abierta), fecha 14/12/2026. Proceso 84/8-0614-LPU26, Licitación Pública, EX-2026-80346281- -APN-HMCM#EA. Comprador: Hospital General 602 Campo de Mayo (SAF 374 Estado Mayor General del Ejército). R15 camisolín hemorrepelente c/refuerzo, 2.500 u × $1.322,50 = $3.306.250,00. R62 papel pouch rollo 20 cm × 100 m, 4 u × $39.780,00 = $159.120,00. Total $3.465.370,00. Vigencia 14/12/2026 al 13/04/2027 (120 días corridos); al ser orden abierta, el hospital pide según necesidad hasta esas cantidades. R16 (camisolín estéril SMS 45 g, 1.200 u × $1.930 = $2.316.000) no figura en la OC, aunque ABLE tenía el menor precio (siguiente Bio Protec $2.206): consultar al hospital. R62: ABLE cotizó bobina de 200 mm × 200 m y la OC dice rollo de 20 cm × 100 m al mismo precio ($39.780): confirmar qué medida se entrega.",
       "adelanto": false,
       "adelanto_monto": 0,
       "adelanto_total_preadj": 0,
@@ -103547,11 +103587,46 @@
       "mayor": "No",
       "zona": "Zona Oeste",
       "agente": "Gonzalo",
-      "etapa": "Comparativa",
+      "etapa": "OC",
       "empate": "No",
       "pref": "No",
       "obs": "Precios del cuadro tal cual (la base de IVA no está discriminada). Sin pliego adjunto: cruce contra la descripción del cuadro. ABLE gana los 3 renglones cotizados (sin empate ni pref. nacional). Van Rosuum (R15, R16) y Bio Protec (R16) cotizaron alternativa (filas ALT competidor). Lavardén R16 describe producto no estéril en el cuadro (a verificar). Monto base ABLE $5.781.370.",
-      "creado": "2026-09-18T19:45:40.673Z"
+      "creado": "2026-09-18T19:45:40.673Z",
+      "renglones_adj": [
+        {
+          "reng": "15",
+          "desc": "Camisolin no esteril, hemorrepelente tela SMS de 45Grs., descartable, desde cuello hasta debajo de las rodillas, manga larga- c/tiras de ajuste en cuello y cintura, con puños de algodón, ajustables en muñeca - marca ArgentCare",
+          "cant": 2500,
+          "precio_able": 1322.5,
+          "marca": "ArgentCare",
+          "resultado": "adj",
+          "precio_siguiente": 1612,
+          "ganador_sig": "Bio Protec S.R.L.",
+          "motivo": "menor_precio"
+        },
+        {
+          "reng": "16",
+          "desc": "Camisolin esteril, hemorrepelente tela SMS de 45Grs., descartable, desde cuello hasta debajo de las rodillas, manga larga- c/tiras de ajuste en cuello y cintura, con puños de algodón, ajustables en muñeca - marca ArgentCare",
+          "cant": 1200,
+          "precio_able": 1930,
+          "marca": "ArgentCare",
+          "resultado": "no_adj",
+          "precio_siguiente": 2206,
+          "ganador_sig": "Sin dato (no figura en la OC de ABLE; ABLE era el menor precio)",
+          "motivo": "No figura en la OC abierta 84/8-3215-OCA26; ABLE tenía el menor precio. Consultar al hospital"
+        },
+        {
+          "reng": "62",
+          "desc": "Bobina de pouch de papel de uso médico liso y lamina transparente de 200mm x 200mts con indicador químico de calor húmedo + ETO, marca Able",
+          "cant": 4,
+          "precio_able": 39780,
+          "marca": "Able",
+          "resultado": "adj",
+          "precio_siguiente": 116500,
+          "ganador_sig": "Raúl Quintela S.R.L.",
+          "motivo": "menor_precio"
+        }
+      ]
     },
     {
       "preadj_fecha": "",
@@ -197468,5 +197543,5 @@
       "ampliaciones": []
     }
   ],
-  "nextId": 596
+  "nextId": 598
 }
