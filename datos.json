@@ -186231,47 +186231,6 @@
       "gestion_manual_nota": "",
       "ampliaciones": [],
       "tabla": null,
-      "id": 560,
-      "entidad": "Htal Balestrini",
-      "nro": "PA 288",
-      "tipo": "Procedimiento Abreviado",
-      "fecha": "2026-12-15",
-      "monto": 2217000,
-      "mayor": "No",
-      "zona": "Zona Oeste",
-      "agente": "Gonzalo",
-      "etapa": "Pendiente",
-      "empate": "",
-      "pref": "",
-      "obs": "",
-      "creado": "2026-12-09T19:00:10.248Z"
-    },
-    {
-      "preadj_fecha": "",
-      "preadj_empate_ok": "",
-      "preadj_pref_ok": "",
-      "renglones_preadj": null,
-      "gestion_pre": "",
-      "gestion_pre_resultado": "",
-      "gestion_post": "",
-      "gestion_post_resultado": "",
-      "adj_recibida": false,
-      "adj_fecha": "",
-      "adj_monto_able": 0,
-      "adj_resumen": "",
-      "adj_alertas": "",
-      "adj_tiene_alerta": false,
-      "oc": "Pendiente",
-      "oc_fecha": "",
-      "oc_alertas": "",
-      "adelanto": false,
-      "adelanto_monto": 0,
-      "adelanto_total_preadj": 0,
-      "adelanto_obs": "",
-      "gestion_manual": false,
-      "gestion_manual_nota": "",
-      "ampliaciones": [],
-      "tabla": null,
       "id": 561,
       "entidad": "PAMI UGL XXXVII Quilmes",
       "nro": "CA 1400",
@@ -197394,7 +197353,120 @@
       "adelanto_total_preadj": 0,
       "adelanto_obs": "",
       "ampliaciones": []
+    },
+    {
+      "id": 595,
+      "entidad": "Htal Balestrini",
+      "nro": "PA 288",
+      "tipo": "Procedimiento Abreviado",
+      "fecha": "2026-12-15",
+      "monto": 2217000,
+      "mayor": "No",
+      "zona": "Zona Oeste",
+      "agente": "Gonzalo",
+      "etapa": "Comparativa",
+      "empate": "No",
+      "pref": "No",
+      "obs": "Todos los precios con IVA incluido. Se cruzaron las ofertas contra el Anexo III del pliego. R9 pide SMS mayor o igual a 45 grs, camisolín reforzado en pechera y brazos y triple barrera viral bacteriana. R10 pide SMS mayor a 45 gr. R9: Aupres cotiza SMS 45 grs con triple barrera viral, pero no menciona el refuerzo del camisolín. Farmatec cotiza \"s/pliego reforzado\". R10: ABLE cotiza SMS de 45 grs y el pliego pide mayor a 45 gr. Aupres cotiza SMS 60 grs. Farmatec cotiza \"s/pliego\". R10: Aupres cotiza 80 unidades; el pliego pide 40. ABLE cotiza solo R9 y R10. Del resto de los oferentes (Euro Swiss, American Fiure, Acher, KFF, Martorani) ninguno cotiza esos renglones. Precios de ABLE tomados de su oferta; los de la competencia, del PDF escaneado de ofertas.",
+      "tabla": {
+        "oferentes": [
+          "ABLE S.A.",
+          "Aupres SRL",
+          "Dgría. Farmatec"
+        ],
+        "renglones": [
+          {
+            "reng": "9",
+            "cant": 50,
+            "desc": "Equipo de cirugía descartable hemorrepelente de tela SMS de 45grs, estéril: 4 camisolines con refuerzos, 2 campos grandes, 2 medianos, 2 chicos",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 26100,
+                "marca": "EQ.CE.005 - ArgentCare",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Aupres SRL",
+                "precio": 29800,
+                "marca": "SMS 45 grs triple barrera viral",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Dgría. Farmatec",
+                "precio": 54208,
+                "marca": "BLUEMED (s/pliego reforzado)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "10",
+            "cant": 40,
+            "desc": "Equipo de cirugía descartable hemorrepelente de tela SMS de 45grs, estéril: 4 camisolines, 2 campos grandes, 2 medianos, 2 chicos",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 22800,
+                "marca": "EQ.CE.004 - ArgentCare",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Aupres SRL",
+                "precio": 31440,
+                "marca": "SMS 60 grs (cotiza 80 u.)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Dgría. Farmatec",
+                "precio": 47432,
+                "marca": "BLUEMED (s/pliego)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          }
+        ],
+        "notas": "Todos los precios con IVA incluido. Se cruzaron las ofertas contra el Anexo III del pliego. R9 pide SMS mayor o igual a 45 grs, camisolín reforzado en pechera y brazos y triple barrera viral bacteriana. R10 pide SMS mayor a 45 gr. R9: Aupres cotiza SMS 45 grs con triple barrera viral, pero no menciona el refuerzo del camisolín. Farmatec cotiza \"s/pliego reforzado\". R10: ABLE cotiza SMS de 45 grs y el pliego pide mayor a 45 gr. Aupres cotiza SMS 60 grs. Farmatec cotiza \"s/pliego\". R10: Aupres cotiza 80 unidades; el pliego pide 40. ABLE cotiza solo R9 y R10. Del resto de los oferentes (Euro Swiss, American Fiure, Acher, KFF, Martorani) ninguno cotiza esos renglones. Precios de ABLE tomados de su oferta; los de la competencia, del PDF escaneado de ofertas."
+      },
+      "preadj_fecha": "",
+      "preadj_empate_ok": "",
+      "preadj_pref_ok": "",
+      "gestion_pre": "",
+      "gestion_pre_resultado": "",
+      "adj_recibida": false,
+      "adj_fecha": "",
+      "adj_monto_able": 0,
+      "adj_resumen": "",
+      "adj_alertas": "",
+      "adj_tiene_alerta": false,
+      "gestion_post": "",
+      "gestion_post_resultado": "",
+      "oc": "Pendiente",
+      "oc_fecha": "",
+      "oc_alertas": "",
+      "creado": "2026-12-15T12:04:23.821Z",
+      "gestion_manual": false,
+      "gestion_manual_nota": "",
+      "adelanto": false,
+      "adelanto_monto": 0,
+      "adelanto_total_preadj": 0,
+      "adelanto_obs": "",
+      "ampliaciones": []
     }
   ],
-  "nextId": 595
+  "nextId": 596
 }
