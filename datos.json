@@ -186888,44 +186888,482 @@
       "creado": "2026-12-10T14:14:33.078Z"
     },
     {
+      "id": 564,
+      "entidad": "Htal Belgrano",
+      "nro": "LP 5",
+      "tipo": "Licitacion Privada",
+      "fecha": "2026-12-15",
+      "monto": 19821000,
+      "mayor": "Sí",
+      "zona": "Zona Norte",
+      "agente": "Diego",
+      "etapa": "Comparativa",
+      "empate": "Si",
+      "pref": "No",
+      "obs": "Todos los precios con IVA incluido. Se cruzaron las ofertas contra el Anexo III del pliego. R17 pide camisolín no estéril, no hemorrepelente, SMS de 30 g/m², manga larga y puños de algodón elastizados. R28 pide cubrecalzado elastizado SMS tricapa, estéril por radiación gamma, envasado individual. R29 pide equipo de cirugía hemorrepelente estéril de 4 camisolines y 6 campos. R17: Martorani cotiza SMS de 22 grs (el pliego pide 30 g/m²): se marca (obj). R17: la ALT 1 de ABLE es de 20 grs y el pliego pide 30 g/m². R17: Dealer Médica cotiza 1.000 unidades (se piden 25.000). R17: Pharma Center cotiza en la base camisolín largo 30 g puño morley y en su ALT camisolín corto 30 g puño elástico. R28: ABLE cotiza cubrecalzado no estéril y el pliego pide estéril por radiación gamma. Euro Swiss cotiza solo por par ($306), en su ALT. R29: Max Continental (Protbarrie) queda $60 por debajo de ABLE: empate técnico. Precios de ABLE tomados de su oferta; los de la competencia, del PDF escaneado de ofertas.",
+      "tabla": {
+        "oferentes": [
+          "ABLE S.A.",
+          "Dealer Médica",
+          "Dgría. Martorani",
+          "Dgría. Farmatec",
+          "Pharma Center",
+          "Euro Swiss",
+          "Max Continental",
+          "Aupres SRL"
+        ],
+        "renglones": [
+          {
+            "reng": "17",
+            "cant": 25000,
+            "desc": "Camisolín no estéril, no hemorrepelente de 30 grs, descartable, hasta debajo de las rodillas, manga larga, puños de elástico, marca ArgentCare",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 668,
+                "marca": "C.OSP.110.ELA.30.A - ArgentCare",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Dealer Médica",
+                "precio": 562.65,
+                "marca": "CLOTHIER 30 grs SMS (cotiza 1.000 u.)",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Dgría. Martorani",
+                "precio": 698.8,
+                "marca": "PEMED (obj) SMS 22 grs ≠ pliego 30 g",
+                "bg_precio": "obj",
+                "bg_marca": "",
+                "obj": true
+              },
+              {
+                "oferente": "Dgría. Farmatec",
+                "precio": 798,
+                "marca": "BLUEMED 30 g/m²",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Pharma Center",
+                "precio": 1035,
+                "marca": "DPC largo 30 g puño morley",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": 1818,
+                "marca": "KRATEC 30 grs",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Aupres SRL",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "17 ALT 1",
+            "cant": 25000,
+            "desc": "Camisolín no estéril, no hemorrepelente de 20 grs, descartable, manga larga, puños de elástico, marca ArgentCare",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 563,
+                "marca": "C.OSP.110.ELA.20.A - ArgentCare",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Dealer Médica",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Dgría. Martorani",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Dgría. Farmatec",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Pharma Center",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Aupres SRL",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "17 ALT",
+            "cant": 25000,
+            "desc": "ALT Pharma Center: camisolín corto 30 g, SMS, puño elástico",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Dealer Médica",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Dgría. Martorani",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Dgría. Farmatec",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Pharma Center",
+                "precio": 750,
+                "marca": "DPC corto 30 g puño elástico",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Aupres SRL",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "28",
+            "cant": 12000,
+            "desc": "Cubrecalzado con elástico, descartable, no estéril, tela no tejida, no deslizable y resistente a la rasgadura, marca ArgentCare",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 73,
+                "marca": "CUBRE.1E.40.23.A - ArgentCare",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Dealer Médica",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Dgría. Martorani",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Dgría. Farmatec",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Pharma Center",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Aupres SRL",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "28 ALT",
+            "cant": 12000,
+            "desc": "ALT Euro Swiss: cubrecalzado elastizado 21x40 cm 30 gr, por par",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Dealer Médica",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Dgría. Martorani",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Dgría. Farmatec",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Pharma Center",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": 306,
+                "marca": "KRATEC (par)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Aupres SRL",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "29",
+            "cant": 100,
+            "desc": "Equipo de cirugía de tela SMS de 45 grs, descartable, estéril: 4 camisolines, 2 campos grandes, 2 medianos, 2 chicos, marca ArgentCare",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 22450,
+                "marca": "EQ.CE.004 - ArgentCare",
+                "bg_precio": "amarillo",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Dealer Médica",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Dgría. Martorani",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Dgría. Farmatec",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Pharma Center",
+                "precio": 23789,
+                "marca": "DPC equipo cirugía general 50 g",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": 22390,
+                "marca": "PROTBARRIE pack quirúrgico standard 001",
+                "bg_precio": "amarillo",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Aupres SRL",
+                "precio": 22966,
+                "marca": "Equipo 4 camisolines + 6 campos",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          }
+        ],
+        "notas": "Todos los precios con IVA incluido. Se cruzaron las ofertas contra el Anexo III del pliego. R17 pide camisolín no estéril, no hemorrepelente, SMS de 30 g/m², manga larga y puños de algodón elastizados. R28 pide cubrecalzado elastizado SMS tricapa, estéril por radiación gamma, envasado individual. R29 pide equipo de cirugía hemorrepelente estéril de 4 camisolines y 6 campos. R17: Martorani cotiza SMS de 22 grs (el pliego pide 30 g/m²): se marca (obj). R17: la ALT 1 de ABLE es de 20 grs y el pliego pide 30 g/m². R17: Dealer Médica cotiza 1.000 unidades (se piden 25.000). R17: Pharma Center cotiza en la base camisolín largo 30 g puño morley y en su ALT camisolín corto 30 g puño elástico. R28: ABLE cotiza cubrecalzado no estéril y el pliego pide estéril por radiación gamma. Euro Swiss cotiza solo por par ($306), en su ALT. R29: Max Continental (Protbarrie) queda $60 por debajo de ABLE: empate técnico. Precios de ABLE tomados de su oferta; los de la competencia, del PDF escaneado de ofertas."
+      },
       "preadj_fecha": "",
       "preadj_empate_ok": "",
       "preadj_pref_ok": "",
-      "renglones_preadj": null,
       "gestion_pre": "",
       "gestion_pre_resultado": "",
-      "gestion_post": "",
-      "gestion_post_resultado": "",
       "adj_recibida": false,
       "adj_fecha": "",
       "adj_monto_able": 0,
       "adj_resumen": "",
       "adj_alertas": "",
       "adj_tiene_alerta": false,
+      "gestion_post": "",
+      "gestion_post_resultado": "",
       "oc": "Pendiente",
       "oc_fecha": "",
       "oc_alertas": "",
-      "adelanto": false,
-      "adelanto_monto": 0,
-      "adelanto_total_preadj": 0,
-      "adelanto_obs": "",
-      "gestion_manual": false,
-      "gestion_manual_nota": "",
-      "ampliaciones": [],
-      "tabla": null,
-      "id": 564,
-      "entidad": "Htal Belgrano",
-      "nro": "LP 5",
-      "tipo": "Privada",
-      "fecha": "2026-12-15",
-      "monto": 19821000,
-      "mayor": "Sí",
-      "zona": "Zona Norte",
-      "agente": "Diego",
-      "etapa": "Pendiente",
-      "empate": "",
-      "pref": "",
-      "obs": "",
       "creado": "2026-12-10T18:04:53.972Z"
     },
     {
