@@ -184112,44 +184112,206 @@
       "creado": "2026-12-07T15:23:09.625Z"
     },
     {
+      "id": 549,
+      "entidad": "HTAL ALENDE",
+      "nro": "LP 26",
+      "tipo": "Licitacion Privada",
+      "fecha": "2026-12-14",
+      "monto": 8308113,
+      "mayor": "Sí",
+      "zona": "Zona Norte",
+      "agente": "Diego",
+      "etapa": "Comparativa",
+      "empate": "No",
+      "pref": "Si",
+      "obs": "Precios tal cual de cada oferta; ninguna discrimina IVA en lo leído (a confirmar). ABLE no gana ninguno de sus 3 renglones. Cruce contra Anexo III: R27 pide bolsa de colostomía adhesiva varias medidas (ABLE cotiza una sola, aro 15 a 70 mm) y R28 pide bolsa de ileostomía abierta con protector de hidrocoloide, medida 10 a 80 mm (ABLE cotiza 15 a 80 mm y no aclara hidrocoloide). Sin muestras. Sin objeciones explícitas del pliego: no se marcó (obj). R28: Martorani $2.149 (Pharmacare, China) contra ABLE $2.250 (+4,7%): preferencia nacional (entre 2% y 10%). Euro Swiss lo cotiza como alternativa a $2.260. MG cotiza una bolsa de colostomía drenable (no ileostomía) a $3.200. R27: Martorani $1.239,40, Pharmacare, China (ABLE +13,0%, fuera de preferencia nacional), Euro Swiss $1.377. R64: Martorani $39,90 y Euro Swiss $50 contra ABLE $57,97. Martorani R28 $2.149 es lectura a confirmar (total ilegible). Equipo Gémico y el resto de los oferentes no cotizaron estos renglones. Monto base $8.308.113; total de la oferta con ALT $14.768.113.",
+      "tabla": {
+        "oferentes": [
+          "ABLE S.A.",
+          "Droguería Martorani S.A.",
+          "Euro Swiss S.A.",
+          "MG Droguería S.A."
+        ],
+        "renglones": [
+          {
+            "reng": "27",
+            "cant": 350,
+            "desc": "Bolsa de colostomía cerrada, transparente, 1 pieza con aro recortable de 15 a 70mm (contiene filtro) - Marca ABLE (Industria argentina)",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 1400,
+                "marca": "ABLE",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Droguería Martorani S.A.",
+                "precio": 1239.4,
+                "marca": "PHARMACARE (Origen: China)",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss S.A.",
+                "precio": 1377,
+                "marca": "EUROMIX",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "MG Droguería S.A.",
+                "precio": 2679,
+                "marca": "COLOPLAST",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "28",
+            "cant": 3400,
+            "desc": "Bolsa de Ileostomía con desagote, transparente, de 1 pieza con aro recortable de 15 a 80mm (contiene filtro) - Marca ABLE (Industria argentina)",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 2250,
+                "marca": "ABLE",
+                "bg_precio": "naranja",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Droguería Martorani S.A.",
+                "precio": 2149,
+                "marca": "PHARMACARE (Origen: China)",
+                "bg_precio": "naranja",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss S.A.",
+                "precio": 2260,
+                "marca": "EUROMIX (Alt)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "MG Droguería S.A.",
+                "precio": 3200,
+                "marca": "COLOPLAST",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "28 ALT 1",
+            "cant": 3400,
+            "desc": "Bolsa de Ileostomía con desagote, transparente, de 1 pieza con aro recortable de 15 a 70mm (contiene filtro) - Marca ABLE (Industria argentina)",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 1900,
+                "marca": "ABLE",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Droguería Martorani S.A.",
+                "precio": null,
+                "marca": null,
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss S.A.",
+                "precio": null,
+                "marca": null,
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "MG Droguería S.A.",
+                "precio": null,
+                "marca": null,
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "64",
+            "cant": 2900,
+            "desc": "Espátula de Ayre descartable por unidad - marca Able (industria argentina)",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 57.97,
+                "marca": "ABLE",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Droguería Martorani S.A.",
+                "precio": 39.9,
+                "marca": "AURINCO",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss S.A.",
+                "precio": 50,
+                "marca": "EUROMIX (Goodwood)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "MG Droguería S.A.",
+                "precio": null,
+                "marca": null,
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          }
+        ],
+        "notas": "Precios tal cual de cada oferta; ninguna discrimina IVA en lo leído (a confirmar). ABLE no gana ninguno de sus 3 renglones. Cruce contra Anexo III: R27 pide bolsa de colostomía adhesiva varias medidas (ABLE cotiza una sola, aro 15 a 70 mm) y R28 pide bolsa de ileostomía abierta con protector de hidrocoloide, medida 10 a 80 mm (ABLE cotiza 15 a 80 mm y no aclara hidrocoloide). Sin muestras. Sin objeciones explícitas del pliego: no se marcó (obj). R28: Martorani $2.149 (Pharmacare, China) contra ABLE $2.250 (+4,7%): preferencia nacional (entre 2% y 10%). Euro Swiss lo cotiza como alternativa a $2.260. MG cotiza una bolsa de colostomía drenable (no ileostomía) a $3.200. R27: Martorani $1.239,40, Pharmacare, China (ABLE +13,0%, fuera de preferencia nacional), Euro Swiss $1.377. R64: Martorani $39,90 y Euro Swiss $50 contra ABLE $57,97. Martorani R28 $2.149 es lectura a confirmar (total ilegible). Equipo Gémico y el resto de los oferentes no cotizaron estos renglones. Monto base $8.308.113; total de la oferta con ALT $14.768.113."
+      },
       "preadj_fecha": "",
       "preadj_empate_ok": "",
       "preadj_pref_ok": "",
-      "renglones_preadj": null,
       "gestion_pre": "",
       "gestion_pre_resultado": "",
-      "gestion_post": "",
-      "gestion_post_resultado": "",
       "adj_recibida": false,
       "adj_fecha": "",
       "adj_monto_able": 0,
       "adj_resumen": "",
       "adj_alertas": "",
       "adj_tiene_alerta": false,
+      "gestion_post": "",
+      "gestion_post_resultado": "",
       "oc": "Pendiente",
       "oc_fecha": "",
       "oc_alertas": "",
-      "adelanto": false,
-      "adelanto_monto": 0,
-      "adelanto_total_preadj": 0,
-      "adelanto_obs": "",
-      "gestion_manual": false,
-      "gestion_manual_nota": "",
-      "ampliaciones": [],
-      "tabla": null,
-      "id": 549,
-      "entidad": "HTAL ALENDE",
-      "nro": "PA 26",
-      "tipo": "Procedimiento Abreviado",
-      "fecha": "2026-12-14",
-      "monto": 8308109,
-      "mayor": "Sí",
-      "zona": "Zona Norte",
-      "agente": "Diego",
-      "etapa": "Pendiente",
-      "empate": "",
-      "pref": "",
-      "obs": "",
       "creado": "2026-12-07T15:26:42.540Z"
     },
     {
