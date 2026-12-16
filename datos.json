@@ -198828,47 +198828,6 @@
       "gestion_manual_nota": "",
       "ampliaciones": [],
       "tabla": null,
-      "id": 599,
-      "entidad": "H.I.G.A. Dr. Diego Paroissien",
-      "nro": "SAMO 272",
-      "tipo": "Procedimiento Abreviado",
-      "fecha": "2026-12-16",
-      "monto": 2740000,
-      "mayor": "No",
-      "zona": "Zona Oeste",
-      "agente": "Gonzalo",
-      "etapa": "Pendiente",
-      "empate": "",
-      "pref": "",
-      "obs": "",
-      "creado": "2026-12-15T15:17:33.896Z"
-    },
-    {
-      "preadj_fecha": "",
-      "preadj_empate_ok": "",
-      "preadj_pref_ok": "",
-      "renglones_preadj": null,
-      "gestion_pre": "",
-      "gestion_pre_resultado": "",
-      "gestion_post": "",
-      "gestion_post_resultado": "",
-      "adj_recibida": false,
-      "adj_fecha": "",
-      "adj_monto_able": 0,
-      "adj_resumen": "",
-      "adj_alertas": "",
-      "adj_tiene_alerta": false,
-      "oc": "Pendiente",
-      "oc_fecha": "",
-      "oc_alertas": "",
-      "adelanto": false,
-      "adelanto_monto": 0,
-      "adelanto_total_preadj": 0,
-      "adelanto_obs": "",
-      "gestion_manual": false,
-      "gestion_manual_nota": "",
-      "ampliaciones": [],
-      "tabla": null,
       "id": 600,
       "entidad": "Htal T. Alvarez",
       "nro": "LP 410-1855",
@@ -199971,11 +199930,11 @@
     },
     {
       "id": 609,
-      "entidad": "Htal Posadas de Saladillo",
+      "entidad": "Htal Posadas",
       "nro": "PA 17",
       "tipo": "Procedimiento Abreviado",
       "fecha": "2026-12-18",
-      "monto": 1223992,
+      "monto": 1313400,
       "mayor": "No",
       "zona": "Zona Sur",
       "agente": "Noe",
@@ -200007,7 +199966,137 @@
       "adelanto_total_preadj": 0,
       "adelanto_obs": "",
       "ampliaciones": []
+    },
+    {
+      "id": 610,
+      "entidad": "H.I.G.A. Dr. Diego Paroissien",
+      "nro": "PA 272",
+      "tipo": "Procedimiento Abreviado",
+      "fecha": "2026-12-16",
+      "monto": 2740000,
+      "mayor": "No",
+      "zona": "Zona Oeste",
+      "agente": "Gonzalo",
+      "etapa": "Comparativa",
+      "empate": "No",
+      "pref": "No",
+      "obs": "Todos los precios con IVA incluido. Cruce contra el Anexo III (pedido de presupuesto): el R7 pide camisolín de TNT SMS 30 g/m², manga larga, puño ajustado. R7: la base de ABLE es tela SP 30 grs, no SMS como pide el pliego. La ALT 1 de ABLE es SMS 30 grs ($795) y queda +6,7% sobre Aupres ($745, SMS 30 gr). R7: Aupres y Propato cotizan SMS 30 gr. Euro Swiss cotiza camisolín 30 grs marca Kratec sin indicar la tela. Raúl Jorge León Poggi cotizó R4, R18 y R19; no cotizó el R7. Precios tomados de las ofertas escaneadas de cada oferente.",
+      "tabla": {
+        "oferentes": [
+          "ABLE S.A.",
+          "Aupres",
+          "Euro Swiss",
+          "Propato"
+        ],
+        "renglones": [
+          {
+            "reng": "7",
+            "cant": 4000,
+            "desc": "Camisolín no estéril, no hemorrepelente, tela SP de 30 grs, descartable, manga larga, c/tiras de ajuste en cuello y cintura, puños de elástico - Marca ArgentCare",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 685,
+                "marca": "CN.OSP.100.EL.30.C - ArgentCare",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Aupres",
+                "precio": 745,
+                "marca": "SMS 30 gr no estéril",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": 1414,
+                "marca": "Kratec - 30 grs (tela no indicada)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Propato",
+                "precio": 1509.69,
+                "marca": "DIMEX - SMS 30 N/E",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "7 ALT 1",
+            "cant": 4000,
+            "desc": "Camisolín no estéril, hemorrepelente, tela SMS de 30 grs, descartable, manga larga, c/tiras de ajuste en cuello y cintura, puños de elástico - Marca ArgentCare",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 795,
+                "marca": "CN.SMS.120.EL.30.A - ArgentCare",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Aupres",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Propato",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          }
+        ],
+        "notas": "Todos los precios con IVA incluido. Cruce contra el Anexo III (pedido de presupuesto): el R7 pide camisolín de TNT SMS 30 g/m², manga larga, puño ajustado. R7: la base de ABLE es tela SP 30 grs, no SMS como pide el pliego. La ALT 1 de ABLE es SMS 30 grs ($795) y queda +6,7% sobre Aupres ($745, SMS 30 gr). R7: Aupres y Propato cotizan SMS 30 gr. Euro Swiss cotiza camisolín 30 grs marca Kratec sin indicar la tela. Raúl Jorge León Poggi cotizó R4, R18 y R19; no cotizó el R7. Precios tomados de las ofertas escaneadas de cada oferente."
+      },
+      "preadj_fecha": "",
+      "preadj_empate_ok": "",
+      "preadj_pref_ok": "",
+      "gestion_pre": "",
+      "gestion_pre_resultado": "",
+      "adj_recibida": false,
+      "adj_fecha": "",
+      "adj_monto_able": 0,
+      "adj_resumen": "",
+      "adj_alertas": "",
+      "adj_tiene_alerta": false,
+      "gestion_post": "",
+      "gestion_post_resultado": "",
+      "oc": "Pendiente",
+      "oc_fecha": "",
+      "oc_alertas": "",
+      "creado": "2026-12-16T16:49:27.685Z",
+      "gestion_manual": false,
+      "gestion_manual_nota": "",
+      "adelanto": false,
+      "adelanto_monto": 0,
+      "adelanto_total_preadj": 0,
+      "adelanto_obs": "",
+      "ampliaciones": []
     }
   ],
-  "nextId": 610
+  "nextId": 611
 }
