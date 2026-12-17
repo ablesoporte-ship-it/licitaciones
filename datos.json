@@ -179150,30 +179150,19 @@
       "creado": "2026-12-01T16:51:09.092Z"
     },
     {
-      "preadj_fecha": "",
-      "preadj_empate_ok": "",
-      "preadj_pref_ok": "",
-      "renglones_preadj": null,
-      "gestion_pre": "",
-      "gestion_pre_resultado": "",
-      "gestion_post": "",
-      "gestion_post_resultado": "",
-      "adj_recibida": false,
-      "adj_fecha": "",
-      "adj_monto_able": 0,
-      "adj_resumen": "",
-      "adj_alertas": "",
-      "adj_tiene_alerta": false,
-      "oc": "Pendiente",
-      "oc_fecha": "",
-      "oc_alertas": "",
-      "adelanto": false,
-      "adelanto_monto": 0,
-      "adelanto_total_preadj": 0,
-      "adelanto_obs": "",
-      "gestion_manual": false,
-      "gestion_manual_nota": "",
-      "ampliaciones": [],
+      "id": 516,
+      "entidad": "Htal Magdalena V. de Martinez",
+      "nro": "PA 33 2DO LLAMADO",
+      "tipo": "Procedimiento Abreviado",
+      "fecha": "2026-12-09",
+      "monto": 7991960,
+      "mayor": "Sí",
+      "zona": "Zona Norte",
+      "agente": "Diego",
+      "etapa": "Pre-adjudicación",
+      "empate": "No",
+      "pref": "No",
+      "obs": "Precios tal cual de cada oferta. KIMS y Poggi no discriminan IVA (a confirmar): R25 depende de eso, porque si el precio de KIMS es neto, ABLE quedaría por debajo. Cruce contra Anexo III: R11 pide campo NO estéril y ABLE cotiza estéril. R14 pide doble envoltura (la base de ABLE es simple, la ALT 1 es doble; Igaltex cotiza doble pouch y va en ALT 1). R17 pide 90x250x50 mm por 60.000 u. y ABLE cotiza 140x50x330 mm por 31.000 u. Monto $7.991.960 (el stub dice $7.991.900).",
       "tabla": {
         "oferentes": [
           "ABLE S.A.",
@@ -179232,7 +179221,7 @@
                 "oferente": "ABLE S.A.",
                 "precio": 985,
                 "marca": "ArgentCare",
-                "bg_precio": "",
+                "bg_precio": "verde",
                 "bg_marca": "",
                 "obj": false
               },
@@ -179425,20 +179414,103 @@
         ],
         "notas": "Precios tal cual de cada oferta. KIMS y Poggi no discriminan IVA (a confirmar): R25 depende de eso, porque si el precio de KIMS es neto, ABLE quedaría por debajo. Cruce contra Anexo III: R11 pide campo NO estéril y ABLE cotiza estéril. R14 pide doble envoltura (la base de ABLE es simple, la ALT 1 es doble; Igaltex cotiza doble pouch y va en ALT 1). R17 pide 90x250x50 mm por 60.000 u. y ABLE cotiza 140x50x330 mm por 31.000 u. Monto $7.991.960 (el stub dice $7.991.900)."
       },
-      "id": 516,
-      "entidad": "Htal Magdalena V. de Martinez",
-      "nro": "PA 33 2DO LLAMADO",
-      "tipo": "Procedimiento Abreviado",
-      "fecha": "2026-12-09",
-      "monto": 7991960,
-      "mayor": "Sí",
-      "zona": "Zona Norte",
-      "agente": "Diego",
-      "etapa": "Comparativa",
-      "empate": "No",
-      "pref": "No",
-      "obs": "Precios tal cual de cada oferta. KIMS y Poggi no discriminan IVA (a confirmar): R25 depende de eso, porque si el precio de KIMS es neto, ABLE quedaría por debajo. Cruce contra Anexo III: R11 pide campo NO estéril y ABLE cotiza estéril. R14 pide doble envoltura (la base de ABLE es simple, la ALT 1 es doble; Igaltex cotiza doble pouch y va en ALT 1). R17 pide 90x250x50 mm por 60.000 u. y ABLE cotiza 140x50x330 mm por 31.000 u. Monto $7.991.960 (el stub dice $7.991.900).",
-      "creado": "2026-12-01T17:47:50.273Z"
+      "preadj_fecha": "2026-12-17",
+      "preadj_empate_ok": "N/A",
+      "preadj_pref_ok": "N/A",
+      "gestion_pre": "Aviso de preadjudicación (dictamen de la Comisión) PA 33/2027 2° llamado, EX-2026-38172572-GDEBA-HZGAMVMMSALGP: ABLE preadjudicataria de R11 y R14. Total $4.565.000 (R11 4.000 u × $985 + R14 ALT 1 doble envoltorio 250 u × $2.500). R11: ABLE único oferente, ganado. R14: se preadjudica la ALT 1 (el pliego pide doble envoltura); la base no. Sin gestión del agente. R6, R17 y R25 no preadjudicados a ABLE (ganadores probables según la comparativa).",
+      "gestion_pre_resultado": "Ganado",
+      "adj_recibida": false,
+      "adj_fecha": "",
+      "adj_monto_able": 0,
+      "adj_resumen": "",
+      "adj_alertas": "",
+      "adj_tiene_alerta": false,
+      "gestion_post": "",
+      "gestion_post_resultado": "",
+      "oc": "Pendiente",
+      "oc_fecha": "",
+      "oc_alertas": "",
+      "creado": "2026-12-01T17:47:50.273Z",
+      "renglones_preadj": [
+        {
+          "reng": "6",
+          "desc": "Resma de papel grado médico color blanco, marca Able",
+          "cant": 6,
+          "precio_able": 158300,
+          "marca": "Able",
+          "resultado": "no_adj",
+          "precio_siguiente": 128285.56,
+          "ganador_sig": "Laboratorios Igaltex S.R.L. (probable)",
+          "motivo": "menor_precio",
+          "gestion_pre": "",
+          "gestion_pre_resultado": ""
+        },
+        {
+          "reng": "11",
+          "desc": "Campo quirúrgico chico 0.90 x 0.90 mts. unidad campo quirúrgico de tela SMS de 45grs, estéril, no transparente, marca ArgentCare",
+          "cant": 4000,
+          "precio_able": 985,
+          "marca": "ArgentCare",
+          "resultado": "adj",
+          "precio_siguiente": null,
+          "ganador_sig": null,
+          "motivo": "menor_precio",
+          "gestion_pre": "",
+          "gestion_pre_resultado": ""
+        },
+        {
+          "reng": "14",
+          "desc": "Camisolín estéril en simple envoltorio, hemorrepelente tela SMS de 45Grs., descartable, desde cuello hasta debajo de las rodillas, manga larga- c/tiras de ajuste en cuello y cintura, con puños de algodón, ajustables en muñeca - marca ArgentCare",
+          "cant": 250,
+          "precio_able": 2050,
+          "marca": "ArgentCare",
+          "resultado": "no_adj",
+          "precio_siguiente": 2500,
+          "ganador_sig": "ABLE S.A. (ALT 1, doble envoltorio)",
+          "motivo": "ajustarse_a_lo_solicitado",
+          "gestion_pre": "",
+          "gestion_pre_resultado": ""
+        },
+        {
+          "reng": "14 ALT 1",
+          "desc": "Camisolín estéril en doble envoltorio, hemorrepelente tela SMS de 45Grs., descartable, desde cuello hasta debajo de las rodillas, manga larga- c/tiras de ajuste en cuello y cintura, con puños de algodón, ajustables en muñeca - marca ArgentCare",
+          "cant": 250,
+          "precio_able": 2500,
+          "marca": "ArgentCare",
+          "resultado": "adj",
+          "precio_siguiente": 2757.1,
+          "ganador_sig": "Laboratorios Igaltex S.R.L.",
+          "motivo": "menor_precio",
+          "gestion_pre": "",
+          "gestion_pre_resultado": ""
+        },
+        {
+          "reng": "17",
+          "desc": "Bolsa de papel grado médico de 140mm x 50mm x 330mm con indicador químico de calor húmedo, marca Able",
+          "cant": 31000,
+          "precio_able": 75.46,
+          "marca": "Able",
+          "resultado": "no_adj",
+          "precio_siguiente": 38.8,
+          "ganador_sig": "Laboratorios Igaltex S.R.L. (probable)",
+          "motivo": "menor_precio",
+          "gestion_pre": "",
+          "gestion_pre_resultado": ""
+        },
+        {
+          "reng": "25",
+          "desc": "Bobina de pouch de papel de uso médico liso y lamina transparente de 300mm x 200mts con indicador químico de calor húmedo + ETO, marca Able",
+          "cant": 4,
+          "precio_able": 62600,
+          "marca": "Able",
+          "resultado": "no_adj",
+          "precio_siguiente": 55000,
+          "ganador_sig": "KIMS S.R.L. (probable)",
+          "motivo": "menor_precio",
+          "gestion_pre": "",
+          "gestion_pre_resultado": ""
+        }
+      ]
     },
     {
       "preadj_fecha": "2026-12-15",
@@ -190977,47 +191049,6 @@
       "creado": "2026-12-07T18:17:14.578Z"
     },
     {
-      "preadj_fecha": "",
-      "preadj_empate_ok": "",
-      "preadj_pref_ok": "",
-      "renglones_preadj": null,
-      "gestion_pre": "",
-      "gestion_pre_resultado": "",
-      "gestion_post": "",
-      "gestion_post_resultado": "",
-      "adj_recibida": false,
-      "adj_fecha": "",
-      "adj_monto_able": 0,
-      "adj_resumen": "",
-      "adj_alertas": "",
-      "adj_tiene_alerta": false,
-      "oc": "Pendiente",
-      "oc_fecha": "",
-      "oc_alertas": "",
-      "adelanto": false,
-      "adelanto_monto": 0,
-      "adelanto_total_preadj": 0,
-      "adelanto_obs": "",
-      "gestion_manual": false,
-      "gestion_manual_nota": "",
-      "ampliaciones": [],
-      "tabla": null,
-      "id": 555,
-      "entidad": "H.I.E.A.C. San Juan de Dios",
-      "nro": "PA 30",
-      "tipo": "Procedimiento Abreviado",
-      "fecha": "2026-12-14",
-      "monto": 9540000,
-      "mayor": "Sí",
-      "zona": "Zona Sur",
-      "agente": "Noe",
-      "etapa": "Pendiente",
-      "empate": "",
-      "pref": "",
-      "obs": "",
-      "creado": "2026-12-07T18:20:02.190Z"
-    },
-    {
       "preadj_fecha": "2026-12-09",
       "preadj_empate_ok": "N/A",
       "preadj_pref_ok": "N/A",
@@ -201031,47 +201062,6 @@
       "gestion_manual_nota": "",
       "ampliaciones": [],
       "tabla": null,
-      "id": 585,
-      "entidad": "Htal Estela Carlotto",
-      "nro": "LP 3",
-      "tipo": "Privada",
-      "fecha": "2026-12-17",
-      "monto": 12776342,
-      "mayor": "Sí",
-      "zona": "Zona Oeste",
-      "agente": "Gonzalo",
-      "etapa": "Pendiente",
-      "empate": "",
-      "pref": "",
-      "obs": "",
-      "creado": "2026-12-14T15:11:49.213Z"
-    },
-    {
-      "preadj_fecha": "",
-      "preadj_empate_ok": "",
-      "preadj_pref_ok": "",
-      "renglones_preadj": null,
-      "gestion_pre": "",
-      "gestion_pre_resultado": "",
-      "gestion_post": "",
-      "gestion_post_resultado": "",
-      "adj_recibida": false,
-      "adj_fecha": "",
-      "adj_monto_able": 0,
-      "adj_resumen": "",
-      "adj_alertas": "",
-      "adj_tiene_alerta": false,
-      "oc": "Pendiente",
-      "oc_fecha": "",
-      "oc_alertas": "",
-      "adelanto": false,
-      "adelanto_monto": 0,
-      "adelanto_total_preadj": 0,
-      "adelanto_obs": "",
-      "gestion_manual": false,
-      "gestion_manual_nota": "",
-      "ampliaciones": [],
-      "tabla": null,
       "id": 586,
       "entidad": "PAMI UGL X Lanus 3016",
       "nro": "CA 3016",
@@ -208515,7 +208505,553 @@
       "adelanto_total_preadj": 0,
       "adelanto_obs": "",
       "ampliaciones": []
+    },
+    {
+      "id": 614,
+      "entidad": "H.I.E.A.C. San Juan de Dios",
+      "nro": "PA 30",
+      "tipo": "Procedimiento Abreviado",
+      "fecha": "2026-12-14",
+      "monto": 9540000,
+      "mayor": "Sí",
+      "zona": "Zona Sur",
+      "agente": "Noe",
+      "etapa": "Comparativa",
+      "empate": "No",
+      "pref": "No",
+      "obs": "Todos los precios con IVA incluido. Comparativa armada desde el cuadro comparativo de ofertas del hospital y el Excel de la oferta de ABLE. Solo se muestra el R7, único renglón que cotiza ABLE. R7: el renglón pide puños de algodón elastizados (no indica gramaje). La base de ABLE es con puño de elástico; la ALT 1 es con puño de algodón y la ALT 2 es SMS 45 grs con puño de algodón. Euro Swiss (Kratec) y Dealer Médica (Clother) cotizan SMS 45 grs y van en la fila base. Las ALT de ABLE van solas.",
+      "tabla": {
+        "oferentes": [
+          "ABLE S.A.",
+          "Euro Swiss",
+          "Dealer Médica"
+        ],
+        "renglones": [
+          {
+            "reng": "7",
+            "cant": 12000,
+            "desc": "Camisolín no estéril, hemorrepelente, SMS 30 grs, manga larga, tiras en cuello y cintura, puños de elástico - marca ArgentCare",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 795,
+                "marca": "CN.SMS.120.EL.30.A - ArgentCare",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": 2050,
+                "marca": "KRATEC (SMS 45 grs)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Dealer Médica",
+                "precio": 2536.16,
+                "marca": "CLOTHER (SMS 45 grs)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "7 ALT 1",
+            "cant": 12000,
+            "desc": "Camisolín no estéril, hemorrepelente, SMS 30 grs, puños de algodón - marca ArgentCare",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 855,
+                "marca": "CN.SMS.120.AL.30.A - ArgentCare",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Dealer Médica",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "7 ALT 2",
+            "cant": 12000,
+            "desc": "Camisolín no estéril, hemorrepelente, SMS 45 grs, puños de algodón - marca ArgentCare",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 1280,
+                "marca": "C.SMS.120.ALG.45.A - ArgentCare",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Dealer Médica",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          }
+        ],
+        "notas": "Todos los precios con IVA incluido. Comparativa armada desde el cuadro comparativo de ofertas del hospital y el Excel de la oferta de ABLE. Solo se muestra el R7, único renglón que cotiza ABLE. R7: el renglón pide puños de algodón elastizados (no indica gramaje). La base de ABLE es con puño de elástico; la ALT 1 es con puño de algodón y la ALT 2 es SMS 45 grs con puño de algodón. Euro Swiss (Kratec) y Dealer Médica (Clother) cotizan SMS 45 grs y van en la fila base. Las ALT de ABLE van solas."
+      },
+      "preadj_fecha": "",
+      "preadj_empate_ok": "",
+      "preadj_pref_ok": "",
+      "gestion_pre": "",
+      "gestion_pre_resultado": "",
+      "adj_recibida": false,
+      "adj_fecha": "",
+      "adj_monto_able": 0,
+      "adj_resumen": "",
+      "adj_alertas": "",
+      "adj_tiene_alerta": false,
+      "gestion_post": "",
+      "gestion_post_resultado": "",
+      "oc": "Pendiente",
+      "oc_fecha": "",
+      "oc_alertas": "",
+      "creado": "2026-12-17T16:04:07.625Z",
+      "gestion_manual": false,
+      "gestion_manual_nota": "",
+      "adelanto": false,
+      "adelanto_monto": 0,
+      "adelanto_total_preadj": 0,
+      "adelanto_obs": "",
+      "ampliaciones": []
+    },
+    {
+      "id": 615,
+      "entidad": "Htal Estela B. de Carlotto",
+      "nro": "LP 3",
+      "tipo": "Procedimiento Abreviado",
+      "fecha": "2026-12-17",
+      "monto": 12776342,
+      "mayor": "Sí",
+      "zona": "Zona Oeste",
+      "agente": "Gonzalo",
+      "etapa": "Comparativa",
+      "empate": "No",
+      "pref": "",
+      "obs": "Todos los precios con IVA incluido. Comparativa armada desde las ofertas escaneadas y el Anexo III. Solo se muestran los renglones que cotiza ABLE (R21, R27, R29, R48, R49 y R60). Total oferta ABLE $48.056.342. R21: el pliego pide bajalengua pediátrico; ABLE cotiza bajalenguas adultos. R27: el pliego pide puños de algodón elastizados (c/puño 80 gr). La base de ABLE es con puño de elástico; ALT 1 puño de algodón, ALT 2 SMS 45 grs, ALT 3 SP 30 grs. Martorani cotiza SMS 22 grs (Pemed) y va en la fila base. R29: el pliego pide 40 o 60 g no estéril; ABLE cotiza SMS 45 grs estéril. R49: Martorani y Euro Swiss cotizan por par y van en la ALT 1 (par) de ABLE.",
+      "tabla": {
+        "oferentes": [
+          "ABLE S.A.",
+          "Martorani",
+          "Euro Swiss"
+        ],
+        "renglones": [
+          {
+            "reng": "21",
+            "cant": 1200,
+            "desc": "Bajalengua pediátrico de madera por unidad (equivale a 12 bolsas de 100 unidades)",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 10.18,
+                "marca": "BAJA.AD.U - ABLE (adultos)",
+                "bg_precio": "naranja",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": 9.95,
+                "marca": "AURINCO (Uruguay)",
+                "bg_precio": "naranja",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "27",
+            "cant": 12000,
+            "desc": "Camisolín no estéril, hemorrepelente, SMS 30 grs, manga larga, tiras en cuello y cintura, puños de elástico - marca ArgentCare",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 795,
+                "marca": "CN.SMS.120.EL.30.A - ArgentCare",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": 698.8,
+                "marca": "PEMED (SMS 22 grs)",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "27 ALT 1",
+            "cant": 12000,
+            "desc": "Camisolín no estéril, hemorrepelente, SMS 30 grs, puños de algodón - marca ArgentCare",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 855,
+                "marca": "CN.SMS.120.AL.30.A - ArgentCare",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "27 ALT 2",
+            "cant": 12000,
+            "desc": "Camisolín no estéril, hemorrepelente, SMS 45 grs, puños de algodón - marca ArgentCare",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 1280,
+                "marca": "C.SMS.120.ALG.45.A - ArgentCare",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "27 ALT 3",
+            "cant": 12000,
+            "desc": "Camisolín no estéril, no hemorrepelente, SP 30 grs, puños de elástico - marca ArgentCare",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 670,
+                "marca": "CN.OSP.100.EL.30.C - ArgentCare",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "29",
+            "cant": 1800,
+            "desc": "Campo quirúrgico chico 0,90 x 0,90 mts, 40 o 60 g, no estéril",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 1060,
+                "marca": "CAMPO.9090.EST - ArgentCare (SMS 45 grs estéril)",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "48",
+            "cant": 12500,
+            "desc": "Cofia descartable elastizada",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 31.5,
+                "marca": "COFIA.2E.12 - ArgentCare",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": 39.9,
+                "marca": "PEMED",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": 40,
+                "marca": "EUROMIX (Euro Swiss SA)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "49",
+            "cant": 12000,
+            "desc": "Cubrecalzado (botas p/cirugía) descartable, no estéril, c/cintas ajustables, tela no tejida, hemorrepelente, no deslizable (indicar si se cotiza por par o unidad)",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 73,
+                "marca": "CUBRE.1E.40.23.A - ArgentCare (unidad)",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "49 ALT 1",
+            "cant": 12000,
+            "desc": "Par de cubrecalzados con elástico, no estériles, tela no tejida - por par",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 135,
+                "marca": "CUBRE.1E.23.PAR - ArgentCare (par)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": 139.8,
+                "marca": "PEMED (par)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": 452.35,
+                "marca": "KRATEC botas largas 30 grs (par)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "60",
+            "cant": 800,
+            "desc": "Espátula de Ayre descartable unidad",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 57.97,
+                "marca": "ESPA.001 - ABLE",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": 39.9,
+                "marca": "AURINCO (Uruguay)",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          }
+        ],
+        "notas": "Todos los precios con IVA incluido. Comparativa armada desde las ofertas escaneadas y el Anexo III. Solo se muestran los renglones que cotiza ABLE (R21, R27, R29, R48, R49 y R60). Total oferta ABLE $48.056.342. R21: el pliego pide bajalengua pediátrico; ABLE cotiza bajalenguas adultos. R27: el pliego pide puños de algodón elastizados (c/puño 80 gr). La base de ABLE es con puño de elástico; ALT 1 puño de algodón, ALT 2 SMS 45 grs, ALT 3 SP 30 grs. Martorani cotiza SMS 22 grs (Pemed) y va en la fila base. R29: el pliego pide 40 o 60 g no estéril; ABLE cotiza SMS 45 grs estéril. R49: Martorani y Euro Swiss cotizan por par y van en la ALT 1 (par) de ABLE."
+      },
+      "preadj_fecha": "",
+      "preadj_empate_ok": "",
+      "preadj_pref_ok": "",
+      "gestion_pre": "",
+      "gestion_pre_resultado": "",
+      "adj_recibida": false,
+      "adj_fecha": "",
+      "adj_monto_able": 0,
+      "adj_resumen": "",
+      "adj_alertas": "",
+      "adj_tiene_alerta": false,
+      "gestion_post": "",
+      "gestion_post_resultado": "",
+      "oc": "Pendiente",
+      "oc_fecha": "",
+      "oc_alertas": "",
+      "creado": "2026-12-17T16:49:18.088Z",
+      "gestion_manual": false,
+      "gestion_manual_nota": "",
+      "adelanto": false,
+      "adelanto_monto": 0,
+      "adelanto_total_preadj": 0,
+      "adelanto_obs": "",
+      "ampliaciones": []
+    },
+    {
+      "id": 616,
+      "entidad": "PAMI UGL X Lanus 2919-2921-2922-2923",
+      "nro": "",
+      "tipo": "",
+      "fecha": "2026-12-18",
+      "monto": 0,
+      "mayor": "No",
+      "zona": "Zona Sur",
+      "agente": "Noe",
+      "etapa": "Pendiente",
+      "empate": "",
+      "pref": "",
+      "obs": "",
+      "preadj_fecha": "",
+      "preadj_empate_ok": "",
+      "preadj_pref_ok": "",
+      "gestion_pre": "",
+      "gestion_pre_resultado": "",
+      "adj_recibida": false,
+      "adj_fecha": "",
+      "adj_monto_able": 0,
+      "adj_resumen": "",
+      "adj_alertas": "",
+      "adj_tiene_alerta": false,
+      "gestion_post": "",
+      "gestion_post_resultado": "",
+      "oc": "Pendiente",
+      "oc_fecha": "",
+      "oc_alertas": "",
+      "creado": "2026-12-17T17:05:45.517Z"
     }
   ],
-  "nextId": 614
+  "nextId": 617
 }
