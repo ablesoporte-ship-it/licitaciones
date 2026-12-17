@@ -168755,19 +168755,44 @@
       "creado": "2026-11-25T18:37:21.142Z"
     },
     {
-      "id": 478,
-      "entidad": "Htal Jose Penna",
-      "nro": "PA 286",
-      "tipo": "Procedimiento Abreviado",
-      "fecha": "2026-12-02",
-      "monto": 3128000,
-      "mayor": "No",
-      "zona": "Zona Sur",
-      "agente": "Noe",
-      "etapa": "OC",
-      "empate": "No",
-      "pref": "No",
-      "obs": "Todos los precios con IVA incluido. Precios tomados del cuadro comparativo firmado del hospital (IF-2026-44756073). R11: todos cotizan con glucómetros en comodato. EXSA ofrece Medline Evencare G2; Equipo Gemico ofrece On Call Plus, la misma marca que ABLE. R11: Euro Swiss no indica marca (1 glucómetro cada 1.000 tiras). R11: ABLE queda +56,4% sobre EXSA ($200).",
+      "preadj_fecha": "2026-12-16",
+      "preadj_empate_ok": "N/A",
+      "preadj_pref_ok": "N/A",
+      "renglones_preadj": [
+        {
+          "reng": "11",
+          "desc": "Tira reactiva p/determinación de glucosa - marca On Call Plus, con glucómetros en comodato",
+          "cant": 10000,
+          "precio_able": 312.8,
+          "marca": "On Call Plus",
+          "resultado": "no_adj",
+          "precio_siguiente": 200,
+          "ganador_sig": "EXSA S.R.L. (Medline Evencare G2)",
+          "motivo": "menor_precio",
+          "gestion_pre": "",
+          "gestion_pre_resultado": ""
+        }
+      ],
+      "gestion_pre": "Acta de preadjudicación PA 286/2026, 16/12/2026, pendiente en el hospital. R11 preadjudicado a EXSA S.R.L. $200 × 10.000 = $2.000.000 (ABLE $312,80, +56,4%). ABLE sin renglones preadjudicados.",
+      "gestion_pre_resultado": "Perdido",
+      "gestion_post": "",
+      "gestion_post_resultado": "",
+      "adj_recibida": false,
+      "adj_fecha": "2026-12-16",
+      "adj_monto_able": 0,
+      "adj_resumen": "ABLE no adjudicada. R11 (tiras reactivas glucosa) a EXSA S.R.L. por $2.000.000 (10.000 u × $200, Medline Evencare G2, glucómetros en comodato). ABLE cotizó $312,80 (+56,4%). Fecha tomada del acta de preadjudicación (16/12/2026), aún sin disposición.",
+      "adj_alertas": "",
+      "adj_tiene_alerta": false,
+      "oc": "No otorgada",
+      "oc_fecha": "",
+      "oc_alertas": "ABLE no gana ningún renglón. R11 preadjudicado a EXSA S.R.L. ($200 × 10.000 = $2.000.000). ABLE no recibe OC.",
+      "adelanto": false,
+      "adelanto_monto": 0,
+      "adelanto_total_preadj": 0,
+      "adelanto_obs": "",
+      "gestion_manual": false,
+      "gestion_manual_nota": "",
+      "ampliaciones": [],
       "tabla": {
         "oferentes": [
           "ABLE S.A.",
@@ -168819,38 +168844,20 @@
         ],
         "notas": "Todos los precios con IVA incluido. Precios tomados del cuadro comparativo firmado del hospital (IF-2026-44756073). R11: todos cotizan con glucómetros en comodato. EXSA ofrece Medline Evencare G2; Equipo Gemico ofrece On Call Plus, la misma marca que ABLE. R11: Euro Swiss no indica marca (1 glucómetro cada 1.000 tiras). R11: ABLE queda +56,4% sobre EXSA ($200)."
       },
-      "preadj_fecha": "2026-12-16",
-      "preadj_empate_ok": "N/A",
-      "preadj_pref_ok": "N/A",
-      "gestion_pre": "Acta de preadjudicación PA 286/2026, 16/12/2026, pendiente en el hospital. R11 preadjudicado a EXSA S.R.L. $200 × 10.000 = $2.000.000 (ABLE $312,80, +56,4%). ABLE sin renglones preadjudicados.",
-      "gestion_pre_resultado": "Perdido",
-      "adj_recibida": false,
-      "adj_fecha": "2026-12-16",
-      "adj_monto_able": 0,
-      "adj_resumen": "ABLE no adjudicada. R11 (tiras reactivas glucosa) a EXSA S.R.L. por $2.000.000 (10.000 u × $200, Medline Evencare G2, glucómetros en comodato). ABLE cotizó $312,80 (+56,4%). Fecha tomada del acta de preadjudicación (16/12/2026), aún sin disposición.",
-      "adj_alertas": "",
-      "adj_tiene_alerta": false,
-      "gestion_post": "",
-      "gestion_post_resultado": "",
-      "oc": "No otorgada",
-      "oc_fecha": "",
-      "oc_alertas": "ABLE no gana ningún renglón. R11 preadjudicado a EXSA S.R.L. ($200 × 10.000 = $2.000.000). ABLE no recibe OC.",
+      "id": 478,
+      "entidad": "Htal Jose Penna",
+      "nro": "PA 286",
+      "tipo": "Procedimiento Abreviado",
+      "fecha": "2026-12-02",
+      "monto": 3128000,
+      "mayor": "No",
+      "zona": "Zona Sur",
+      "agente": "Noe",
+      "etapa": "OC",
+      "empate": "No",
+      "pref": "No",
+      "obs": "Todos los precios con IVA incluido. Precios tomados del cuadro comparativo firmado del hospital (IF-2026-44756073). R11: todos cotizan con glucómetros en comodato. EXSA ofrece Medline Evencare G2; Equipo Gemico ofrece On Call Plus, la misma marca que ABLE. R11: Euro Swiss no indica marca (1 glucómetro cada 1.000 tiras). R11: ABLE queda +56,4% sobre EXSA ($200).",
       "creado": "2026-11-25T20:21:51.943Z",
-      "renglones_preadj": [
-        {
-          "reng": "11",
-          "desc": "Tira reactiva p/determinación de glucosa - marca On Call Plus, con glucómetros en comodato",
-          "cant": 10000,
-          "precio_able": 312.8,
-          "marca": "On Call Plus",
-          "resultado": "no_adj",
-          "precio_siguiente": 200,
-          "ganador_sig": "EXSA S.R.L. (Medline Evencare G2)",
-          "motivo": "menor_precio",
-          "gestion_pre": "",
-          "gestion_pre_resultado": ""
-        }
-      ],
       "renglones_adj": [
         {
           "reng": "11",
@@ -171450,19 +171457,30 @@
       "creado": "2026-11-27T16:11:19.793Z"
     },
     {
-      "id": 502,
-      "entidad": "Municipalidad de Esteban Echeverria",
-      "nro": "LP 27",
-      "tipo": "Procedimiento Abreviado",
-      "fecha": "2026-12-02",
-      "monto": 61433884,
-      "mayor": "Sí",
-      "zona": "Zona Sur",
-      "agente": "Noe",
-      "etapa": "Comparativa",
-      "empate": "No",
-      "pref": "No",
-      "obs": "Todos los precios con IVA incluido. Licitación municipal: sin empate técnico ni preferencia nacional, solo se marca el menor precio. Sin pliego adjunto: se cruzó contra la descripción de cada ítem del listado comparativo de la Municipalidad (todas las ofertas figuran como \"Cumple\"). Solo van los 28 renglones donde cotiza ABLE. Las ALT van solas, con el precio de quien las presenta. R18: Medpharma y Euro Swiss cotizan bajalenguas marca ABLE; Dgría. Comarsa cotiza marca ABLE en varias suturas. R24: el ítem pide botas SMS tricapa hemorrepelentes; ABLE cotiza cubrecalzado de tela no tejida. La competencia cotiza botas. R25 y R26: el ítem pide sistema de dos piezas con válvula; ABLE cotiza bolsa de urostomía de 1 pieza. R35: la ALT 1 de ABLE (SMS 30 grs, $850) no figura en el listado de la Municipalidad. Las alternativas de Pharma Express (25 grs) y Propato (40 grs) van en filas aparte. R36: la alternativa de Propato (SP 30 grs) va en fila aparte. R86: Euro Swiss cotiza clips marca ABLE a $4.521,57. R98: ABLE cotizó $5.797 el paquete de 100 espátulas ($57,97 por unidad); la Municipalidad pide 200 unidades y lo carga a $57,97 c/u. R205: el ítem dice catgut simple Nº 3.5 (métrico); ABLE cotiza N° 1. Maxsutures (Max Continental) y Medone (Igaltex) son de origen China. Precios de ABLE tomados de su Excel de oferta; los de la competencia, del listado comparativo de la Municipalidad (11/12/2026).",
+      "preadj_fecha": "",
+      "preadj_empate_ok": "",
+      "preadj_pref_ok": "",
+      "renglones_preadj": null,
+      "gestion_pre": "",
+      "gestion_pre_resultado": "",
+      "gestion_post": "",
+      "gestion_post_resultado": "",
+      "adj_recibida": false,
+      "adj_fecha": "",
+      "adj_monto_able": 0,
+      "adj_resumen": "",
+      "adj_alertas": "",
+      "adj_tiene_alerta": false,
+      "oc": "Pendiente",
+      "oc_fecha": "",
+      "oc_alertas": "",
+      "adelanto": false,
+      "adelanto_monto": 0,
+      "adelanto_total_preadj": 0,
+      "adelanto_obs": "",
+      "gestion_manual": false,
+      "gestion_manual_nota": "",
+      "ampliaciones": [],
       "tabla": {
         "oferentes": [
           "ABLE S.A.",
@@ -175417,30 +175435,20 @@
         ],
         "notas": "Todos los precios con IVA incluido. Licitación municipal: sin empate técnico ni preferencia nacional, solo se marca el menor precio. Sin pliego adjunto: se cruzó contra la descripción de cada ítem del listado comparativo de la Municipalidad (todas las ofertas figuran como \"Cumple\"). Solo van los 28 renglones donde cotiza ABLE. Las ALT van solas, con el precio de quien las presenta. R18: Medpharma y Euro Swiss cotizan bajalenguas marca ABLE; Dgría. Comarsa cotiza marca ABLE en varias suturas. R24: el ítem pide botas SMS tricapa hemorrepelentes; ABLE cotiza cubrecalzado de tela no tejida. La competencia cotiza botas. R25 y R26: el ítem pide sistema de dos piezas con válvula; ABLE cotiza bolsa de urostomía de 1 pieza. R35: la ALT 1 de ABLE (SMS 30 grs, $850) no figura en el listado de la Municipalidad. Las alternativas de Pharma Express (25 grs) y Propato (40 grs) van en filas aparte. R36: la alternativa de Propato (SP 30 grs) va en fila aparte. R86: Euro Swiss cotiza clips marca ABLE a $4.521,57. R98: ABLE cotizó $5.797 el paquete de 100 espátulas ($57,97 por unidad); la Municipalidad pide 200 unidades y lo carga a $57,97 c/u. R205: el ítem dice catgut simple Nº 3.5 (métrico); ABLE cotiza N° 1. Maxsutures (Max Continental) y Medone (Igaltex) son de origen China. Precios de ABLE tomados de su Excel de oferta; los de la competencia, del listado comparativo de la Municipalidad (11/12/2026)."
       },
-      "preadj_fecha": "",
-      "preadj_empate_ok": "",
-      "preadj_pref_ok": "",
-      "gestion_pre": "",
-      "gestion_pre_resultado": "",
-      "adj_recibida": false,
-      "adj_fecha": "",
-      "adj_monto_able": 0,
-      "adj_resumen": "",
-      "adj_alertas": "",
-      "adj_tiene_alerta": false,
-      "gestion_post": "",
-      "gestion_post_resultado": "",
-      "oc": "Pendiente",
-      "oc_fecha": "",
-      "oc_alertas": "",
-      "creado": "2026-11-30T14:33:40.080Z",
-      "gestion_manual": false,
-      "gestion_manual_nota": "",
-      "adelanto": false,
-      "adelanto_monto": 0,
-      "adelanto_total_preadj": 0,
-      "adelanto_obs": "",
-      "ampliaciones": []
+      "id": 502,
+      "entidad": "Municipalidad de Esteban Echeverria",
+      "nro": "LP 27",
+      "tipo": "Procedimiento Abreviado",
+      "fecha": "2026-12-02",
+      "monto": 61433884,
+      "mayor": "Sí",
+      "zona": "Zona Sur",
+      "agente": "Noe",
+      "etapa": "Comparativa",
+      "empate": "No",
+      "pref": "No",
+      "obs": "Todos los precios con IVA incluido. Licitación municipal: sin empate técnico ni preferencia nacional, solo se marca el menor precio. Sin pliego adjunto: se cruzó contra la descripción de cada ítem del listado comparativo de la Municipalidad (todas las ofertas figuran como \"Cumple\"). Solo van los 28 renglones donde cotiza ABLE. Las ALT van solas, con el precio de quien las presenta. R18: Medpharma y Euro Swiss cotizan bajalenguas marca ABLE; Dgría. Comarsa cotiza marca ABLE en varias suturas. R24: el ítem pide botas SMS tricapa hemorrepelentes; ABLE cotiza cubrecalzado de tela no tejida. La competencia cotiza botas. R25 y R26: el ítem pide sistema de dos piezas con válvula; ABLE cotiza bolsa de urostomía de 1 pieza. R35: la ALT 1 de ABLE (SMS 30 grs, $850) no figura en el listado de la Municipalidad. Las alternativas de Pharma Express (25 grs) y Propato (40 grs) van en filas aparte. R36: la alternativa de Propato (SP 30 grs) va en fila aparte. R86: Euro Swiss cotiza clips marca ABLE a $4.521,57. R98: ABLE cotizó $5.797 el paquete de 100 espátulas ($57,97 por unidad); la Municipalidad pide 200 unidades y lo carga a $57,97 c/u. R205: el ítem dice catgut simple Nº 3.5 (métrico); ABLE cotiza N° 1. Maxsutures (Max Continental) y Medone (Igaltex) son de origen China. Precios de ABLE tomados de su Excel de oferta; los de la competencia, del listado comparativo de la Municipalidad (11/12/2026).",
+      "creado": "2026-11-30T14:33:40.080Z"
     },
     {
       "preadj_fecha": "",
@@ -179755,19 +179763,109 @@
       "creado": "2026-12-01T16:51:09.092Z"
     },
     {
-      "id": 516,
-      "entidad": "Htal Magdalena V. de Martinez",
-      "nro": "PA 33 2DO LLAMADO",
-      "tipo": "Procedimiento Abreviado",
-      "fecha": "2026-12-09",
-      "monto": 7991960,
-      "mayor": "Sí",
-      "zona": "Zona Norte",
-      "agente": "Diego",
-      "etapa": "Pre-adjudicación",
-      "empate": "No",
-      "pref": "No",
-      "obs": "Precios tal cual de cada oferta. KIMS y Poggi no discriminan IVA (a confirmar): R25 depende de eso, porque si el precio de KIMS es neto, ABLE quedaría por debajo. Cruce contra Anexo III: R11 pide campo NO estéril y ABLE cotiza estéril. R14 pide doble envoltura (la base de ABLE es simple, la ALT 1 es doble; Igaltex cotiza doble pouch y va en ALT 1). R17 pide 90x250x50 mm por 60.000 u. y ABLE cotiza 140x50x330 mm por 31.000 u. Monto $7.991.960 (el stub dice $7.991.900).",
+      "preadj_fecha": "2026-12-17",
+      "preadj_empate_ok": "N/A",
+      "preadj_pref_ok": "N/A",
+      "renglones_preadj": [
+        {
+          "reng": "6",
+          "desc": "Resma de papel grado médico color blanco, marca Able",
+          "cant": 6,
+          "precio_able": 158300,
+          "marca": "Able",
+          "resultado": "no_adj",
+          "precio_siguiente": 128285.56,
+          "ganador_sig": "Laboratorios Igaltex S.R.L. (probable)",
+          "motivo": "menor_precio",
+          "gestion_pre": "",
+          "gestion_pre_resultado": ""
+        },
+        {
+          "reng": "11",
+          "desc": "Campo quirúrgico chico 0.90 x 0.90 mts. unidad campo quirúrgico de tela SMS de 45grs, estéril, no transparente, marca ArgentCare",
+          "cant": 4000,
+          "precio_able": 985,
+          "marca": "ArgentCare",
+          "resultado": "adj",
+          "precio_siguiente": null,
+          "ganador_sig": null,
+          "motivo": "menor_precio",
+          "gestion_pre": "",
+          "gestion_pre_resultado": ""
+        },
+        {
+          "reng": "14",
+          "desc": "Camisolín estéril en simple envoltorio, hemorrepelente tela SMS de 45Grs., descartable, desde cuello hasta debajo de las rodillas, manga larga- c/tiras de ajuste en cuello y cintura, con puños de algodón, ajustables en muñeca - marca ArgentCare",
+          "cant": 250,
+          "precio_able": 2050,
+          "marca": "ArgentCare",
+          "resultado": "no_adj",
+          "precio_siguiente": 2500,
+          "ganador_sig": "ABLE S.A. (ALT 1, doble envoltorio)",
+          "motivo": "ajustarse_a_lo_solicitado",
+          "gestion_pre": "",
+          "gestion_pre_resultado": ""
+        },
+        {
+          "reng": "14 ALT 1",
+          "desc": "Camisolín estéril en doble envoltorio, hemorrepelente tela SMS de 45Grs., descartable, desde cuello hasta debajo de las rodillas, manga larga- c/tiras de ajuste en cuello y cintura, con puños de algodón, ajustables en muñeca - marca ArgentCare",
+          "cant": 250,
+          "precio_able": 2500,
+          "marca": "ArgentCare",
+          "resultado": "adj",
+          "precio_siguiente": 2757.1,
+          "ganador_sig": "Laboratorios Igaltex S.R.L.",
+          "motivo": "menor_precio",
+          "gestion_pre": "",
+          "gestion_pre_resultado": ""
+        },
+        {
+          "reng": "17",
+          "desc": "Bolsa de papel grado médico de 140mm x 50mm x 330mm con indicador químico de calor húmedo, marca Able",
+          "cant": 31000,
+          "precio_able": 75.46,
+          "marca": "Able",
+          "resultado": "no_adj",
+          "precio_siguiente": 38.8,
+          "ganador_sig": "Laboratorios Igaltex S.R.L. (probable)",
+          "motivo": "menor_precio",
+          "gestion_pre": "",
+          "gestion_pre_resultado": ""
+        },
+        {
+          "reng": "25",
+          "desc": "Bobina de pouch de papel de uso médico liso y lamina transparente de 300mm x 200mts con indicador químico de calor húmedo + ETO, marca Able",
+          "cant": 4,
+          "precio_able": 62600,
+          "marca": "Able",
+          "resultado": "no_adj",
+          "precio_siguiente": 55000,
+          "ganador_sig": "KIMS S.R.L. (probable)",
+          "motivo": "menor_precio",
+          "gestion_pre": "",
+          "gestion_pre_resultado": ""
+        }
+      ],
+      "gestion_pre": "Aviso de preadjudicación (dictamen de la Comisión) PA 33/2027 2° llamado, EX-2026-38172572-GDEBA-HZGAMVMMSALGP: ABLE preadjudicataria de R11 y R14. Total $4.565.000 (R11 4.000 u × $985 + R14 ALT 1 doble envoltorio 250 u × $2.500). R11: ABLE único oferente, ganado. R14: se preadjudica la ALT 1 (el pliego pide doble envoltura); la base no. Sin gestión del agente. R6, R17 y R25 no preadjudicados a ABLE (ganadores probables según la comparativa).",
+      "gestion_pre_resultado": "Ganado",
+      "gestion_post": "",
+      "gestion_post_resultado": "",
+      "adj_recibida": false,
+      "adj_fecha": "",
+      "adj_monto_able": 0,
+      "adj_resumen": "",
+      "adj_alertas": "",
+      "adj_tiene_alerta": false,
+      "oc": "Pendiente",
+      "oc_fecha": "",
+      "oc_alertas": "",
+      "adelanto": false,
+      "adelanto_monto": 0,
+      "adelanto_total_preadj": 0,
+      "adelanto_obs": "",
+      "gestion_manual": false,
+      "gestion_manual_nota": "",
+      "ampliaciones": [],
       "tabla": {
         "oferentes": [
           "ABLE S.A.",
@@ -180019,103 +180117,20 @@
         ],
         "notas": "Precios tal cual de cada oferta. KIMS y Poggi no discriminan IVA (a confirmar): R25 depende de eso, porque si el precio de KIMS es neto, ABLE quedaría por debajo. Cruce contra Anexo III: R11 pide campo NO estéril y ABLE cotiza estéril. R14 pide doble envoltura (la base de ABLE es simple, la ALT 1 es doble; Igaltex cotiza doble pouch y va en ALT 1). R17 pide 90x250x50 mm por 60.000 u. y ABLE cotiza 140x50x330 mm por 31.000 u. Monto $7.991.960 (el stub dice $7.991.900)."
       },
-      "preadj_fecha": "2026-12-17",
-      "preadj_empate_ok": "N/A",
-      "preadj_pref_ok": "N/A",
-      "gestion_pre": "Aviso de preadjudicación (dictamen de la Comisión) PA 33/2027 2° llamado, EX-2026-38172572-GDEBA-HZGAMVMMSALGP: ABLE preadjudicataria de R11 y R14. Total $4.565.000 (R11 4.000 u × $985 + R14 ALT 1 doble envoltorio 250 u × $2.500). R11: ABLE único oferente, ganado. R14: se preadjudica la ALT 1 (el pliego pide doble envoltura); la base no. Sin gestión del agente. R6, R17 y R25 no preadjudicados a ABLE (ganadores probables según la comparativa).",
-      "gestion_pre_resultado": "Ganado",
-      "adj_recibida": false,
-      "adj_fecha": "",
-      "adj_monto_able": 0,
-      "adj_resumen": "",
-      "adj_alertas": "",
-      "adj_tiene_alerta": false,
-      "gestion_post": "",
-      "gestion_post_resultado": "",
-      "oc": "Pendiente",
-      "oc_fecha": "",
-      "oc_alertas": "",
-      "creado": "2026-12-01T17:47:50.273Z",
-      "renglones_preadj": [
-        {
-          "reng": "6",
-          "desc": "Resma de papel grado médico color blanco, marca Able",
-          "cant": 6,
-          "precio_able": 158300,
-          "marca": "Able",
-          "resultado": "no_adj",
-          "precio_siguiente": 128285.56,
-          "ganador_sig": "Laboratorios Igaltex S.R.L. (probable)",
-          "motivo": "menor_precio",
-          "gestion_pre": "",
-          "gestion_pre_resultado": ""
-        },
-        {
-          "reng": "11",
-          "desc": "Campo quirúrgico chico 0.90 x 0.90 mts. unidad campo quirúrgico de tela SMS de 45grs, estéril, no transparente, marca ArgentCare",
-          "cant": 4000,
-          "precio_able": 985,
-          "marca": "ArgentCare",
-          "resultado": "adj",
-          "precio_siguiente": null,
-          "ganador_sig": null,
-          "motivo": "menor_precio",
-          "gestion_pre": "",
-          "gestion_pre_resultado": ""
-        },
-        {
-          "reng": "14",
-          "desc": "Camisolín estéril en simple envoltorio, hemorrepelente tela SMS de 45Grs., descartable, desde cuello hasta debajo de las rodillas, manga larga- c/tiras de ajuste en cuello y cintura, con puños de algodón, ajustables en muñeca - marca ArgentCare",
-          "cant": 250,
-          "precio_able": 2050,
-          "marca": "ArgentCare",
-          "resultado": "no_adj",
-          "precio_siguiente": 2500,
-          "ganador_sig": "ABLE S.A. (ALT 1, doble envoltorio)",
-          "motivo": "ajustarse_a_lo_solicitado",
-          "gestion_pre": "",
-          "gestion_pre_resultado": ""
-        },
-        {
-          "reng": "14 ALT 1",
-          "desc": "Camisolín estéril en doble envoltorio, hemorrepelente tela SMS de 45Grs., descartable, desde cuello hasta debajo de las rodillas, manga larga- c/tiras de ajuste en cuello y cintura, con puños de algodón, ajustables en muñeca - marca ArgentCare",
-          "cant": 250,
-          "precio_able": 2500,
-          "marca": "ArgentCare",
-          "resultado": "adj",
-          "precio_siguiente": 2757.1,
-          "ganador_sig": "Laboratorios Igaltex S.R.L.",
-          "motivo": "menor_precio",
-          "gestion_pre": "",
-          "gestion_pre_resultado": ""
-        },
-        {
-          "reng": "17",
-          "desc": "Bolsa de papel grado médico de 140mm x 50mm x 330mm con indicador químico de calor húmedo, marca Able",
-          "cant": 31000,
-          "precio_able": 75.46,
-          "marca": "Able",
-          "resultado": "no_adj",
-          "precio_siguiente": 38.8,
-          "ganador_sig": "Laboratorios Igaltex S.R.L. (probable)",
-          "motivo": "menor_precio",
-          "gestion_pre": "",
-          "gestion_pre_resultado": ""
-        },
-        {
-          "reng": "25",
-          "desc": "Bobina de pouch de papel de uso médico liso y lamina transparente de 300mm x 200mts con indicador químico de calor húmedo + ETO, marca Able",
-          "cant": 4,
-          "precio_able": 62600,
-          "marca": "Able",
-          "resultado": "no_adj",
-          "precio_siguiente": 55000,
-          "ganador_sig": "KIMS S.R.L. (probable)",
-          "motivo": "menor_precio",
-          "gestion_pre": "",
-          "gestion_pre_resultado": ""
-        }
-      ]
+      "id": 516,
+      "entidad": "Htal Magdalena V. de Martinez",
+      "nro": "PA 33 2DO LLAMADO",
+      "tipo": "Procedimiento Abreviado",
+      "fecha": "2026-12-09",
+      "monto": 7991960,
+      "mayor": "Sí",
+      "zona": "Zona Norte",
+      "agente": "Diego",
+      "etapa": "Pre-adjudicación",
+      "empate": "No",
+      "pref": "No",
+      "obs": "Precios tal cual de cada oferta. KIMS y Poggi no discriminan IVA (a confirmar): R25 depende de eso, porque si el precio de KIMS es neto, ABLE quedaría por debajo. Cruce contra Anexo III: R11 pide campo NO estéril y ABLE cotiza estéril. R14 pide doble envoltura (la base de ABLE es simple, la ALT 1 es doble; Igaltex cotiza doble pouch y va en ALT 1). R17 pide 90x250x50 mm por 60.000 u. y ABLE cotiza 140x50x330 mm por 31.000 u. Monto $7.991.960 (el stub dice $7.991.900).",
+      "creado": "2026-12-01T17:47:50.273Z"
     },
     {
       "preadj_fecha": "2026-12-15",
@@ -183127,19 +183142,30 @@
       "creado": "2026-12-02T21:04:13.558Z"
     },
     {
-      "id": 529,
-      "entidad": "Htal Simplemente Evita",
-      "nro": "PA 25",
-      "tipo": "Procedimiento Abreviado",
-      "fecha": "2026-12-11",
-      "monto": 14108850,
-      "mayor": "Sí",
-      "zona": "Zona Oeste",
-      "agente": "Gonzalo",
-      "etapa": "Comparativa",
-      "empate": "No",
-      "pref": "",
-      "obs": "Todos los precios con IVA incluido. Comparativa armada desde el cuadro comparativo del hospital (Listado de ofertas LIC 25/2027) y la oferta de ABLE. Sin pliego técnico: se cruzó contra la descripción de cada renglón. Preferencia nacional: R6 (+4,6% vs Igaltex, Medone origen China), R7 (+3,7%) y R8 (+6,2%) vs Max Continental (Maxsutures, origen China). Origen confirmado por Liliana. R16 y R17: Igaltex cotiza calibre 2/0 (R16) y 3/0 (R17); el renglón pide calibre 2 y 1. Marcado (obj). En R17 Igaltex ($1.201,50) queda por debajo de ABLE ($1.210). R4: el renglón pide catgut N°2 de 1,5 m (sin aguja). Cirugía Argentina cotiza con aguja HR40 y hebra de 70 cm, igual a la ALT 1 de ABLE. R8: el renglón pide aguja de 13 mm; ABLE, Cardiopack cotizan 15 mm y Cirugía Argentina 13 mm. R9: pide 150 cm y 40 mm; Igaltex cotiza 37 mm y 75 cm. R11: Max cotiza aguja de 27 mm. R12: pide 1 aguja; Igaltex y Cirugía Argentina cotizan 2 agujas. R13: Cardiopack cotiza 2 agujas 3/8 de 13 mm, igual a la ALT 1 de ABLE. R18: Cardiopack cotiza hebra de 45 cm (pide 70 cm). R19: pide hebra de 45 cm, ABLE cotiza 70 cm. R10: el renglón dice sin aguja, pero la observación del hospital pide polipropileno calibre 2 con aguja. Renglón 20 desierto. ABLE no cotizó R5, R14, R15, R22 a R25 y R27.",
+      "preadj_fecha": "",
+      "preadj_empate_ok": "",
+      "preadj_pref_ok": "",
+      "renglones_preadj": null,
+      "gestion_pre": "",
+      "gestion_pre_resultado": "",
+      "gestion_post": "",
+      "gestion_post_resultado": "",
+      "adj_recibida": false,
+      "adj_fecha": "",
+      "adj_monto_able": 0,
+      "adj_resumen": "",
+      "adj_alertas": "",
+      "adj_tiene_alerta": false,
+      "oc": "Pendiente",
+      "oc_fecha": "",
+      "oc_alertas": "",
+      "adelanto": false,
+      "adelanto_monto": 0,
+      "adelanto_total_preadj": 0,
+      "adelanto_obs": "",
+      "gestion_manual": false,
+      "gestion_manual_nota": "",
+      "ampliaciones": [],
       "tabla": {
         "oferentes": [
           "ABLE S.A.",
@@ -184665,30 +184691,20 @@
         ],
         "notas": "Todos los precios con IVA incluido. Comparativa armada desde el cuadro comparativo del hospital (Listado de ofertas LIC 25/2027) y la oferta de ABLE. Sin pliego técnico: se cruzó contra la descripción de cada renglón. Preferencia nacional: R6 (+4,6% vs Igaltex, Medone origen China), R7 (+3,7%) y R8 (+6,2%) vs Max Continental (Maxsutures, origen China). Origen confirmado por Liliana. R16 y R17: Igaltex cotiza calibre 2/0 (R16) y 3/0 (R17); el renglón pide calibre 2 y 1. Marcado (obj). En R17 Igaltex ($1.201,50) queda por debajo de ABLE ($1.210). R4: el renglón pide catgut N°2 de 1,5 m (sin aguja). Cirugía Argentina cotiza con aguja HR40 y hebra de 70 cm, igual a la ALT 1 de ABLE. R8: el renglón pide aguja de 13 mm; ABLE, Cardiopack cotizan 15 mm y Cirugía Argentina 13 mm. R9: pide 150 cm y 40 mm; Igaltex cotiza 37 mm y 75 cm. R11: Max cotiza aguja de 27 mm. R12: pide 1 aguja; Igaltex y Cirugía Argentina cotizan 2 agujas. R13: Cardiopack cotiza 2 agujas 3/8 de 13 mm, igual a la ALT 1 de ABLE. R18: Cardiopack cotiza hebra de 45 cm (pide 70 cm). R19: pide hebra de 45 cm, ABLE cotiza 70 cm. R10: el renglón dice sin aguja, pero la observación del hospital pide polipropileno calibre 2 con aguja. Renglón 20 desierto. ABLE no cotizó R5, R14, R15, R22 a R25 y R27."
       },
-      "preadj_fecha": "",
-      "preadj_empate_ok": "",
-      "preadj_pref_ok": "",
-      "gestion_pre": "",
-      "gestion_pre_resultado": "",
-      "adj_recibida": false,
-      "adj_fecha": "",
-      "adj_monto_able": 0,
-      "adj_resumen": "",
-      "adj_alertas": "",
-      "adj_tiene_alerta": false,
-      "gestion_post": "",
-      "gestion_post_resultado": "",
-      "oc": "Pendiente",
-      "oc_fecha": "",
-      "oc_alertas": "",
-      "creado": "2026-12-03T11:48:27.694Z",
-      "gestion_manual": false,
-      "gestion_manual_nota": "",
-      "adelanto": false,
-      "adelanto_monto": 0,
-      "adelanto_total_preadj": 0,
-      "adelanto_obs": "",
-      "ampliaciones": []
+      "id": 529,
+      "entidad": "Htal Simplemente Evita",
+      "nro": "PA 25",
+      "tipo": "Procedimiento Abreviado",
+      "fecha": "2026-12-11",
+      "monto": 14108850,
+      "mayor": "Sí",
+      "zona": "Zona Oeste",
+      "agente": "Gonzalo",
+      "etapa": "Comparativa",
+      "empate": "No",
+      "pref": "",
+      "obs": "Todos los precios con IVA incluido. Comparativa armada desde el cuadro comparativo del hospital (Listado de ofertas LIC 25/2027) y la oferta de ABLE. Sin pliego técnico: se cruzó contra la descripción de cada renglón. Preferencia nacional: R6 (+4,6% vs Igaltex, Medone origen China), R7 (+3,7%) y R8 (+6,2%) vs Max Continental (Maxsutures, origen China). Origen confirmado por Liliana. R16 y R17: Igaltex cotiza calibre 2/0 (R16) y 3/0 (R17); el renglón pide calibre 2 y 1. Marcado (obj). En R17 Igaltex ($1.201,50) queda por debajo de ABLE ($1.210). R4: el renglón pide catgut N°2 de 1,5 m (sin aguja). Cirugía Argentina cotiza con aguja HR40 y hebra de 70 cm, igual a la ALT 1 de ABLE. R8: el renglón pide aguja de 13 mm; ABLE, Cardiopack cotizan 15 mm y Cirugía Argentina 13 mm. R9: pide 150 cm y 40 mm; Igaltex cotiza 37 mm y 75 cm. R11: Max cotiza aguja de 27 mm. R12: pide 1 aguja; Igaltex y Cirugía Argentina cotizan 2 agujas. R13: Cardiopack cotiza 2 agujas 3/8 de 13 mm, igual a la ALT 1 de ABLE. R18: Cardiopack cotiza hebra de 45 cm (pide 70 cm). R19: pide hebra de 45 cm, ABLE cotiza 70 cm. R10: el renglón dice sin aguja, pero la observación del hospital pide polipropileno calibre 2 con aguja. Renglón 20 desierto. ABLE no cotizó R5, R14, R15, R22 a R25 y R27.",
+      "creado": "2026-12-03T11:48:27.694Z"
     },
     {
       "preadj_fecha": "",
@@ -190918,19 +190934,30 @@
       "creado": "2026-12-03T16:32:48.342Z"
     },
     {
-      "id": 533,
-      "entidad": "Htal de la Vega",
-      "nro": "LP 21",
-      "tipo": "Licitacion Privada",
-      "fecha": "2026-12-11",
-      "monto": 1605000,
-      "mayor": "No",
-      "zona": "Zona Oeste",
-      "agente": "Gonzalo",
-      "etapa": "Comparativa",
-      "empate": "No",
-      "pref": "No",
-      "obs": "Todos los precios con IVA incluido. Se cruzaron las ofertas contra el Anexo III del pliego. R5 pide Ligaclip LT300 con clipadora en comodato. ABLE no menciona la clipadora en su oferta; Cirugía Argentina y Sedesa la incluyen en comodato. Cirugía Argentina cotiza clip de titanio Kangji, origen China. ABLE cotiza solo el R5. Acher, Unic, KFF, Martorani y Flosan no cotizan ese renglón. No se tuvieron las ofertas de Ortopedia Capital, American Fiure, Suturas SRL, Max Continental y Corpo Médica. Precio de ABLE tomado de su Excel de oferta; los de la competencia, de las fotos de las ofertas.",
+      "preadj_fecha": "",
+      "preadj_empate_ok": "",
+      "preadj_pref_ok": "",
+      "renglones_preadj": null,
+      "gestion_pre": "",
+      "gestion_pre_resultado": "",
+      "gestion_post": "",
+      "gestion_post_resultado": "",
+      "adj_recibida": false,
+      "adj_fecha": "",
+      "adj_monto_able": 0,
+      "adj_resumen": "",
+      "adj_alertas": "",
+      "adj_tiene_alerta": false,
+      "oc": "Pendiente",
+      "oc_fecha": "",
+      "oc_alertas": "",
+      "adelanto": false,
+      "adelanto_monto": 0,
+      "adelanto_total_preadj": 0,
+      "adelanto_obs": "",
+      "gestion_manual": false,
+      "gestion_manual_nota": "",
+      "ampliaciones": [],
       "tabla": {
         "oferentes": [
           "ABLE S.A.",
@@ -190973,22 +191000,19 @@
         ],
         "notas": "Todos los precios con IVA incluido. Se cruzaron las ofertas contra el Anexo III del pliego. R5 pide Ligaclip LT300 con clipadora en comodato. ABLE no menciona la clipadora en su oferta; Cirugía Argentina y Sedesa la incluyen en comodato. Cirugía Argentina cotiza clip de titanio Kangji, origen China. ABLE cotiza solo el R5. Acher, Unic, KFF, Martorani y Flosan no cotizan ese renglón. No se tuvieron las ofertas de Ortopedia Capital, American Fiure, Suturas SRL, Max Continental y Corpo Médica. Precio de ABLE tomado de su Excel de oferta; los de la competencia, de las fotos de las ofertas."
       },
-      "preadj_fecha": "",
-      "preadj_empate_ok": "",
-      "preadj_pref_ok": "",
-      "gestion_pre": "",
-      "gestion_pre_resultado": "",
-      "adj_recibida": false,
-      "adj_fecha": "",
-      "adj_monto_able": 0,
-      "adj_resumen": "",
-      "adj_alertas": "",
-      "adj_tiene_alerta": false,
-      "gestion_post": "",
-      "gestion_post_resultado": "",
-      "oc": "Pendiente",
-      "oc_fecha": "",
-      "oc_alertas": "",
+      "id": 533,
+      "entidad": "Htal de la Vega",
+      "nro": "LP 21",
+      "tipo": "Licitacion Privada",
+      "fecha": "2026-12-11",
+      "monto": 1605000,
+      "mayor": "No",
+      "zona": "Zona Oeste",
+      "agente": "Gonzalo",
+      "etapa": "Comparativa",
+      "empate": "No",
+      "pref": "No",
+      "obs": "Todos los precios con IVA incluido. Se cruzaron las ofertas contra el Anexo III del pliego. R5 pide Ligaclip LT300 con clipadora en comodato. ABLE no menciona la clipadora en su oferta; Cirugía Argentina y Sedesa la incluyen en comodato. Cirugía Argentina cotiza clip de titanio Kangji, origen China. ABLE cotiza solo el R5. Acher, Unic, KFF, Martorani y Flosan no cotizan ese renglón. No se tuvieron las ofertas de Ortopedia Capital, American Fiure, Suturas SRL, Max Continental y Corpo Médica. Precio de ABLE tomado de su Excel de oferta; los de la competencia, de las fotos de las ofertas.",
       "creado": "2026-12-03T18:19:14.960Z"
     },
     {
@@ -200260,61 +200284,2273 @@
       "gestion_manual": false,
       "gestion_manual_nota": "",
       "ampliaciones": [],
-      "tabla": null,
-      "id": 581,
-      "entidad": "HTAL Eva Peron",
-      "nro": "PA 250",
-      "tipo": "Procedimiento Abreviado",
-      "fecha": "2026-12-17",
-      "monto": 31949992,
-      "mayor": "Sí",
-      "zona": "Zona Norte",
-      "agente": "Diego",
-      "etapa": "Pendiente",
-      "empate": "",
-      "pref": "",
-      "obs": "",
-      "creado": "2026-12-14T11:36:13.992Z"
-    },
-    {
-      "preadj_fecha": "",
-      "preadj_empate_ok": "",
-      "preadj_pref_ok": "",
-      "renglones_preadj": null,
-      "gestion_pre": "",
-      "gestion_pre_resultado": "",
-      "gestion_post": "",
-      "gestion_post_resultado": "",
-      "adj_recibida": false,
-      "adj_fecha": "",
-      "adj_monto_able": 0,
-      "adj_resumen": "",
-      "adj_alertas": "",
-      "adj_tiene_alerta": false,
-      "oc": "Pendiente",
-      "oc_fecha": "",
-      "oc_alertas": "",
-      "adelanto": false,
-      "adelanto_monto": 0,
-      "adelanto_total_preadj": 0,
-      "adelanto_obs": "",
-      "gestion_manual": false,
-      "gestion_manual_nota": "",
-      "ampliaciones": [],
-      "tabla": null,
+      "tabla": {
+        "oferentes": [
+          "ABLE S.A.",
+          "Max Continental",
+          "Cirugía Argentina",
+          "Cardiopack",
+          "Igaltex",
+          "Martorani",
+          "Sedesa"
+        ],
+        "renglones": [
+          {
+            "reng": "1",
+            "cant": 500,
+            "desc": "Nylon monofilamento N° 4/0, aguja 20 mm 3/8 c. rev. cortante, hebra 45 cm - Surgimax",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 566,
+                "marca": "Surgimax (Ind. Arg.)",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": 588.23,
+                "marca": "MAXSUTURES (China)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cirugía Argentina",
+                "precio": 1128,
+                "marca": "TAGUM (Perú)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack",
+                "precio": 620.73,
+                "marca": "SURGIKAL (India)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": 1348.1,
+                "marca": "MERIL",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": 1803.49,
+                "marca": "ETHILON (J&J)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "1 ALT 1",
+            "cant": 500,
+            "desc": "Nylon monofilamento N° 4/0, aguja 20 mm, hebra 45 cm - ABLE",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 785,
+                "marca": "ABLE (Ind. Arg.)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cirugía Argentina",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "2",
+            "cant": 1500,
+            "desc": "Nylon monofilamento N° 2/0, aguja 20 mm 3/8 c. rev. cortante, hebra 45 cm - Surgimax",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 566,
+                "marca": "Surgimax (Ind. Arg.)",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": 586.33,
+                "marca": "MAXSUTURES (China)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cirugía Argentina",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack",
+                "precio": 620.73,
+                "marca": "SURGIKAL (India)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": 1348.1,
+                "marca": "MERIL",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": 1803.49,
+                "marca": "ETHILON (J&J)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "2 ALT 1",
+            "cant": 1500,
+            "desc": "Nylon monofilamento N° 2/0, aguja 20 mm, hebra 45 cm - ABLE",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 785,
+                "marca": "ABLE (Ind. Arg.)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cirugía Argentina",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "2 ALT Cirugía Arg.",
+            "cant": 1500,
+            "desc": "Nylon monofilamento N° 2/0, aguja DS25 (25 mm), hebra 45 cm - TAGUM (Cirugía Argentina)",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cirugía Argentina",
+                "precio": 1128,
+                "marca": "TAGUM (Perú)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "3",
+            "cant": 1800,
+            "desc": "Nylon monofilamento N° 2/0, aguja recta 60 mm rev. cortante, hebra 75 cm - Surgimax",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 566,
+                "marca": "Surgimax (Ind. Arg.)",
+                "bg_precio": "amarillo",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": 588.82,
+                "marca": "MAXSUTURES (China)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cirugía Argentina",
+                "precio": 1128,
+                "marca": "TAGUM (Perú)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": 564.18,
+                "marca": "Sin marca",
+                "bg_precio": "amarillo",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": 1348.1,
+                "marca": "MERIL",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": 1715.61,
+                "marca": "ETHILON (J&J)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "3 ALT 1",
+            "cant": 1800,
+            "desc": "Nylon monofilamento N° 2/0, aguja recta 60 mm, hebra 75 cm - ABLE",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 785,
+                "marca": "ABLE (Ind. Arg.)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cirugía Argentina",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "4",
+            "cant": 1000,
+            "desc": "Nylon monofilamento N° 3/0, aguja 20 mm 3/8 c. rev. cortante, hebra 45 cm - Surgimax",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 566,
+                "marca": "Surgimax (Ind. Arg.)",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": 588.23,
+                "marca": "MAXSUTURES (China)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cirugía Argentina",
+                "precio": 1128,
+                "marca": "TAGUM (Perú)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack",
+                "precio": 620.73,
+                "marca": "SURGIKAL (India)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": 578.74,
+                "marca": "Sin marca (aguja 30 mm)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": 1348.1,
+                "marca": "MERIL",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": 1803.49,
+                "marca": "ETHILON (J&J)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "4 ALT 1",
+            "cant": 1000,
+            "desc": "Nylon monofilamento N° 3/0, aguja 20 mm, hebra 45 cm - ABLE",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 785,
+                "marca": "ABLE (Ind. Arg.)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cirugía Argentina",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "5",
+            "cant": 500,
+            "desc": "Nylon monofilamento N° 5/0, aguja 20 mm 3/8 c. rev. cortante, hebra 45 cm - Surgimax",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 566,
+                "marca": "Surgimax (Ind. Arg.)",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": 602.79,
+                "marca": "MAXSUTURES (China)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cirugía Argentina",
+                "precio": 1128,
+                "marca": "TAGUM (Perú)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack",
+                "precio": 620.73,
+                "marca": "SURGIKAL (India)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": 1348.1,
+                "marca": "MERIL",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": 2220.25,
+                "marca": "ETHILON (J&J)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "5 ALT 1",
+            "cant": 500,
+            "desc": "Nylon monofilamento N° 5/0, aguja 20 mm, hebra 45 cm - ABLE",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 785,
+                "marca": "ABLE (Ind. Arg.)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cirugía Argentina",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "7",
+            "cant": 1000,
+            "desc": "Ácido poliglicólico N° 1, aguja 35 mm 1/2 c. redonda, hebra 70 cm - Surgimax",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 1234,
+                "marca": "Surgimax (Ind. Arg.)",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cirugía Argentina",
+                "precio": 1768,
+                "marca": "TAGUM (Perú)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack",
+                "precio": 1241.46,
+                "marca": "SURGIKAL (India)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": 1207.22,
+                "marca": "Sin marca (cotiza 3-0 37 mm)",
+                "bg_precio": "obj",
+                "bg_marca": "",
+                "obj": true
+              },
+              {
+                "oferente": "Martorani",
+                "precio": 2448.8,
+                "marca": "MERIL",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": 2975.16,
+                "marca": "VICRYL PLUS (J&J)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "7 ALT 1",
+            "cant": 1000,
+            "desc": "Ácido poliglicólico N° 1, aguja 35 mm, hebra 70 cm - ABLE",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 1395,
+                "marca": "ABLE (Ind. Arg.)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cirugía Argentina",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "8",
+            "cant": 1500,
+            "desc": "Ácido poliglicólico N° 2/0, aguja 25 mm 1/2 c. redonda, hebra 70 cm - Surgimax",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 1254,
+                "marca": "Surgimax (Ind. Arg.)",
+                "bg_precio": "amarillo",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": 1461.67,
+                "marca": "MAXSUTURES (China)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cirugía Argentina",
+                "precio": 1768,
+                "marca": "TAGUM (Perú)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack",
+                "precio": 1241.46,
+                "marca": "SURGIKAL (India) - hebra 45 cm",
+                "bg_precio": "amarillo",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": 1250.12,
+                "marca": "Sin marca",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": 2448.8,
+                "marca": "MERIL",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": 2975.16,
+                "marca": "VICRYL PLUS (J&J)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "8 ALT 1",
+            "cant": 1500,
+            "desc": "Ácido poliglicólico N° 2/0, aguja 25 mm, hebra 70 cm - ABLE",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 1395,
+                "marca": "ABLE (Ind. Arg.)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cirugía Argentina",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "9",
+            "cant": 1500,
+            "desc": "Ácido poliglicólico N° 2, aguja 35 mm 1/2 c. redonda, hebra 70 cm - Surgimax",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 1274,
+                "marca": "Surgimax (Ind. Arg.)",
+                "bg_precio": "naranja",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": 1724.26,
+                "marca": "MAXSUTURES (China) - aguja 37 mm",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cirugía Argentina",
+                "precio": 2218,
+                "marca": "TAGUM (Perú)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack",
+                "precio": 1241.46,
+                "marca": "SURGIKAL (India)",
+                "bg_precio": "naranja",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": 1207.22,
+                "marca": "Sin marca (cotiza 3-0 37 mm)",
+                "bg_precio": "obj",
+                "bg_marca": "",
+                "obj": true
+              },
+              {
+                "oferente": "Martorani",
+                "precio": 2448.8,
+                "marca": "MERIL",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "9 ALT 1",
+            "cant": 1500,
+            "desc": "Ácido poliglicólico N° 2, aguja 35 mm, hebra 70 cm - ABLE",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 1824,
+                "marca": "ABLE (Ind. Arg.)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cirugía Argentina",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "10",
+            "cant": 500,
+            "desc": "Ácido poliglicólico N° 3/0, aguja 15 mm 1/2 c. redonda, hebra 70 cm - Surgimax",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 1254,
+                "marca": "Surgimax (Ind. Arg.)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": 1243.5,
+                "marca": "MAXSUTURES (China) - aguja 17 mm",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cirugía Argentina",
+                "precio": 1768,
+                "marca": "TAGUM (Perú)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": 1207.22,
+                "marca": "Sin marca",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": 2448.8,
+                "marca": "MERIL",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "10 ALT 1",
+            "cant": 500,
+            "desc": "Ácido poliglicólico N° 3/0, aguja 15 mm, hebra 70 cm - ABLE",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 1395,
+                "marca": "ABLE (Ind. Arg.)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cirugía Argentina",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "11",
+            "cant": 500,
+            "desc": "Ácido poliglicólico N° 3/0, aguja 25 mm 1/2 c. redonda, hebra 70 cm - Surgimax",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 1254,
+                "marca": "Surgimax (Ind. Arg.)",
+                "bg_precio": "amarillo",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": 1462.61,
+                "marca": "MAXSUTURES (China)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cirugía Argentina",
+                "precio": 1768,
+                "marca": "TAGUM (Perú)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": 1232.94,
+                "marca": "Sin marca",
+                "bg_precio": "amarillo",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": 2448.8,
+                "marca": "MERIL",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "11 ALT 1",
+            "cant": 500,
+            "desc": "Ácido poliglicólico N° 3/0, aguja 25 mm, hebra 70 cm - ABLE",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 1395,
+                "marca": "ABLE (Ind. Arg.)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cirugía Argentina",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "14",
+            "cant": 100,
+            "desc": "Polipropileno N° 6/0, doble aguja 3/8 c. redonda, hebra 60 cm - Surgimax",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 3900,
+                "marca": "Surgimax (Ind. Arg.)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": 3210,
+                "marca": "MAXSUTURES (China)",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cirugía Argentina",
+                "precio": 6748,
+                "marca": "TAGUM (Perú)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": 6534.4,
+                "marca": "MERIL",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "15",
+            "cant": 200,
+            "desc": "Polipropileno N° 5/0, doble aguja 17 mm 1/2 c. redonda, hebra 75 cm - Surgimax",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 2415,
+                "marca": "Surgimax (Ind. Arg.)",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cirugía Argentina",
+                "precio": 2928,
+                "marca": "TAGUM (Perú)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": 2608.8,
+                "marca": "MERIL",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "15 ALT 1",
+            "cant": 200,
+            "desc": "Polipropileno N° 5/0, doble aguja 17 mm, hebra 75 cm - ABLE",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 3000,
+                "marca": "ABLE (Ind. Arg.)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cirugía Argentina",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "16",
+            "cant": 100,
+            "desc": "Polipropileno N° 3/0, doble aguja 1/2 c. redonda, hebra 90 cm - Surgimax",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 2390,
+                "marca": "Surgimax (Ind. Arg.)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": 2140,
+                "marca": "MAXSUTURES (China)",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cirugía Argentina",
+                "precio": 2928,
+                "marca": "TAGUM (Perú)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": 2608.8,
+                "marca": "MERIL",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "17",
+            "cant": 300,
+            "desc": "Polipropileno N° 1, aguja 40 mm 1/2 c. redonda, hebra 75 cm - Surgimax",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 1620,
+                "marca": "Surgimax (Ind. Arg.)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cirugía Argentina",
+                "precio": 2428,
+                "marca": "TAGUM (Perú)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": 1232.44,
+                "marca": "Sin marca (aguja 37 mm)",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": 2608.8,
+                "marca": "MERIL",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "17 ALT 1",
+            "cant": 300,
+            "desc": "Polipropileno N° 1, aguja 40 mm, hebra 75 cm - ABLE",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 1720,
+                "marca": "ABLE (Ind. Arg.)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cirugía Argentina",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "18",
+            "cant": 500,
+            "desc": "Polipropileno N° 4/0, doble aguja 17 mm 1/2 c. redonda, hebra 75 cm - Surgimax",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 2390,
+                "marca": "Surgimax (Ind. Arg.)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cirugía Argentina",
+                "precio": 2928,
+                "marca": "TAGUM (Perú)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack",
+                "precio": 2302.63,
+                "marca": "SURGIKAL (Ind. Arg.) - aguja 15 mm, hebra 90 cm",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": 2666.95,
+                "marca": "Sin marca",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": 2608.8,
+                "marca": "MERIL",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "18 ALT 1",
+            "cant": 500,
+            "desc": "Polipropileno N° 4/0, doble aguja 17 mm, hebra 75 cm - ABLE",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 3000,
+                "marca": "ABLE (Ind. Arg.)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cirugía Argentina",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "19",
+            "cant": 200,
+            "desc": "Polipropileno N° 7/0, doble aguja 9 mm 3/8 c. redonda, hebra 60 cm - ABLE",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 6300,
+                "marca": "ABLE (Ind. Arg.)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cirugía Argentina",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": 4744.08,
+                "marca": "Sin marca",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": 8034.4,
+                "marca": "MERIL",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "19 ALT Cirugía Arg.",
+            "cant": 200,
+            "desc": "Polipropileno N° 7/0, dos agujas DRS9,3 (3/8 c.), hebra 75 cm - TAGUM (Cirugía Argentina)",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cirugía Argentina",
+                "precio": 8028,
+                "marca": "TAGUM (Perú)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "20",
+            "cant": 500,
+            "desc": "Polipropileno N° 2/0, doble aguja 26 mm 1/2 c. redonda, hebra 90 cm - Surgimax",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 2390,
+                "marca": "Surgimax (Ind. Arg.)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": 1576.47,
+                "marca": "MAXSUTURES (China) - aguja 27 mm",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cirugía Argentina",
+                "precio": 2928,
+                "marca": "TAGUM (Perú)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": 2865.5,
+                "marca": "Sin marca",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": 2608.4,
+                "marca": "MERIL",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "20 ALT 1",
+            "cant": 500,
+            "desc": "Polipropileno N° 2/0, doble aguja 26 mm, hebra 90 cm - ABLE",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 3000,
+                "marca": "ABLE (Ind. Arg.)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cirugía Argentina",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "24",
+            "cant": 2000,
+            "desc": "Nylon monofilamento N° 3/0, aguja recta 60 mm rev. cortante, hebra 75 cm - Surgimax",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 566,
+                "marca": "Surgimax (Ind. Arg.)",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": 588.82,
+                "marca": "MAXSUTURES (China)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cirugía Argentina",
+                "precio": 1128,
+                "marca": "TAGUM (Perú)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": 588.68,
+                "marca": "Sin marca",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": 1348.1,
+                "marca": "MERIL",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "24 ALT 1",
+            "cant": 2000,
+            "desc": "Nylon monofilamento N° 3/0, aguja recta 60 mm, hebra 75 cm - ABLE",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 785,
+                "marca": "ABLE (Ind. Arg.)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cirugía Argentina",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          }
+        ],
+        "notas": "Todos los precios con IVA incluido. Comparativa armada desde las ofertas escaneadas y el Anexo III. Solo se muestran los renglones que cotiza ABLE. Origen: Surgimax y ABLE son industria argentina. Max Continental cotiza MAXSUTURES (China); Cirugía Argentina, TAGUM (Perú); Cardiopack, SURGIKAL (India, salvo R18 industria argentina). Igaltex cotiza a granel, sin marca ni origen: no se toma como importado (sin preferencia nacional frente a Igaltex). Igaltex (obj) en R7 y R9: el pliego pide calibre 1 (R7) y calibre 2 (R9) y cotiza ácido poliglicólico 3-0 aguja 37 mm. En R4 cotiza aguja 30 mm y en R17 aguja 37 mm. Cardiopack R8: hebra 45 cm (pliego 70 cm). R18: aguja 15 mm y hebra 90 cm. R2 y R19: Cirugía Argentina las presenta como alternativa; van en fila aparte con su precio. Sedesa: el escaneo trae solo la primera hoja (R1 a R8); su total declarado es $51.592.846. Las ALT de ABLE van solas."
+      },
       "id": 582,
-      "entidad": "HTAL Eva Peron",
+      "entidad": "Htal Eva Peron",
       "nro": "PA 249",
       "tipo": "Procedimiento Abreviado",
       "fecha": "2026-12-17",
-      "monto": 15659791,
+      "monto": 15659800,
       "mayor": "Sí",
       "zona": "Zona Norte",
       "agente": "Diego",
-      "etapa": "Pendiente",
+      "etapa": "Comparativa",
       "empate": "",
       "pref": "",
-      "obs": "",
+      "obs": "Todos los precios con IVA incluido. Comparativa armada desde las ofertas escaneadas y el Anexo III. Solo se muestran los renglones que cotiza ABLE. Origen: Surgimax y ABLE son industria argentina. Max Continental cotiza MAXSUTURES (China); Cirugía Argentina, TAGUM (Perú); Cardiopack, SURGIKAL (India, salvo R18 industria argentina). Igaltex cotiza a granel, sin marca ni origen: no se toma como importado (sin preferencia nacional frente a Igaltex). Igaltex (obj) en R7 y R9: el pliego pide calibre 1 (R7) y calibre 2 (R9) y cotiza ácido poliglicólico 3-0 aguja 37 mm. En R4 cotiza aguja 30 mm y en R17 aguja 37 mm. Cardiopack R8: hebra 45 cm (pliego 70 cm). R18: aguja 15 mm y hebra 90 cm. R2 y R19: Cirugía Argentina las presenta como alternativa; van en fila aparte con su precio. Sedesa: el escaneo trae solo la primera hoja (R1 a R8); su total declarado es $51.592.846. Las ALT de ABLE van solas.",
       "creado": "2026-12-14T11:36:14.069Z"
     },
     {
@@ -206658,6 +208894,31 @@
       "creado": "2026-12-16T16:49:27.685Z"
     },
     {
+      "preadj_fecha": "",
+      "preadj_empate_ok": "",
+      "preadj_pref_ok": "",
+      "renglones_preadj": null,
+      "gestion_pre": "",
+      "gestion_pre_resultado": "",
+      "gestion_post": "",
+      "gestion_post_resultado": "",
+      "adj_recibida": false,
+      "adj_fecha": "",
+      "adj_monto_able": 0,
+      "adj_resumen": "",
+      "adj_alertas": "",
+      "adj_tiene_alerta": false,
+      "oc": "Pendiente",
+      "oc_fecha": "",
+      "oc_alertas": "",
+      "adelanto": false,
+      "adelanto_monto": 0,
+      "adelanto_total_preadj": 0,
+      "adelanto_obs": "",
+      "gestion_manual": false,
+      "gestion_manual_nota": "",
+      "ampliaciones": [],
+      "tabla": null,
       "id": 611,
       "entidad": "Municipalidad Vicente Lopez",
       "nro": "",
@@ -206671,38 +208932,33 @@
       "empate": "",
       "pref": "",
       "obs": "",
+      "creado": "2026-12-17T13:17:05.947Z"
+    },
+    {
       "preadj_fecha": "",
       "preadj_empate_ok": "",
       "preadj_pref_ok": "",
+      "renglones_preadj": null,
       "gestion_pre": "",
       "gestion_pre_resultado": "",
+      "gestion_post": "",
+      "gestion_post_resultado": "",
       "adj_recibida": false,
       "adj_fecha": "",
       "adj_monto_able": 0,
       "adj_resumen": "",
       "adj_alertas": "",
       "adj_tiene_alerta": false,
-      "gestion_post": "",
-      "gestion_post_resultado": "",
       "oc": "Pendiente",
       "oc_fecha": "",
       "oc_alertas": "",
-      "creado": "2026-12-17T13:17:05.947Z"
-    },
-    {
-      "id": 612,
-      "entidad": "Htal Gandulfo",
-      "nro": "PA 19",
-      "tipo": "Procedimiento Abreviado",
-      "fecha": "2026-12-03",
-      "monto": 3231350,
-      "mayor": "No",
-      "zona": "Zona Sur",
-      "agente": "Noe",
-      "etapa": "Comparativa",
-      "empate": "No",
-      "pref": "No",
-      "obs": "Todos los precios con IVA incluido. Comparativa armada desde las ofertas escaneadas (Farmatec, ABLE, Synergya, Potenza, Papelera EP, KFF, Liberty, Poggi, Martorani, Euro Swiss, Unic y EXSA) y el Anexo III. Solo cotizan R10, R116 y R126 los oferentes que figuran en la tabla. R10: Euro Swiss cotiza bajalenguas marca ABLE (Suturas Argentinas). R116: el renglón pide tiras con provisión de equipo. EXSA cotiza Medline Evencare G2 sin mencionar equipos; Martorani (Microlife) tampoco lo aclara; Poggi incluye 4 equipos. R126: el renglón pide puños de algodón elastizados (no indica gramaje). La base de ABLE es con puño de elástico; la ALT 1 es con puño de algodón. Martorani cotiza SMS 22 grs; Farmatec describe \"camisolín no estéril p/pacientes\". La competencia va en la fila base. El renglón pide muestra. Las ALT de ABLE van solas.",
+      "adelanto": false,
+      "adelanto_monto": 0,
+      "adelanto_total_preadj": 0,
+      "adelanto_obs": "",
+      "gestion_manual": false,
+      "gestion_manual_nota": "",
+      "ampliaciones": [],
       "tabla": {
         "oferentes": [
           "ABLE S.A.",
@@ -206996,45 +209252,46 @@
         ],
         "notas": "Todos los precios con IVA incluido. Comparativa armada desde las ofertas escaneadas (Farmatec, ABLE, Synergya, Potenza, Papelera EP, KFF, Liberty, Poggi, Martorani, Euro Swiss, Unic y EXSA) y el Anexo III. Solo cotizan R10, R116 y R126 los oferentes que figuran en la tabla. R10: Euro Swiss cotiza bajalenguas marca ABLE (Suturas Argentinas). R116: el renglón pide tiras con provisión de equipo. EXSA cotiza Medline Evencare G2 sin mencionar equipos; Martorani (Microlife) tampoco lo aclara; Poggi incluye 4 equipos. R126: el renglón pide puños de algodón elastizados (no indica gramaje). La base de ABLE es con puño de elástico; la ALT 1 es con puño de algodón. Martorani cotiza SMS 22 grs; Farmatec describe \"camisolín no estéril p/pacientes\". La competencia va en la fila base. El renglón pide muestra. Las ALT de ABLE van solas."
       },
+      "id": 612,
+      "entidad": "Htal Gandulfo",
+      "nro": "PA 19",
+      "tipo": "Procedimiento Abreviado",
+      "fecha": "2026-12-03",
+      "monto": 3231350,
+      "mayor": "No",
+      "zona": "Zona Sur",
+      "agente": "Noe",
+      "etapa": "Comparativa",
+      "empate": "No",
+      "pref": "No",
+      "obs": "Todos los precios con IVA incluido. Comparativa armada desde las ofertas escaneadas (Farmatec, ABLE, Synergya, Potenza, Papelera EP, KFF, Liberty, Poggi, Martorani, Euro Swiss, Unic y EXSA) y el Anexo III. Solo cotizan R10, R116 y R126 los oferentes que figuran en la tabla. R10: Euro Swiss cotiza bajalenguas marca ABLE (Suturas Argentinas). R116: el renglón pide tiras con provisión de equipo. EXSA cotiza Medline Evencare G2 sin mencionar equipos; Martorani (Microlife) tampoco lo aclara; Poggi incluye 4 equipos. R126: el renglón pide puños de algodón elastizados (no indica gramaje). La base de ABLE es con puño de elástico; la ALT 1 es con puño de algodón. Martorani cotiza SMS 22 grs; Farmatec describe \"camisolín no estéril p/pacientes\". La competencia va en la fila base. El renglón pide muestra. Las ALT de ABLE van solas.",
+      "creado": "2026-12-17T15:21:12.337Z"
+    },
+    {
       "preadj_fecha": "",
       "preadj_empate_ok": "",
       "preadj_pref_ok": "",
+      "renglones_preadj": null,
       "gestion_pre": "",
       "gestion_pre_resultado": "",
+      "gestion_post": "",
+      "gestion_post_resultado": "",
       "adj_recibida": false,
       "adj_fecha": "",
       "adj_monto_able": 0,
       "adj_resumen": "",
       "adj_alertas": "",
       "adj_tiene_alerta": false,
-      "gestion_post": "",
-      "gestion_post_resultado": "",
       "oc": "Pendiente",
       "oc_fecha": "",
       "oc_alertas": "",
-      "creado": "2026-12-17T15:21:12.337Z",
-      "gestion_manual": false,
-      "gestion_manual_nota": "",
       "adelanto": false,
       "adelanto_monto": 0,
       "adelanto_total_preadj": 0,
       "adelanto_obs": "",
-      "ampliaciones": []
-    },
-    {
-      "id": 613,
-      "entidad": "Htal Gandulfo",
-      "nro": "PA 26",
-      "tipo": "Procedimiento Abreviado",
-      "fecha": "2026-12-03",
-      "monto": 20039300,
-      "mayor": "Sí",
-      "zona": "Zona Sur",
-      "agente": "Noe",
-      "etapa": "Comparativa",
-      "empate": "",
-      "pref": "",
-      "obs": "Todos los precios con IVA incluido. Comparativa armada desde las ofertas escaneadas de Cirugía Argentina, Cardiopack y Max Continental, el Excel de la oferta de ABLE y el Anexo III. Solo se muestran los renglones que cotiza ABLE. Origen: ABLE Surgimax y ABLE son industria argentina. Cirugía Argentina cotiza TAGUM, origen Perú. Max Continental cotiza MAXSUTURES (China). Cardiopack cotiza SURGIKAL: India en ácido poliglicólico y nylon, industria argentina en polipropileno. R1: el pliego pide aguja 36 mm y hebra 90 cm. La base de ABLE es 35 mm y 70 cm; la ALT 1 es 35 mm y 90 cm. Max Continental aclara hebra 75 cm. R4: el pliego pide aguja de 26 mm (HR15). ABLE cotizó aguja de 15 mm; Max Continental aclara aguja de 17 mm. R31 y R38: Cirugía Argentina las presenta como alternativa; van en fila aparte con su precio. Cirugía Argentina presentó además una hoja de desempate técnico (17/12/2026) para el R13, que ABLE no cotiza. Las ALT de ABLE van solas.",
+      "gestion_manual": false,
+      "gestion_manual_nota": "",
+      "ampliaciones": [],
       "tabla": {
         "oferentes": [
           "ABLE S.A.",
@@ -209086,45 +211343,46 @@
         ],
         "notas": "Todos los precios con IVA incluido. Comparativa armada desde las ofertas escaneadas de Cirugía Argentina, Cardiopack y Max Continental, el Excel de la oferta de ABLE y el Anexo III. Solo se muestran los renglones que cotiza ABLE. Origen: ABLE Surgimax y ABLE son industria argentina. Cirugía Argentina cotiza TAGUM, origen Perú. Max Continental cotiza MAXSUTURES (China). Cardiopack cotiza SURGIKAL: India en ácido poliglicólico y nylon, industria argentina en polipropileno. R1: el pliego pide aguja 36 mm y hebra 90 cm. La base de ABLE es 35 mm y 70 cm; la ALT 1 es 35 mm y 90 cm. Max Continental aclara hebra 75 cm. R4: el pliego pide aguja de 26 mm (HR15). ABLE cotizó aguja de 15 mm; Max Continental aclara aguja de 17 mm. R31 y R38: Cirugía Argentina las presenta como alternativa; van en fila aparte con su precio. Cirugía Argentina presentó además una hoja de desempate técnico (17/12/2026) para el R13, que ABLE no cotiza. Las ALT de ABLE van solas."
       },
+      "id": 613,
+      "entidad": "Htal Gandulfo",
+      "nro": "PA 26",
+      "tipo": "Procedimiento Abreviado",
+      "fecha": "2026-12-03",
+      "monto": 20039300,
+      "mayor": "Sí",
+      "zona": "Zona Sur",
+      "agente": "Noe",
+      "etapa": "Comparativa",
+      "empate": "",
+      "pref": "",
+      "obs": "Todos los precios con IVA incluido. Comparativa armada desde las ofertas escaneadas de Cirugía Argentina, Cardiopack y Max Continental, el Excel de la oferta de ABLE y el Anexo III. Solo se muestran los renglones que cotiza ABLE. Origen: ABLE Surgimax y ABLE son industria argentina. Cirugía Argentina cotiza TAGUM, origen Perú. Max Continental cotiza MAXSUTURES (China). Cardiopack cotiza SURGIKAL: India en ácido poliglicólico y nylon, industria argentina en polipropileno. R1: el pliego pide aguja 36 mm y hebra 90 cm. La base de ABLE es 35 mm y 70 cm; la ALT 1 es 35 mm y 90 cm. Max Continental aclara hebra 75 cm. R4: el pliego pide aguja de 26 mm (HR15). ABLE cotizó aguja de 15 mm; Max Continental aclara aguja de 17 mm. R31 y R38: Cirugía Argentina las presenta como alternativa; van en fila aparte con su precio. Cirugía Argentina presentó además una hoja de desempate técnico (17/12/2026) para el R13, que ABLE no cotiza. Las ALT de ABLE van solas.",
+      "creado": "2026-12-17T15:45:01.638Z"
+    },
+    {
       "preadj_fecha": "",
       "preadj_empate_ok": "",
       "preadj_pref_ok": "",
+      "renglones_preadj": null,
       "gestion_pre": "",
       "gestion_pre_resultado": "",
+      "gestion_post": "",
+      "gestion_post_resultado": "",
       "adj_recibida": false,
       "adj_fecha": "",
       "adj_monto_able": 0,
       "adj_resumen": "",
       "adj_alertas": "",
       "adj_tiene_alerta": false,
-      "gestion_post": "",
-      "gestion_post_resultado": "",
       "oc": "Pendiente",
       "oc_fecha": "",
       "oc_alertas": "",
-      "creado": "2026-12-17T15:45:01.638Z",
-      "gestion_manual": false,
-      "gestion_manual_nota": "",
       "adelanto": false,
       "adelanto_monto": 0,
       "adelanto_total_preadj": 0,
       "adelanto_obs": "",
-      "ampliaciones": []
-    },
-    {
-      "id": 614,
-      "entidad": "H.I.E.A.C. San Juan de Dios",
-      "nro": "PA 30",
-      "tipo": "Procedimiento Abreviado",
-      "fecha": "2026-12-14",
-      "monto": 9540000,
-      "mayor": "Sí",
-      "zona": "Zona Sur",
-      "agente": "Noe",
-      "etapa": "Comparativa",
-      "empate": "No",
-      "pref": "No",
-      "obs": "Todos los precios con IVA incluido. Comparativa armada desde el cuadro comparativo de ofertas del hospital y el Excel de la oferta de ABLE. Solo se muestra el R7, único renglón que cotiza ABLE. R7: el renglón pide puños de algodón elastizados (no indica gramaje). La base de ABLE es con puño de elástico; la ALT 1 es con puño de algodón y la ALT 2 es SMS 45 grs con puño de algodón. Euro Swiss (Kratec) y Dealer Médica (Clother) cotizan SMS 45 grs y van en la fila base. Las ALT de ABLE van solas.",
+      "gestion_manual": false,
+      "gestion_manual_nota": "",
+      "ampliaciones": [],
       "tabla": {
         "oferentes": [
           "ABLE S.A.",
@@ -209231,45 +211489,46 @@
         ],
         "notas": "Todos los precios con IVA incluido. Comparativa armada desde el cuadro comparativo de ofertas del hospital y el Excel de la oferta de ABLE. Solo se muestra el R7, único renglón que cotiza ABLE. R7: el renglón pide puños de algodón elastizados (no indica gramaje). La base de ABLE es con puño de elástico; la ALT 1 es con puño de algodón y la ALT 2 es SMS 45 grs con puño de algodón. Euro Swiss (Kratec) y Dealer Médica (Clother) cotizan SMS 45 grs y van en la fila base. Las ALT de ABLE van solas."
       },
+      "id": 614,
+      "entidad": "H.I.E.A.C. San Juan de Dios",
+      "nro": "PA 30",
+      "tipo": "Procedimiento Abreviado",
+      "fecha": "2026-12-14",
+      "monto": 9540000,
+      "mayor": "Sí",
+      "zona": "Zona Sur",
+      "agente": "Noe",
+      "etapa": "Comparativa",
+      "empate": "No",
+      "pref": "No",
+      "obs": "Todos los precios con IVA incluido. Comparativa armada desde el cuadro comparativo de ofertas del hospital y el Excel de la oferta de ABLE. Solo se muestra el R7, único renglón que cotiza ABLE. R7: el renglón pide puños de algodón elastizados (no indica gramaje). La base de ABLE es con puño de elástico; la ALT 1 es con puño de algodón y la ALT 2 es SMS 45 grs con puño de algodón. Euro Swiss (Kratec) y Dealer Médica (Clother) cotizan SMS 45 grs y van en la fila base. Las ALT de ABLE van solas.",
+      "creado": "2026-12-17T16:04:07.625Z"
+    },
+    {
       "preadj_fecha": "",
       "preadj_empate_ok": "",
       "preadj_pref_ok": "",
+      "renglones_preadj": null,
       "gestion_pre": "",
       "gestion_pre_resultado": "",
+      "gestion_post": "",
+      "gestion_post_resultado": "",
       "adj_recibida": false,
       "adj_fecha": "",
       "adj_monto_able": 0,
       "adj_resumen": "",
       "adj_alertas": "",
       "adj_tiene_alerta": false,
-      "gestion_post": "",
-      "gestion_post_resultado": "",
       "oc": "Pendiente",
       "oc_fecha": "",
       "oc_alertas": "",
-      "creado": "2026-12-17T16:04:07.625Z",
-      "gestion_manual": false,
-      "gestion_manual_nota": "",
       "adelanto": false,
       "adelanto_monto": 0,
       "adelanto_total_preadj": 0,
       "adelanto_obs": "",
-      "ampliaciones": []
-    },
-    {
-      "id": 615,
-      "entidad": "Htal Estela B. de Carlotto",
-      "nro": "LP 3",
-      "tipo": "Procedimiento Abreviado",
-      "fecha": "2026-12-17",
-      "monto": 12776342,
-      "mayor": "Sí",
-      "zona": "Zona Oeste",
-      "agente": "Gonzalo",
-      "etapa": "Comparativa",
-      "empate": "No",
-      "pref": "",
-      "obs": "Todos los precios con IVA incluido. Comparativa armada desde las ofertas escaneadas y el Anexo III. Solo se muestran los renglones que cotiza ABLE (R21, R27, R29, R48, R49 y R60). Total oferta ABLE $48.056.342. R21: el pliego pide bajalengua pediátrico; ABLE cotiza bajalenguas adultos. R27: el pliego pide puños de algodón elastizados (c/puño 80 gr). La base de ABLE es con puño de elástico; ALT 1 puño de algodón, ALT 2 SMS 45 grs, ALT 3 SP 30 grs. Martorani cotiza SMS 22 grs (Pemed) y va en la fila base. R29: el pliego pide 40 o 60 g no estéril; ABLE cotiza SMS 45 grs estéril. R49: Martorani y Euro Swiss cotizan por par y van en la ALT 1 (par) de ABLE.",
+      "gestion_manual": false,
+      "gestion_manual_nota": "",
+      "ampliaciones": [],
       "tabla": {
         "oferentes": [
           "ABLE S.A.",
@@ -209600,32 +211859,47 @@
         ],
         "notas": "Todos los precios con IVA incluido. Comparativa armada desde las ofertas escaneadas y el Anexo III. Solo se muestran los renglones que cotiza ABLE (R21, R27, R29, R48, R49 y R60). Total oferta ABLE $48.056.342. R21: el pliego pide bajalengua pediátrico; ABLE cotiza bajalenguas adultos. R27: el pliego pide puños de algodón elastizados (c/puño 80 gr). La base de ABLE es con puño de elástico; ALT 1 puño de algodón, ALT 2 SMS 45 grs, ALT 3 SP 30 grs. Martorani cotiza SMS 22 grs (Pemed) y va en la fila base. R29: el pliego pide 40 o 60 g no estéril; ABLE cotiza SMS 45 grs estéril. R49: Martorani y Euro Swiss cotizan por par y van en la ALT 1 (par) de ABLE."
       },
+      "id": 615,
+      "entidad": "Htal Estela B. de Carlotto",
+      "nro": "LP 3",
+      "tipo": "Procedimiento Abreviado",
+      "fecha": "2026-12-17",
+      "monto": 12776342,
+      "mayor": "Sí",
+      "zona": "Zona Oeste",
+      "agente": "Gonzalo",
+      "etapa": "Comparativa",
+      "empate": "No",
+      "pref": "",
+      "obs": "Todos los precios con IVA incluido. Comparativa armada desde las ofertas escaneadas y el Anexo III. Solo se muestran los renglones que cotiza ABLE (R21, R27, R29, R48, R49 y R60). Total oferta ABLE $48.056.342. R21: el pliego pide bajalengua pediátrico; ABLE cotiza bajalenguas adultos. R27: el pliego pide puños de algodón elastizados (c/puño 80 gr). La base de ABLE es con puño de elástico; ALT 1 puño de algodón, ALT 2 SMS 45 grs, ALT 3 SP 30 grs. Martorani cotiza SMS 22 grs (Pemed) y va en la fila base. R29: el pliego pide 40 o 60 g no estéril; ABLE cotiza SMS 45 grs estéril. R49: Martorani y Euro Swiss cotizan por par y van en la ALT 1 (par) de ABLE.",
+      "creado": "2026-12-17T16:49:18.088Z"
+    },
+    {
       "preadj_fecha": "",
       "preadj_empate_ok": "",
       "preadj_pref_ok": "",
+      "renglones_preadj": null,
       "gestion_pre": "",
       "gestion_pre_resultado": "",
+      "gestion_post": "",
+      "gestion_post_resultado": "",
       "adj_recibida": false,
       "adj_fecha": "",
       "adj_monto_able": 0,
       "adj_resumen": "",
       "adj_alertas": "",
       "adj_tiene_alerta": false,
-      "gestion_post": "",
-      "gestion_post_resultado": "",
       "oc": "Pendiente",
       "oc_fecha": "",
       "oc_alertas": "",
-      "creado": "2026-12-17T16:49:18.088Z",
-      "gestion_manual": false,
-      "gestion_manual_nota": "",
       "adelanto": false,
       "adelanto_monto": 0,
       "adelanto_total_preadj": 0,
       "adelanto_obs": "",
-      "ampliaciones": []
-    },
-    {
+      "gestion_manual": false,
+      "gestion_manual_nota": "",
+      "ampliaciones": [],
+      "tabla": null,
       "id": 616,
       "entidad": "PAMI UGL X Lanus 2919-2921-2922-2923",
       "nro": "",
@@ -209635,6 +211909,104 @@
       "mayor": "No",
       "zona": "Zona Sur",
       "agente": "Noe",
+      "etapa": "Pendiente",
+      "empate": "",
+      "pref": "",
+      "obs": "",
+      "creado": "2026-12-17T17:05:45.517Z"
+    },
+    {
+      "preadj_fecha": "",
+      "preadj_empate_ok": "",
+      "preadj_pref_ok": "",
+      "renglones_preadj": null,
+      "gestion_pre": "",
+      "gestion_pre_resultado": "",
+      "gestion_post": "",
+      "gestion_post_resultado": "",
+      "adj_recibida": false,
+      "adj_fecha": "",
+      "adj_monto_able": 0,
+      "adj_resumen": "",
+      "adj_alertas": "",
+      "adj_tiene_alerta": false,
+      "oc": "Pendiente",
+      "oc_fecha": "",
+      "oc_alertas": "",
+      "adelanto": false,
+      "adelanto_monto": 0,
+      "adelanto_total_preadj": 0,
+      "adelanto_obs": "",
+      "gestion_manual": false,
+      "gestion_manual_nota": "",
+      "ampliaciones": [],
+      "tabla": null,
+      "id": 617,
+      "entidad": "Htal Julio de Vedia",
+      "nro": "PA 81",
+      "tipo": "Procedimiento Abreviado",
+      "fecha": "2026-12-22",
+      "monto": 5445080,
+      "mayor": "No",
+      "zona": "ABLE",
+      "agente": "ABLE",
+      "etapa": "Pendiente",
+      "empate": "",
+      "pref": "",
+      "obs": "",
+      "creado": "2026-12-17T18:54:27.901Z"
+    },
+    {
+      "preadj_fecha": "",
+      "preadj_empate_ok": "",
+      "preadj_pref_ok": "",
+      "renglones_preadj": null,
+      "gestion_pre": "",
+      "gestion_pre_resultado": "",
+      "gestion_post": "",
+      "gestion_post_resultado": "",
+      "adj_recibida": false,
+      "adj_fecha": "",
+      "adj_monto_able": 0,
+      "adj_resumen": "",
+      "adj_alertas": "",
+      "adj_tiene_alerta": false,
+      "oc": "Pendiente",
+      "oc_fecha": "",
+      "oc_alertas": "",
+      "adelanto": false,
+      "adelanto_monto": 0,
+      "adelanto_total_preadj": 0,
+      "adelanto_obs": "",
+      "gestion_manual": false,
+      "gestion_manual_nota": "",
+      "ampliaciones": [],
+      "tabla": null,
+      "id": 618,
+      "entidad": "Htal San Martin",
+      "nro": "PA 20",
+      "tipo": "Procedimiento Abreviado",
+      "fecha": "2026-12-23",
+      "monto": 7676400,
+      "mayor": "Sí",
+      "zona": "Zona Sur",
+      "agente": "Noe",
+      "etapa": "Pendiente",
+      "empate": "",
+      "pref": "",
+      "obs": "",
+      "creado": "2026-12-17T18:54:27.945Z"
+    },
+    {
+      "id": 619,
+      "entidad": "Htal San Jose",
+      "nro": "PA 36",
+      "tipo": "Procedimiento Abreviado",
+      "fecha": "2026-12-23",
+      "monto": 2485800,
+      "mayor": "No",
+      "zona": "Zona Norte",
+      "agente": "Diego",
       "etapa": "Pendiente",
       "empate": "",
       "pref": "",
@@ -209655,8 +212027,138 @@
       "oc": "Pendiente",
       "oc_fecha": "",
       "oc_alertas": "",
-      "creado": "2026-12-17T17:05:45.517Z"
+      "creado": "2026-12-17T19:09:36.233Z",
+      "gestion_manual": false,
+      "gestion_manual_nota": "",
+      "adelanto": false,
+      "adelanto_monto": 0,
+      "adelanto_total_preadj": 0,
+      "adelanto_obs": "",
+      "ampliaciones": []
+    },
+    {
+      "id": 620,
+      "entidad": "HTAL Eva Peron",
+      "nro": "PA 250",
+      "tipo": "Procedimiento Abreviado",
+      "fecha": "2026-12-17",
+      "monto": 31950000,
+      "mayor": "Sí",
+      "zona": "Zona Norte",
+      "agente": "Diego",
+      "etapa": "Comparativa",
+      "empate": "No",
+      "pref": "No",
+      "obs": "Todos los precios con IVA incluido. Comparativa armada desde las ofertas escaneadas y el Anexo III. ABLE cotiza solo el R7. ABLE R7: base SMS 45 grs con 4 camisolines puño algodón, 2 campos grandes, 2 medianos, 2 chicos y 1 cubre mesa de polietileno; ALT1 en tela SMS sin gramaje indicado. Protec cotiza BIOSAN (PM 2545-1) con la composición del pliego. Pharma Center cotiza DPC y Farmatec BLUEME. Origen de las marcas no indicado: sin preferencia nacional. Las ALT de ABLE van solas.",
+      "tabla": {
+        "oferentes": [
+          "ABLE S.A.",
+          "Protec",
+          "Pharma Center",
+          "Farmatec"
+        ],
+        "renglones": [
+          {
+            "reng": "7",
+            "cant": 1500,
+            "desc": "Equipo de bioseguridad estéril uso cirugía mayor cardiovascular, hemorrepelente (pliego: 4 camisolines, 4 campos grandes, 2 medianos, 2 chicos, 8 toallas, 1 cubrecama reforzado)",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 21300,
+                "marca": "ArgentCare (SMS 45 grs, puño algodón)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Protec",
+                "precio": 20622,
+                "marca": "BIOSAN",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Pharma Center",
+                "precio": 22720,
+                "marca": "DPC",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Farmatec",
+                "precio": 66066,
+                "marca": "BLUEME",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "7 ALT 1",
+            "cant": 1500,
+            "desc": "Equipo de cirugía estéril uso cirugía mayor, tela SMS, camisolines puño algodón - ArgentCare",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 19860,
+                "marca": "ArgentCare (SMS)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Protec",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Pharma Center",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Farmatec",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          }
+        ],
+        "notas": "Todos los precios con IVA incluido. Comparativa armada desde las ofertas escaneadas y el Anexo III. ABLE cotiza solo el R7. ABLE R7: base SMS 45 grs con 4 camisolines puño algodón, 2 campos grandes, 2 medianos, 2 chicos y 1 cubre mesa de polietileno; ALT1 en tela SMS sin gramaje indicado. Protec cotiza BIOSAN (PM 2545-1) con la composición del pliego. Pharma Center cotiza DPC y Farmatec BLUEME. Origen de las marcas no indicado: sin preferencia nacional. Las ALT de ABLE van solas."
+      },
+      "preadj_fecha": "",
+      "preadj_empate_ok": "",
+      "preadj_pref_ok": "",
+      "gestion_pre": "",
+      "gestion_pre_resultado": "",
+      "adj_recibida": false,
+      "adj_fecha": "",
+      "adj_monto_able": 0,
+      "adj_resumen": "",
+      "adj_alertas": "",
+      "adj_tiene_alerta": false,
+      "gestion_post": "",
+      "gestion_post_resultado": "",
+      "oc": "Pendiente",
+      "oc_fecha": "",
+      "oc_alertas": "",
+      "creado": "2026-12-17T19:25:29.571Z"
     }
   ],
-  "nextId": 617
+  "nextId": 621
 }
