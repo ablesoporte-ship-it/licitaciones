@@ -199973,31 +199973,6 @@
       "creado": "2026-12-11T18:32:52.342Z"
     },
     {
-      "preadj_fecha": "",
-      "preadj_empate_ok": "",
-      "preadj_pref_ok": "",
-      "renglones_preadj": null,
-      "gestion_pre": "",
-      "gestion_pre_resultado": "",
-      "gestion_post": "",
-      "gestion_post_resultado": "",
-      "adj_recibida": false,
-      "adj_fecha": "",
-      "adj_monto_able": 0,
-      "adj_resumen": "",
-      "adj_alertas": "",
-      "adj_tiene_alerta": false,
-      "oc": "Pendiente",
-      "oc_fecha": "",
-      "oc_alertas": "",
-      "adelanto": false,
-      "adelanto_monto": 0,
-      "adelanto_total_preadj": 0,
-      "adelanto_obs": "",
-      "gestion_manual": false,
-      "gestion_manual_nota": "",
-      "ampliaciones": [],
-      "tabla": null,
       "id": 574,
       "entidad": "Htal Evita Pueblo",
       "nro": "PA 108",
@@ -200007,11 +199982,205 @@
       "mayor": "Sí",
       "zona": "Zona Sur",
       "agente": "Noe",
-      "etapa": "Pendiente",
+      "etapa": "Comparativa",
       "empate": "",
-      "pref": "",
-      "obs": "",
-      "creado": "2026-12-11T18:32:52.454Z"
+      "pref": "No",
+      "obs": "Todos los precios con IVA incluido. Igaltex da un solo precio unitario (su columna \"Neto\" es cantidad × precio): se toma con IVA. Comparativa armada desde las ofertas escaneadas y cruzada contra el Anexo III. Solo se muestran los renglones que cotiza ABLE (R2, R4, R10 y R15). R2: el pliego pide resma 80 × 120 cm de 60 gramos o superior. La carta de ABLE no indica gramaje. Igaltex cotiza 60 g (20 kg, a granel); KIMS repite el texto del pliego. R4: el pliego pide bolsa común con fuelle de 140-145 × 320 × 40 mm. ABLE cotiza 140 × 50 × 330 mm (la misma que en R10) e Igaltex cotiza bolsa termosellable doble fondo 140 × 50 × 330 mm. KIMS repite el texto del pliego. No se marcó (obj) a nadie. R10 y R15: ABLE, Igaltex y KIMS cotizan lo que pide el pliego (R15: Igaltex bobina de pouch 300 mm × 200 m STE). Origen: KIMS declara industria argentina. Igaltex cotiza sin marca ni origen y Max Continental (Bajaypack) no declara origen: no se toman como importados, por eso no hay preferencia nacional. Electronplast (R17, R20, R24, R28) y Terragene (R19 a R28) no cotizan ninguno de los renglones de ABLE.",
+      "tabla": {
+        "oferentes": [
+          "ABLE S.A.",
+          "Max Continental",
+          "Igaltex",
+          "KIMS"
+        ],
+        "renglones": [
+          {
+            "reng": "2",
+            "cant": 30,
+            "desc": "Resma de papel grado médico color blanco 80 × 120 cm - marca Able",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 158300,
+                "marca": "RESMA20 - Able",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": 127414.04,
+                "marca": "Sin marca - resma GM 60 g 20 kg",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "KIMS",
+                "precio": 128800,
+                "marca": "KIMS - Ind. Arg.",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "4",
+            "cant": 3000,
+            "desc": "Bolsa de papel grado médico 140 × 50 × 330 mm con indicador químico de calor húmedo - marca Able",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 75.46,
+                "marca": "BOX140X050X330 - Able",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": 71.61,
+                "marca": "Sin marca - termo doble fondo 140×50×330",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "KIMS",
+                "precio": 72,
+                "marca": "KIMS - Ind. Arg.",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "10",
+            "cant": 15000,
+            "desc": "Bolsa de papel grado médico 140 × 50 × 330 mm con indicador químico de calor húmedo - marca Able",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 75.46,
+                "marca": "BOX140X050X330 - Able",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": 71.61,
+                "marca": "Sin marca - termo doble fondo 140×50×330",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "KIMS",
+                "precio": 73,
+                "marca": "YELLOW PACK (KIMS) - Ind. Arg.",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "15",
+            "cant": 12,
+            "desc": "Bobina de pouch de papel de uso médico liso y lámina transparente 300 mm × 200 m con indicador químico de calor húmedo + ETO - marca Able",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 62600,
+                "marca": "PO.300.200 - Able",
+                "bg_precio": "amarillo",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": 102620,
+                "marca": "BAJAYPACK",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": 62086.79,
+                "marca": "Sin marca - STE",
+                "bg_precio": "amarillo",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "KIMS",
+                "precio": 78200,
+                "marca": "YELLOW PACK (KIMS) - Ind. Arg.",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          }
+        ],
+        "notas": "Todos los precios con IVA incluido. Igaltex da un solo precio unitario (su columna \"Neto\" es cantidad × precio): se toma con IVA. Comparativa armada desde las ofertas escaneadas y cruzada contra el Anexo III. Solo se muestran los renglones que cotiza ABLE (R2, R4, R10 y R15). R2: el pliego pide resma 80 × 120 cm de 60 gramos o superior. La carta de ABLE no indica gramaje. Igaltex cotiza 60 g (20 kg, a granel); KIMS repite el texto del pliego. R4: el pliego pide bolsa común con fuelle de 140-145 × 320 × 40 mm. ABLE cotiza 140 × 50 × 330 mm (la misma que en R10) e Igaltex cotiza bolsa termosellable doble fondo 140 × 50 × 330 mm. KIMS repite el texto del pliego. No se marcó (obj) a nadie. R10 y R15: ABLE, Igaltex y KIMS cotizan lo que pide el pliego (R15: Igaltex bobina de pouch 300 mm × 200 m STE). Origen: KIMS declara industria argentina. Igaltex cotiza sin marca ni origen y Max Continental (Bajaypack) no declara origen: no se toman como importados, por eso no hay preferencia nacional. Electronplast (R17, R20, R24, R28) y Terragene (R19 a R28) no cotizan ninguno de los renglones de ABLE."
+      },
+      "preadj_fecha": "",
+      "preadj_empate_ok": "",
+      "preadj_pref_ok": "",
+      "gestion_pre": "",
+      "gestion_pre_resultado": "",
+      "adj_recibida": false,
+      "adj_fecha": "",
+      "adj_monto_able": 0,
+      "adj_resumen": "",
+      "adj_alertas": "",
+      "adj_tiene_alerta": false,
+      "gestion_post": "",
+      "gestion_post_resultado": "",
+      "oc": "Pendiente",
+      "oc_fecha": "",
+      "oc_alertas": "",
+      "creado": "2026-12-11T18:32:52.454Z",
+      "gestion_manual": false,
+      "gestion_manual_nota": "",
+      "adelanto": false,
+      "adelanto_monto": 0,
+      "adelanto_total_preadj": 0,
+      "adelanto_obs": "",
+      "ampliaciones": []
     },
     {
       "preadj_fecha": "",
