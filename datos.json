@@ -157646,12 +157646,39 @@
       ]
     },
     {
-      "preadj_fecha": "",
-      "preadj_empate_ok": "",
-      "preadj_pref_ok": "",
-      "renglones_preadj": null,
-      "gestion_pre": "",
-      "gestion_pre_resultado": "",
+      "preadj_fecha": "2026-12-14",
+      "preadj_empate_ok": "N/A",
+      "preadj_pref_ok": "N/A",
+      "renglones_preadj": [
+        {
+          "reng": "17",
+          "desc": "Bolsa de colostomía cerrada, 1 pieza con aro recortable de 15 a 70mm (contiene filtro) - Marca ABLE (Industria argentina)",
+          "cant": 1500,
+          "precio_able": 1230,
+          "marca": "ABLE",
+          "resultado": "adj",
+          "precio_siguiente": 1239.4,
+          "ganador_sig": "Droguería Martorani S.A.",
+          "motivo": "menor_precio",
+          "gestion_pre": "",
+          "gestion_pre_resultado": ""
+        },
+        {
+          "reng": "18",
+          "desc": "Bolsa de ileostomía con desagote, transparente, de 1 pieza con aro recortable de 15 a 70mm (contiene filtro) - Marca ABLE (Industria argentina)",
+          "cant": 1500,
+          "precio_able": 1850,
+          "marca": "ABLE",
+          "resultado": "adj",
+          "precio_siguiente": 2149.9,
+          "ganador_sig": "Droguería Martorani S.A.",
+          "motivo": "menor_precio",
+          "gestion_pre": "",
+          "gestion_pre_resultado": ""
+        }
+      ],
+      "gestion_pre": "Acta de preadjudicación aprobada 14/12/2026: ABLE gana R17 y R18 por $4.620.000. El acta pide desempate en R17 (Martorani a +0,8%).",
+      "gestion_pre_resultado": "Ganado",
       "gestion_post": "",
       "gestion_post_resultado": "",
       "adj_recibida": false,
@@ -157885,7 +157912,7 @@
       "mayor": "No",
       "zona": "Zona Sur",
       "agente": "Noe",
-      "etapa": "Comparativa",
+      "etapa": "Pre-adjudicación",
       "empate": "No",
       "pref": "No",
       "obs": "Precios tal cual figuran en cada oferta; Medic Tools es exento de IVA, Max Continental indica C/IVA y el resto no discrimina. No se adjuntó pliego: se cruzó contra la descripción de los renglones 17 y 18. R17: ABLE tiene el menor precio ($1.230); Martorani ($1.239,40) queda +0,8% arriba. R18: ABLE tiene el menor precio ($1.850); Martorani ($2.149,90) queda +16,2% arriba. R18: Euro Swiss cotiza solo una alternativa sin barrera protectora; el renglón pide con protector. Aupres cotiza marca \"Abble\" ($2.370 y $2.990); parece producto ABLE, a precio muy superior. Medic Tools cotiza Convatec (Esteem en R17, Active Life en R18). Max Continental y Mazza cotizan solo R17; Mazza ofrece bolsa adhesiva Euromix y Max bolsa cerrada opaca con filtro. Monto base ABLE $4.620.000 (R17 y R18).",
@@ -198183,12 +198210,611 @@
       "creado": "2026-12-11T16:12:27.429Z"
     },
     {
-      "preadj_fecha": "",
-      "preadj_empate_ok": "",
-      "preadj_pref_ok": "",
-      "renglones_preadj": null,
-      "gestion_pre": "",
-      "gestion_pre_resultado": "",
+      "preadj_fecha": "2026-12-17",
+      "preadj_empate_ok": "N/A",
+      "preadj_pref_ok": "N/A",
+      "renglones_preadj": [
+        {
+          "reng": "2",
+          "desc": "Sutura de Ácido Poliglicólico N° 0 con aguja de 25mm, 1/2 Circ., punta Redonda, hebra de 70cm - Marca Surgimax (Industria argentina)",
+          "cant": 100,
+          "precio_able": 1210,
+          "marca": "Surgimax",
+          "resultado": "no_adj",
+          "precio_siguiente": 1329.79,
+          "ganador_sig": "Cardiopack Argentina S.A.",
+          "motivo": "asesoramiento técnico (apartado del mejor precio)",
+          "gestion_pre": "",
+          "gestion_pre_resultado": ""
+        },
+        {
+          "reng": "3",
+          "desc": "Sutura de Ácido Poliglicólico N° 0 con aguja de 35mm, 1/2 Circ., punta Redonda, hebra de 70cm - Marca Surgimax (Industria argentina)",
+          "cant": 700,
+          "precio_able": 1210,
+          "marca": "Surgimax",
+          "resultado": "no_adj",
+          "precio_siguiente": 1249.93,
+          "ganador_sig": "Cardiopack Argentina S.A.",
+          "motivo": "asesoramiento técnico (apartado del mejor precio)",
+          "gestion_pre": "",
+          "gestion_pre_resultado": ""
+        },
+        {
+          "reng": "3 ALT 1",
+          "desc": "Sutura de Ácido Poliglicólico N° 0 con aguja de 35mm, 1/2 Circ., punta Redonda, hebra de 70cm - Marca ABLE (Industria argentina)",
+          "cant": 700,
+          "precio_able": 1390,
+          "marca": "ABLE",
+          "resultado": "no_adj",
+          "precio_siguiente": 1249.93,
+          "ganador_sig": "Cardiopack Argentina S.A.",
+          "motivo": "alternativa no preadjudicada",
+          "gestion_pre": "",
+          "gestion_pre_resultado": ""
+        },
+        {
+          "reng": "4",
+          "desc": "Sutura de Ácido Poliglicólico N° 2/0 con aguja de 35mm, 1/2 Circ., punta Redonda, hebra de 70cm - Marca Surgimax (Industria argentina)",
+          "cant": 600,
+          "precio_able": 1200,
+          "marca": "Surgimax",
+          "resultado": "no_adj",
+          "precio_siguiente": 1249.93,
+          "ganador_sig": "Cardiopack Argentina S.A.",
+          "motivo": "asesoramiento técnico (apartado del mejor precio)",
+          "gestion_pre": "",
+          "gestion_pre_resultado": ""
+        },
+        {
+          "reng": "4 ALT 1",
+          "desc": "Sutura de Ácido Poliglicólico N° 2/0 con aguja de 35mm, 1/2 Circ., punta Redonda, hebra de 70cm - Marca ABLE (Industria argentina)",
+          "cant": 600,
+          "precio_able": 1390,
+          "marca": "ABLE",
+          "resultado": "no_adj",
+          "precio_siguiente": 1249.93,
+          "ganador_sig": "Cardiopack Argentina S.A.",
+          "motivo": "alternativa no preadjudicada",
+          "gestion_pre": "",
+          "gestion_pre_resultado": ""
+        },
+        {
+          "reng": "5",
+          "desc": "Sutura de Ácido Poliglicólico N° 3/0 con aguja de 25mm, 1/2 Circ., punta Redonda, hebra de 70cm - Marca Surgimax (Industria argentina)",
+          "cant": 1800,
+          "precio_able": 1200,
+          "marca": "Surgimax",
+          "resultado": "no_adj",
+          "precio_siguiente": 1390,
+          "ganador_sig": "ABLE S.A. (ALT 1)",
+          "motivo": "alternativa preadjudicada - no se preadjudica la oferta base",
+          "gestion_pre": "",
+          "gestion_pre_resultado": ""
+        },
+        {
+          "reng": "5 ALT 1",
+          "desc": "Sutura de Ácido Poliglicólico N° 3/0 con aguja de 25mm, 1/2 Circ., punta Redonda, hebra de 70cm - Marca ABLE (Industria argentina)",
+          "cant": 1800,
+          "precio_able": 1390,
+          "marca": "ABLE",
+          "resultado": "adj",
+          "precio_siguiente": 1521.11,
+          "ganador_sig": "Max Continental S.A.",
+          "motivo": "alternativa preadjudicada sobre la base",
+          "gestion_pre": "",
+          "gestion_pre_resultado": ""
+        },
+        {
+          "reng": "6",
+          "desc": "Sutura de Ácido Poliglicólico N° 4/0 con aguja de 20mm, 1/2 Circ., punta Redonda, hebra de 70cm - Marca Surgimax (Industria argentina)",
+          "cant": 500,
+          "precio_able": 1200,
+          "marca": "Surgimax",
+          "resultado": "no_adj",
+          "precio_siguiente": 1230.57,
+          "ganador_sig": "Cardiopack Argentina S.A.",
+          "motivo": "asesoramiento técnico (apartado del mejor precio)",
+          "gestion_pre": "",
+          "gestion_pre_resultado": ""
+        },
+        {
+          "reng": "6 ALT 1",
+          "desc": "Sutura de Ácido Poliglicólico N° 4/0 con aguja de 20mm, 1/2 Circ., punta Redonda, hebra de 70cm - Marca ABLE (Industria argentina)",
+          "cant": 500,
+          "precio_able": 1390,
+          "marca": "ABLE",
+          "resultado": "no_adj",
+          "precio_siguiente": 1230.57,
+          "ganador_sig": "Cardiopack Argentina S.A.",
+          "motivo": "alternativa no preadjudicada",
+          "gestion_pre": "",
+          "gestion_pre_resultado": ""
+        },
+        {
+          "reng": "7",
+          "desc": "Sutura de Nylon Monofilamento N° 2/0 con aguja de 26mm, 3/8 Circ., punta Rev. cort., hebra de 45cm - Marca Surgimax (Industria argentina)",
+          "cant": 1000,
+          "precio_able": 590,
+          "marca": "Surgimax",
+          "resultado": "no_adj",
+          "precio_siguiente": 557,
+          "ganador_sig": "Max Continental S.A.",
+          "motivo": "menor_precio",
+          "gestion_pre": "",
+          "gestion_pre_resultado": ""
+        },
+        {
+          "reng": "7 ALT 1",
+          "desc": "Sutura de Nylon Monofilamento N° 2/0 con aguja de 26mm, 3/8 Circ., punta Rev. cort., hebra de 45cm - Marca ABLE (Industria argentina)",
+          "cant": 1000,
+          "precio_able": 785,
+          "marca": "ABLE",
+          "resultado": "no_adj",
+          "precio_siguiente": 557,
+          "ganador_sig": "Max Continental S.A.",
+          "motivo": "alternativa no preadjudicada",
+          "gestion_pre": "",
+          "gestion_pre_resultado": ""
+        },
+        {
+          "reng": "8",
+          "desc": "Sutura de Nylon Monofilamento N° 2/0 con aguja de 60mm, recta, punta Rev. cort., hebra de 75cm - Marca Surgimax (Industria argentina)",
+          "cant": 1000,
+          "precio_able": 590,
+          "marca": "Surgimax",
+          "resultado": "no_adj",
+          "precio_siguiente": 557,
+          "ganador_sig": "Max Continental S.A.",
+          "motivo": "menor_precio",
+          "gestion_pre": "",
+          "gestion_pre_resultado": ""
+        },
+        {
+          "reng": "8 ALT 1",
+          "desc": "Sutura de Nylon Monofilamento N° 2/0 con aguja de 60mm, recta, punta Rev. cort., hebra de 75cm - Marca ABLE (Industria argentina)",
+          "cant": 1000,
+          "precio_able": 785,
+          "marca": "ABLE",
+          "resultado": "no_adj",
+          "precio_siguiente": 557,
+          "ganador_sig": "Max Continental S.A.",
+          "motivo": "alternativa no preadjudicada",
+          "gestion_pre": "",
+          "gestion_pre_resultado": ""
+        },
+        {
+          "reng": "9",
+          "desc": "Sutura de Nylon Monofilamento N° 3/0 con aguja de 24mm, 3/8 Circ., punta Rev. cort., hebra de 75cm - Marca Surgimax (Industria argentina)",
+          "cant": 1800,
+          "precio_able": 590,
+          "marca": "Surgimax",
+          "resultado": "no_adj",
+          "precio_siguiente": 559,
+          "ganador_sig": "Max Continental S.A.",
+          "motivo": "menor_precio",
+          "gestion_pre": "",
+          "gestion_pre_resultado": ""
+        },
+        {
+          "reng": "9 ALT 1",
+          "desc": "Sutura de Nylon Monofilamento N° 3/0 con aguja de 24mm, 3/8 Circ., punta Rev. cort., hebra de 75cm - Marca ABLE (Industria argentina)",
+          "cant": 1800,
+          "precio_able": 785,
+          "marca": "ABLE",
+          "resultado": "no_adj",
+          "precio_siguiente": 559,
+          "ganador_sig": "Max Continental S.A.",
+          "motivo": "alternativa no preadjudicada",
+          "gestion_pre": "",
+          "gestion_pre_resultado": ""
+        },
+        {
+          "reng": "10",
+          "desc": "Sutura de Nylon Monofilamento N° 3/0 con aguja de 60mm, recta, punta Rev. cort., hebra de 75cm - Marca Surgimax (Industria argentina)",
+          "cant": 1200,
+          "precio_able": 590,
+          "marca": "Surgimax",
+          "resultado": "no_adj",
+          "precio_siguiente": 559,
+          "ganador_sig": "Max Continental S.A.",
+          "motivo": "menor_precio",
+          "gestion_pre": "",
+          "gestion_pre_resultado": ""
+        },
+        {
+          "reng": "10 ALT 1",
+          "desc": "Sutura de Nylon Monofilamento N° 3/0 con aguja de 60mm, recta, punta Rev. cort., hebra de 75cm - Marca ABLE (Industria argentina)",
+          "cant": 1200,
+          "precio_able": 785,
+          "marca": "ABLE",
+          "resultado": "no_adj",
+          "precio_siguiente": 559,
+          "ganador_sig": "Max Continental S.A.",
+          "motivo": "alternativa no preadjudicada",
+          "gestion_pre": "",
+          "gestion_pre_resultado": ""
+        },
+        {
+          "reng": "11",
+          "desc": "Sutura de Nylon Monofilamento N° 3/0 con aguja de 20mm, 3/8 Circ., punta Rev. cort., hebra de 45cm - Marca Surgimax (Industria argentina)",
+          "cant": 1000,
+          "precio_able": 590,
+          "marca": "Surgimax",
+          "resultado": "no_adj",
+          "precio_siguiente": 559,
+          "ganador_sig": "Max Continental S.A.",
+          "motivo": "menor_precio",
+          "gestion_pre": "",
+          "gestion_pre_resultado": ""
+        },
+        {
+          "reng": "11 ALT 1",
+          "desc": "Sutura de Nylon Monofilamento N° 3/0 con aguja de 20mm, 3/8 Circ., punta Rev. cort., hebra de 45cm - Marca ABLE (Industria argentina)",
+          "cant": 1000,
+          "precio_able": 785,
+          "marca": "ABLE",
+          "resultado": "no_adj",
+          "precio_siguiente": 559,
+          "ganador_sig": "Max Continental S.A.",
+          "motivo": "alternativa no preadjudicada",
+          "gestion_pre": "",
+          "gestion_pre_resultado": ""
+        },
+        {
+          "reng": "12",
+          "desc": "Sutura de Nylon Monofilamento N° 4/0 con aguja de 20mm, 3/8 Circ., punta Rev. cort., hebra de 45cm - Marca Surgimax (Industria argentina)",
+          "cant": 800,
+          "precio_able": 590,
+          "marca": "Surgimax",
+          "resultado": "no_adj",
+          "precio_siguiente": 559,
+          "ganador_sig": "Max Continental S.A.",
+          "motivo": "menor_precio",
+          "gestion_pre": "",
+          "gestion_pre_resultado": ""
+        },
+        {
+          "reng": "12 ALT 1",
+          "desc": "Sutura de Nylon Monofilamento N° 4/0 con aguja de 20mm, 3/8 Circ., punta Rev. cort., hebra de 45cm - Marca ABLE (Industria argentina)",
+          "cant": 800,
+          "precio_able": 785,
+          "marca": "ABLE",
+          "resultado": "no_adj",
+          "precio_siguiente": 559,
+          "ganador_sig": "Max Continental S.A.",
+          "motivo": "alternativa no preadjudicada",
+          "gestion_pre": "",
+          "gestion_pre_resultado": ""
+        },
+        {
+          "reng": "14",
+          "desc": "Cartucho con 6 clips de titanio - Tamaño grande Tipo LT400 - Marca ABLE (Industria argentina)",
+          "cant": 1500,
+          "precio_able": 6900,
+          "marca": "ABLE",
+          "resultado": "adj",
+          "precio_siguiente": 8980,
+          "ganador_sig": "Cirugía Argentina S.A.",
+          "motivo": "menor_precio",
+          "gestion_pre": "",
+          "gestion_pre_resultado": ""
+        },
+        {
+          "reng": "15",
+          "desc": "Sutura de Polipropileno N° 1 con aguja de 40mm, 1/2 Circ., punta Redonda, hebra de 75cm - Marca Surgimax (Industria argentina)",
+          "cant": 800,
+          "precio_able": 1500,
+          "marca": "Surgimax",
+          "resultado": "adj",
+          "precio_siguiente": 1690,
+          "ganador_sig": "Max Continental S.A.",
+          "motivo": "menor_precio",
+          "gestion_pre": "",
+          "gestion_pre_resultado": ""
+        },
+        {
+          "reng": "15 ALT 1",
+          "desc": "Sutura de Polipropileno N° 1 con aguja de 40mm, 1/2 Circ., punta Redonda, hebra de 75cm - Marca ABLE (Industria argentina)",
+          "cant": 800,
+          "precio_able": 1600,
+          "marca": "ABLE",
+          "resultado": "no_adj",
+          "precio_siguiente": null,
+          "ganador_sig": "ABLE S.A. (oferta base)",
+          "motivo": "alternativa no preadjudicada - se preadjudica la oferta base",
+          "gestion_pre": "",
+          "gestion_pre_resultado": ""
+        },
+        {
+          "reng": "16",
+          "desc": "Sutura de Nylon Monofilamento N° 5/0 con aguja de 20mm, 3/8 Circ., punta Rev. cort., hebra de 45cm - Marca Surgimax (Industria argentina)",
+          "cant": 150,
+          "precio_able": 604,
+          "marca": "Surgimax",
+          "resultado": "no_adj",
+          "precio_siguiente": 559,
+          "ganador_sig": "Max Continental S.A.",
+          "motivo": "menor_precio",
+          "gestion_pre": "",
+          "gestion_pre_resultado": ""
+        },
+        {
+          "reng": "17",
+          "desc": "Sutura de Ácido Poliglicólico N° 1 sin aguja, hebra de 150cm - Marca ABLE (Industria argentina)",
+          "cant": 800,
+          "precio_able": 1638,
+          "marca": "ABLE",
+          "resultado": "no_adj",
+          "precio_siguiente": 1210,
+          "ganador_sig": "Cardiopack Argentina S.A.",
+          "motivo": "menor_precio",
+          "gestion_pre": "",
+          "gestion_pre_resultado": ""
+        },
+        {
+          "reng": "18",
+          "desc": "Sutura de Ácido Poliglicólico N° 1 con aguja de 40mm, 1/2 Circ., punta Redonda, hebra de 70cm - Marca Surgimax (Industria argentina)",
+          "cant": 1000,
+          "precio_able": 1210,
+          "marca": "Surgimax",
+          "resultado": "adj",
+          "precio_siguiente": 1826,
+          "ganador_sig": "Max Continental S.A.",
+          "motivo": "menor_precio",
+          "gestion_pre": "",
+          "gestion_pre_resultado": ""
+        },
+        {
+          "reng": "18 ALT 1",
+          "desc": "Sutura de Ácido Poliglicólico N° 1 con aguja de 40mm, 1/2 Circ., punta Redonda, hebra de 70cm - Marca ABLE (Industria argentina)",
+          "cant": 1000,
+          "precio_able": 1390,
+          "marca": "ABLE",
+          "resultado": "no_adj",
+          "precio_siguiente": null,
+          "ganador_sig": "ABLE S.A. (oferta base)",
+          "motivo": "alternativa no preadjudicada - se preadjudica la oferta base",
+          "gestion_pre": "",
+          "gestion_pre_resultado": ""
+        },
+        {
+          "reng": "19",
+          "desc": "Sutura de Ácido Poliglicólico N° 1 con aguja de 40mm, 1/2 Circ., punta Redonda, hebra de 70cm - Marca Surgimax (Industria argentina)",
+          "cant": 1500,
+          "precio_able": 1210,
+          "marca": "Surgimax",
+          "resultado": "adj",
+          "precio_siguiente": 1832,
+          "ganador_sig": "Cirugía Argentina S.A.",
+          "motivo": "menor_precio",
+          "gestion_pre": "",
+          "gestion_pre_resultado": ""
+        },
+        {
+          "reng": "19 ALT 1",
+          "desc": "Sutura de Ácido Poliglicólico N° 1 con aguja de 40mm, 1/2 Circ., punta Redonda, hebra de 70cm - Marca ABLE (Industria argentina)",
+          "cant": 1500,
+          "precio_able": 1390,
+          "marca": "ABLE",
+          "resultado": "no_adj",
+          "precio_siguiente": null,
+          "ganador_sig": "ABLE S.A. (oferta base)",
+          "motivo": "alternativa no preadjudicada - se preadjudica la oferta base",
+          "gestion_pre": "",
+          "gestion_pre_resultado": ""
+        },
+        {
+          "reng": "21",
+          "desc": "Sutura de Ácido Poliglicólico N° 1 con aguja de 35mm, 1/2 Circ., punta Redonda, hebra de 70cm - Marca Surgimax (Industria argentina)",
+          "cant": 1500,
+          "precio_able": 1210,
+          "marca": "Surgimax",
+          "resultado": "no_adj",
+          "precio_siguiente": 1210,
+          "ganador_sig": "Cardiopack Argentina S.A.",
+          "motivo": "empate - preadjudicado a Cardiopack",
+          "gestion_pre": "",
+          "gestion_pre_resultado": ""
+        },
+        {
+          "reng": "21 ALT 1",
+          "desc": "Sutura de Ácido Poliglicólico N° 1 con aguja de 35mm, 1/2 Circ., punta Redonda, hebra de 70cm - Marca ABLE (Industria argentina)",
+          "cant": 1500,
+          "precio_able": 1390,
+          "marca": "ABLE",
+          "resultado": "no_adj",
+          "precio_siguiente": 1210,
+          "ganador_sig": "Cardiopack Argentina S.A.",
+          "motivo": "alternativa no preadjudicada",
+          "gestion_pre": "",
+          "gestion_pre_resultado": ""
+        },
+        {
+          "reng": "23",
+          "desc": "Sutura de Ácido Poliglicólico N° 2 con aguja de 40mm, 1/2 Circ., punta Redonda, hebra de 70cm - Marca Surgimax (Industria argentina)",
+          "cant": 600,
+          "precio_able": 1195,
+          "marca": "Surgimax",
+          "resultado": "no_adj",
+          "precio_siguiente": 1793,
+          "ganador_sig": "Max Continental S.A.",
+          "motivo": "asesoramiento técnico (apartado del mejor precio)",
+          "gestion_pre": "",
+          "gestion_pre_resultado": ""
+        },
+        {
+          "reng": "23 ALT 1",
+          "desc": "Sutura de Ácido Poliglicólico N° 2 con aguja de 40mm, 1/2 Circ., punta Redonda, hebra de 70cm - Marca ABLE (Industria argentina)",
+          "cant": 600,
+          "precio_able": 1824,
+          "marca": "ABLE",
+          "resultado": "no_adj",
+          "precio_siguiente": 1793,
+          "ganador_sig": "Max Continental S.A.",
+          "motivo": "alternativa no preadjudicada",
+          "gestion_pre": "",
+          "gestion_pre_resultado": ""
+        },
+        {
+          "reng": "27",
+          "desc": "Sutura de Polipropileno N° 1 con aguja de 35mm, 1/2 Circ., punta Redonda, hebra de 75cm - Marca Surgimax (Industria argentina)",
+          "cant": 800,
+          "precio_able": 1500,
+          "marca": "Surgimax",
+          "resultado": "no_adj",
+          "precio_siguiente": 1625,
+          "ganador_sig": "Max Continental S.A.",
+          "motivo": "asesoramiento técnico (apartado del mejor precio)",
+          "gestion_pre": "",
+          "gestion_pre_resultado": ""
+        },
+        {
+          "reng": "27 ALT 1",
+          "desc": "Sutura de Polipropileno N° 1 con aguja de 35mm, 1/2 Circ., punta Redonda, hebra de 75cm - Marca ABLE (Industria argentina)",
+          "cant": 800,
+          "precio_able": 1600,
+          "marca": "ABLE",
+          "resultado": "no_adj",
+          "precio_siguiente": 1625,
+          "ganador_sig": "Max Continental S.A.",
+          "motivo": "alternativa no preadjudicada",
+          "gestion_pre": "",
+          "gestion_pre_resultado": ""
+        },
+        {
+          "reng": "30",
+          "desc": "Sutura de Ácido Poliglicólico N° 2 con aguja de 35mm, 1/2 Circ., punta Redonda, hebra de 70cm - Marca Surgimax (Industria argentina)",
+          "cant": 600,
+          "precio_able": 1195,
+          "marca": "Surgimax",
+          "resultado": "no_adj",
+          "precio_siguiente": 1369.72,
+          "ganador_sig": "Cardiopack Argentina S.A.",
+          "motivo": "asesoramiento técnico (apartado del mejor precio)",
+          "gestion_pre": "",
+          "gestion_pre_resultado": ""
+        },
+        {
+          "reng": "30 ALT 1",
+          "desc": "Sutura de Ácido Poliglicólico N° 2 con aguja de 35mm, 1/2 Circ., punta Redonda, hebra de 70cm - Marca ABLE (Industria argentina)",
+          "cant": 600,
+          "precio_able": 1824,
+          "marca": "ABLE",
+          "resultado": "no_adj",
+          "precio_siguiente": 1369.72,
+          "ganador_sig": "Cardiopack Argentina S.A.",
+          "motivo": "alternativa no preadjudicada",
+          "gestion_pre": "",
+          "gestion_pre_resultado": ""
+        },
+        {
+          "reng": "31",
+          "desc": "Cartucho con 6 clips de titanio - Tamaño mediano/grande Tipo LT300 - Marca ABLE (Industria argentina)",
+          "cant": 1200,
+          "precio_able": 5850,
+          "marca": "ABLE",
+          "resultado": "adj",
+          "precio_siguiente": 8980,
+          "ganador_sig": "Cirugía Argentina S.A.",
+          "motivo": "menor_precio",
+          "gestion_pre": "",
+          "gestion_pre_resultado": ""
+        },
+        {
+          "reng": "32",
+          "desc": "Cartucho con 6 clips de titanio - Tamaño mediano Tipo LT200 Marca ABLE (Industria argentina)",
+          "cant": 36,
+          "precio_able": 6435,
+          "marca": "ABLE",
+          "resultado": "no_adj",
+          "precio_siguiente": 10230,
+          "ganador_sig": "Cirugía Argentina S.A.",
+          "motivo": "ajustarse_a_lo_solicitado (según el acta)",
+          "gestion_pre": "",
+          "gestion_pre_resultado": ""
+        },
+        {
+          "reng": "33",
+          "desc": "Sutura de Polipropileno N° 5/0 con doble aguja de 13mm, 3/8 Circ. (2 Ag.) punta Redonda, hebra de 90cm - Marca Surgimax (Industria argentina)",
+          "cant": 72,
+          "precio_able": 2415,
+          "marca": "Surgimax",
+          "resultado": "no_adj",
+          "precio_siguiente": 3175.04,
+          "ganador_sig": "Cardiopack Argentina S.A.",
+          "motivo": "asesoramiento técnico (apartado del mejor precio)",
+          "gestion_pre": "",
+          "gestion_pre_resultado": ""
+        },
+        {
+          "reng": "34",
+          "desc": "Sutura de Polipropileno N° 4/0 con doble aguja de 17mm, 1/2 Circ., punta Redonda, hebra de 75cm - Marca Surgimax (Industria argentina)",
+          "cant": 48,
+          "precio_able": 2390,
+          "marca": "Surgimax",
+          "resultado": "no_adj",
+          "precio_siguiente": 3210,
+          "ganador_sig": "Max Continental S.A.",
+          "motivo": "asesoramiento técnico (apartado del mejor precio)",
+          "gestion_pre": "",
+          "gestion_pre_resultado": ""
+        },
+        {
+          "reng": "35",
+          "desc": "Sutura de Polipropileno N° 6/0 con doble aguja de 12mm, 3/8 Circ. (2 Ag.), punta Redonda, hebra de 75cm - Marca Surgimax (Industria argentina)",
+          "cant": 48,
+          "precio_able": 4000,
+          "marca": "Surgimax",
+          "resultado": "no_adj",
+          "precio_siguiente": 3825,
+          "ganador_sig": "Max Continental S.A.",
+          "motivo": "menor_precio",
+          "gestion_pre": "",
+          "gestion_pre_resultado": ""
+        },
+        {
+          "reng": "36",
+          "desc": "Sutura de Polipropileno N° 7/0 con doble aguja de 09mm, 3/8 Circ. (2 Ag.), punta Redonda, hebra de 60cm - Marca ABLE (Industria argentina)",
+          "cant": 24,
+          "precio_able": 5980,
+          "marca": "ABLE",
+          "resultado": "no_adj",
+          "precio_siguiente": 5457.1,
+          "ganador_sig": "Cardiopack Argentina S.A.",
+          "motivo": "menor_precio",
+          "gestion_pre": "",
+          "gestion_pre_resultado": ""
+        },
+        {
+          "reng": "37",
+          "desc": "Sutura de Catgut lento N° 2 con aguja de 40mm, 1/2 circ., punta Redonda, hebra de 70cm - Marca ABLE (Industria argentina)",
+          "cant": 72,
+          "precio_able": 2850,
+          "marca": "ABLE",
+          "resultado": "adj",
+          "precio_siguiente": 3270,
+          "ganador_sig": "Cirugía Argentina S.A.",
+          "motivo": "menor_precio",
+          "gestion_pre": "",
+          "gestion_pre_resultado": ""
+        },
+        {
+          "reng": "38",
+          "desc": "Sutura de Catgut Simple N° 0 con aguja de 40mm, 1/2 circ., punta Redonda, hebra de 70cm - Marca ABLE (Industria argentina)",
+          "cant": 72,
+          "precio_able": 2350,
+          "marca": "ABLE",
+          "resultado": "adj",
+          "precio_siguiente": 3270,
+          "ganador_sig": "Cirugía Argentina S.A.",
+          "motivo": "menor_precio",
+          "gestion_pre": "",
+          "gestion_pre_resultado": ""
+        }
+      ],
+      "gestion_pre": "Acta de preadjudicación 17/12/2026 (pendiente en el hospital): ABLE gana 8 renglones por $24.471.400. Pierde por asesoramiento técnico R2, R3, R4, R6, R23, R27, R30, R33, R34 y R32 por ajustarse al pliego, con ABLE a menor precio.",
+      "gestion_pre_resultado": "Ganado parcial",
       "gestion_post": "",
       "gestion_post_resultado": "",
       "adj_recibida": false,
@@ -200436,7 +201062,7 @@
       "mayor": "Sí",
       "zona": "Zona Norte",
       "agente": "Diego",
-      "etapa": "Comparativa",
+      "etapa": "Pre-adjudicación",
       "empate": "",
       "pref": "No",
       "obs": "Precios tal cual de cada oferta. Cardiopack, Max y Cirugía Argentina con IVA; Sedesa (Total Neto) y ABLE no discriminan IVA (a confirmar). Cruce contra Anexo III: R21 pide aguja de 35 mm (el texto menciona también 40 mm) y Cardiopack cotiza 40 mm; R32 pide 236 unidades y ABLE cotizó 36; R13 (seda dental) no cotizado por ABLE; Cardiopack cotiza nylon con aguja de 24 mm donde el pliego pide 25 mm (R7, R9) y R17 y R7 de Sedesa/Cirugía figuran como alternativa. Sin objeciones explícitas del pliego: no se marcó (obj). R34: empate técnico, Cardiopack $2.381,28 (Ind. Argentina) contra ABLE $2.390 (+0,4%); el pliego resuelve el empate por mayor origen nacional y ambos son nacionales. R21: igualdad exacta $1.210 con Cardiopack. R7 a R12 y R16: Max $557/$559 contra ABLE $590/$604 (+5,5% a +8,0%); Max no declara origen, por eso no se marcó preferencia nacional. R35: Max $3.825 (ABLE +4,6%, mismo caso). R17: Cardiopack $1.210 (alternativa) contra ABLE $1.638. R36: Cardiopack $5.457,10, nacional (ABLE +9,6%). Solo se incluyen oferentes que cotizaron renglones de ABLE. Monto base $37.135.180 (el stub dice $39.220.180); el total de $57.785.980 de la oferta incluye las ALT.",
@@ -212842,7 +213468,7 @@
       "ampliaciones": [],
       "tabla": null,
       "id": 619,
-      "entidad": "Htal San Jose",
+      "entidad": "Htal San Jose de Pergamino",
       "nro": "PA 36",
       "tipo": "Procedimiento Abreviado",
       "fecha": "2026-12-23",
@@ -214785,7 +215411,7 @@
     },
     {
       "id": 631,
-      "entidad": "Htal San Jose",
+      "entidad": "Htal San Jose de Pergamino",
       "nro": "PA 33",
       "tipo": "Procedimiento Abreviado",
       "fecha": "2026-12-11",
@@ -214821,7 +215447,1422 @@
       "adelanto_total_preadj": 0,
       "adelanto_obs": "",
       "ampliaciones": []
+    },
+    {
+      "id": 632,
+      "entidad": "Htal Ludovica",
+      "nro": "LP 52/2027",
+      "tipo": "Procedimiento Abreviado",
+      "fecha": "2026-12-18",
+      "monto": 110047000,
+      "mayor": "Sí",
+      "zona": "Zona Sur",
+      "agente": "Noe",
+      "etapa": "Comparativa",
+      "empate": "",
+      "pref": "No",
+      "obs": "Todos los precios con IVA incluido. Comparativa armada desde las ofertas unificadas escaneadas y cruzada contra el Anexo III de la LP 52/2027. Solo se muestran los renglones que cotiza ABLE (R46, R47, R48, R71, R72, R75, R76 y R77). Farmatec cotiza cantidades menores a las del pliego (R46 15.000, R47 4.000, R48 50.000, R72 15.000); se comparan los precios unitarios. R47: el pliego pide camisolín estéril, puños de algodón, tela de 30 grs o más. Euro Swiss cotiza camisolín SP 30 grs con puño elástico (Kratec) sin indicar estéril. Pharma Center (DPC) no detalla tela ni gramaje. R48: Euro Swiss presenta una ALT con elástico (Euromix, fabricante Xiantao Xingrong) que va en fila aparte. R71: Martorani cotiza Aurinco (Uruguay, importada). Euro Swiss cotiza bajalenguas marca ABLE (Suturas Argentinas). R72: el pliego pide SMS 30 grs o más, no estéril, no hemorrepelente, puño de algodón, largo no inferior a 1,10 m. La base de ABLE es mixta (37.000 SMS y 58.000 SP); ALT 1 SMS puño elástico, ALT 2 SMS puño de algodón, ALT 3 SP puño elástico. Pharma Center presenta una ALT largo puño elástico sin indicar tela ($676), en fila aparte. R75: el pliego pide 40 equipos bonificados. Poggi ofrece 24 equipos (Accu-Chek Guide). Ceos presenta una ALT Yuwell Y330 en fila aparte. Euro Swiss (Femmto) da glucómetros en comodato. R76: el pliego pide 20 grs o menos, no hemorrepelente. La ALT 1 de ABLE es SP 30 grs. Max Continental (Protbarrie) y Pharma Center (DPC, corto puño elástico) no indican gramaje. R77: el pliego no aclara par o unidad. ABLE cotiza la base por unidad ($73) y la ALT 1 por par ($135). Ceos, Martorani, Pharma Center y Euro Swiss cotizan por par (más de $100) y se comparan en la ALT 1. Ceos indica altura 33 cm (el pliego pide 38 cm mínimo). Las ALT de ABLE van solas, salvo la ALT por par del R77. Dealer Médica, Papelera EP, Sondas y Catéteres y Unic no cotizan renglones de ABLE.",
+      "tabla": {
+        "oferentes": [
+          "ABLE S.A.",
+          "Aupres",
+          "Farmatec",
+          "Poggi",
+          "Ceos Médica",
+          "Max Continental",
+          "Martorani",
+          "Pharma Center",
+          "Euro Swiss"
+        ],
+        "renglones": [
+          {
+            "reng": "46",
+            "cant": 30000,
+            "desc": "Cofia descartable elastizada - marca ArgentCare",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 31.5,
+                "marca": "ArgentCare",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Aupres",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Farmatec",
+                "precio": 39.09,
+                "marca": "NOVAMED/BLUEMED",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Poggi",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Ceos Médica",
+                "precio": 118.5,
+                "marca": "CLOTHIER - plato redonda",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": 39.9,
+                "marca": "PEMED",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Pharma Center",
+                "precio": 41,
+                "marca": "DPC - plizada blanca",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": 43.79,
+                "marca": "EURO SWISS - plisada 15 gr",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "47",
+            "cant": 8000,
+            "desc": "Camisolín estéril, hemorrepelente, SMS 30 grs, manga larga, puños de algodón - marca ArgentCare",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 1900,
+                "marca": "ArgentCare - SMS 30 grs",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Aupres",
+                "precio": 3091,
+                "marca": "SMS 45 gr puño algodón 1,20",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Farmatec",
+                "precio": 4305.31,
+                "marca": "BLUEMED - 30 grs puño algodón 1,20",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Poggi",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Ceos Médica",
+                "precio": 2330.35,
+                "marca": "CLOTHIER - SMS 30 puño elastizado",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Pharma Center",
+                "precio": 1680,
+                "marca": "DPC",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": 927,
+                "marca": "KRATEC - SP 30 gr p/elast 1,10",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "47 ALT 1",
+            "cant": 8000,
+            "desc": "Camisolín estéril, hemorrepelente, SMS 45 grs, manga larga, puños de algodón - marca ArgentCare",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 2230,
+                "marca": "ArgentCare - SMS 45 grs",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Aupres",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Farmatec",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Poggi",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Ceos Médica",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Pharma Center",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "48",
+            "cant": 300000,
+            "desc": "Barbijo quirúrgico descartable, hemorrepelente, tricapa, triple tableado, ajuste nasal y con elástico - marca ArgentCare",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 29.1,
+                "marca": "ArgentCare",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Aupres",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Farmatec",
+                "precio": 44.8,
+                "marca": "DIYA/EURO",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Poggi",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Ceos Médica",
+                "precio": 42.35,
+                "marca": "ADYC/EUROMIX c/elástico",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": 42.9,
+                "marca": "DIYA",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Pharma Center",
+                "precio": 44,
+                "marca": "DPC MEDICAL c/elástico",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": 63.71,
+                "marca": "PADEMED - c/tiras",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "48 ALT Euro Swiss",
+            "cant": 300000,
+            "desc": "Barbijo recto triple capa con elástico (alternativa de Euro Swiss)",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Aupres",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Farmatec",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Poggi",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Ceos Médica",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Pharma Center",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": 32.84,
+                "marca": "EUROMIX - Xiantao Xingrong",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "71",
+            "cant": 20000,
+            "desc": "Bajalenguas pediátricos por unidad - marca ABLE (industria argentina)",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 10.1,
+                "marca": "ABLE - Ind. Arg.",
+                "bg_precio": "amarillo",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Aupres",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Farmatec",
+                "precio": 11.52,
+                "marca": "CLERICOT/SEDEME",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Poggi",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Ceos Médica",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": 9.96,
+                "marca": "AURINCO - Uruguay",
+                "bg_precio": "amarillo",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Pharma Center",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": 10.73,
+                "marca": "ABLE (Suturas Argentinas)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "72",
+            "cant": 95000,
+            "desc": "Camisolín no estéril de 30 grs (37.000 unidades tela SMS y 58.000 tela SP), desde cuello hasta debajo de las rodillas - marca ArgentCare",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 741,
+                "marca": "ArgentCare - SMS + SP 30 grs",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Aupres",
+                "precio": 1301,
+                "marca": "35 gr puño largo 1,20",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Farmatec",
+                "precio": 770.8,
+                "marca": "BLUEMED - 30 g p/pacientes",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Poggi",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Ceos Médica",
+                "precio": 1162.48,
+                "marca": "CLOTHIER - SMS 30 puño elastizado",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Pharma Center",
+                "precio": 884,
+                "marca": "DPC - largo SMS 30 puño elástico",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": 1532.67,
+                "marca": "KRATEC - 30 grs",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "72 ALT 1",
+            "cant": 95000,
+            "desc": "Camisolín no estéril SMS 30 grs, manga larga, puños de elástico - marca ArgentCare",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 800,
+                "marca": "ArgentCare - SMS 30 puño elástico",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Aupres",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Farmatec",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Poggi",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Ceos Médica",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Pharma Center",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "72 ALT 2",
+            "cant": 95000,
+            "desc": "Camisolín no estéril SMS 30 grs, manga larga, puños de algodón - marca ArgentCare",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 855,
+                "marca": "ArgentCare - SMS 30 puño algodón",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Aupres",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Farmatec",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Poggi",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Ceos Médica",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Pharma Center",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "72 ALT 3",
+            "cant": 95000,
+            "desc": "Camisolín no estéril, no hemorrepelente, SP 30 grs, manga larga, puños de elástico - marca ArgentCare",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 695,
+                "marca": "ArgentCare - SP 30 puño elástico",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Aupres",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Farmatec",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Poggi",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Ceos Médica",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Pharma Center",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "72 ALT Pharma Center",
+            "cant": 95000,
+            "desc": "Camisolín descartable largo puño elástico (alternativa de Pharma Center)",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Aupres",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Farmatec",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Poggi",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Ceos Médica",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Pharma Center",
+                "precio": 676,
+                "marca": "DPC - largo puño elástico",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "75",
+            "cant": 12000,
+            "desc": "Tiras reactivas para glucosa con equipos bonificados - marca On Call Plus",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 315,
+                "marca": "On Call Plus",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Aupres",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Farmatec",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Poggi",
+                "precio": 520,
+                "marca": "ACCU-CHEK GUIDE (Roche) - 24 equipos",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Ceos Médica",
+                "precio": 491,
+                "marca": "VIVA CHEQ - 40 equipos",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": 203.3,
+                "marca": "MICROLIFE - 40 equipos",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Pharma Center",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": 262,
+                "marca": "FEMMTO - comodato",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "75 ALT Ceos",
+            "cant": 12000,
+            "desc": "Tiras reactivas Yuwell Y330 con 40 equipos (alternativa de Ceos Médica)",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Aupres",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Farmatec",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Poggi",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Ceos Médica",
+                "precio": 304.95,
+                "marca": "YUWELL Y330 - MAVERICK",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Pharma Center",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "76",
+            "cant": 15000,
+            "desc": "Camisolín no estéril, no hemorrepelente, 20 grs, manga larga, puños de elástico - marca ArgentCare",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 598,
+                "marca": "ArgentCare - SP 20 grs",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Aupres",
+                "precio": 1150,
+                "marca": "20 gr largo h/rodillas",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Farmatec",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Poggi",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Ceos Médica",
+                "precio": 640.74,
+                "marca": "CLOTHIER - SMS 20 puño elastizado",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": 799,
+                "marca": "PROTBARRIE - c/elástico",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": 776.9,
+                "marca": "PEMED - SMS 20 grs",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Pharma Center",
+                "precio": 613,
+                "marca": "DPC - corto puño elástico",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": 903.47,
+                "marca": "KRATEC - SMS 20 gr",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "76 ALT 1",
+            "cant": 15000,
+            "desc": "Camisolín no estéril, no hemorrepelente, 30 grs, manga larga, puños de elástico - marca ArgentCare",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 695,
+                "marca": "ArgentCare - SP 30 grs",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Aupres",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Farmatec",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Poggi",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Ceos Médica",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Pharma Center",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "77",
+            "cant": 25000,
+            "desc": "Cubrecalzado con elástico, descartable, no estéril, tela no tejida - marca ArgentCare (por unidad)",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 73,
+                "marca": "ArgentCare - unidad",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Aupres",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Farmatec",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Poggi",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Ceos Médica",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Pharma Center",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "77 ALT 1",
+            "cant": 25000,
+            "desc": "Par de cubrecalzados con elástico, descartables, no estériles - marca ArgentCare (por par)",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 135,
+                "marca": "ArgentCare - par",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Aupres",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Farmatec",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Poggi",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Ceos Médica",
+                "precio": 189.24,
+                "marca": "CLOTHIER - SP 30 altura 33 cm (par)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": 139.8,
+                "marca": "PEMED - bota pata",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Pharma Center",
+                "precio": 160,
+                "marca": "DPC - bota caña media",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": 490.05,
+                "marca": "KRATEC - 40x38 cm par",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          }
+        ],
+        "notas": "Todos los precios con IVA incluido. Comparativa armada desde las ofertas unificadas escaneadas y cruzada contra el Anexo III de la LP 52/2027. Solo se muestran los renglones que cotiza ABLE (R46, R47, R48, R71, R72, R75, R76 y R77). Farmatec cotiza cantidades menores a las del pliego (R46 15.000, R47 4.000, R48 50.000, R72 15.000); se comparan los precios unitarios. R47: el pliego pide camisolín estéril, puños de algodón, tela de 30 grs o más. Euro Swiss cotiza camisolín SP 30 grs con puño elástico (Kratec) sin indicar estéril. Pharma Center (DPC) no detalla tela ni gramaje. R48: Euro Swiss presenta una ALT con elástico (Euromix, fabricante Xiantao Xingrong) que va en fila aparte. R71: Martorani cotiza Aurinco (Uruguay, importada). Euro Swiss cotiza bajalenguas marca ABLE (Suturas Argentinas). R72: el pliego pide SMS 30 grs o más, no estéril, no hemorrepelente, puño de algodón, largo no inferior a 1,10 m. La base de ABLE es mixta (37.000 SMS y 58.000 SP); ALT 1 SMS puño elástico, ALT 2 SMS puño de algodón, ALT 3 SP puño elástico. Pharma Center presenta una ALT largo puño elástico sin indicar tela ($676), en fila aparte. R75: el pliego pide 40 equipos bonificados. Poggi ofrece 24 equipos (Accu-Chek Guide). Ceos presenta una ALT Yuwell Y330 en fila aparte. Euro Swiss (Femmto) da glucómetros en comodato. R76: el pliego pide 20 grs o menos, no hemorrepelente. La ALT 1 de ABLE es SP 30 grs. Max Continental (Protbarrie) y Pharma Center (DPC, corto puño elástico) no indican gramaje. R77: el pliego no aclara par o unidad. ABLE cotiza la base por unidad ($73) y la ALT 1 por par ($135). Ceos, Martorani, Pharma Center y Euro Swiss cotizan por par (más de $100) y se comparan en la ALT 1. Ceos indica altura 33 cm (el pliego pide 38 cm mínimo). Las ALT de ABLE van solas, salvo la ALT por par del R77. Dealer Médica, Papelera EP, Sondas y Catéteres y Unic no cotizan renglones de ABLE."
+      },
+      "preadj_fecha": "",
+      "preadj_empate_ok": "",
+      "preadj_pref_ok": "",
+      "gestion_pre": "",
+      "gestion_pre_resultado": "",
+      "adj_recibida": false,
+      "adj_fecha": "",
+      "adj_monto_able": 0,
+      "adj_resumen": "",
+      "adj_alertas": "",
+      "adj_tiene_alerta": false,
+      "gestion_post": "",
+      "gestion_post_resultado": "",
+      "oc": "Pendiente",
+      "oc_fecha": "",
+      "oc_alertas": "",
+      "creado": "2026-12-18T16:44:30.522Z",
+      "gestion_manual": false,
+      "gestion_manual_nota": "",
+      "adelanto": false,
+      "adelanto_monto": 0,
+      "adelanto_total_preadj": 0,
+      "adelanto_obs": "",
+      "ampliaciones": []
     }
   ],
-  "nextId": 632
+  "nextId": 633
 }
