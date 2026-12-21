@@ -165289,47 +165289,6 @@
       "gestion_manual_nota": "",
       "ampliaciones": [],
       "tabla": null,
-      "id": 460,
-      "entidad": "H.I.G.A. Presidente Peron",
-      "nro": "PA 1",
-      "tipo": "Procedimiento Abreviado",
-      "fecha": "2026-12-02",
-      "monto": 2805050,
-      "mayor": "No",
-      "zona": "Zona Sur",
-      "agente": "Noe",
-      "etapa": "Pendiente",
-      "empate": "",
-      "pref": "",
-      "obs": "",
-      "creado": "2026-11-24T14:13:04.078Z"
-    },
-    {
-      "preadj_fecha": "",
-      "preadj_empate_ok": "",
-      "preadj_pref_ok": "",
-      "renglones_preadj": null,
-      "gestion_pre": "",
-      "gestion_pre_resultado": "",
-      "gestion_post": "",
-      "gestion_post_resultado": "",
-      "adj_recibida": false,
-      "adj_fecha": "",
-      "adj_monto_able": 0,
-      "adj_resumen": "",
-      "adj_alertas": "",
-      "adj_tiene_alerta": false,
-      "oc": "Pendiente",
-      "oc_fecha": "",
-      "oc_alertas": "",
-      "adelanto": false,
-      "adelanto_monto": 0,
-      "adelanto_total_preadj": 0,
-      "adelanto_obs": "",
-      "gestion_manual": false,
-      "gestion_manual_nota": "",
-      "ampliaciones": [],
-      "tabla": null,
       "id": 461,
       "entidad": "H.I.G.A. Presidente Peron",
       "nro": "LP 2",
@@ -219426,7 +219385,344 @@
       "adelanto_total_preadj": 0,
       "adelanto_obs": "",
       "ampliaciones": []
+    },
+    {
+      "id": 646,
+      "entidad": "H.I.G.A. Presidente Peron",
+      "nro": "LP 1",
+      "tipo": "Procedimiento Abreviado",
+      "fecha": "2026-12-02",
+      "monto": 2805050,
+      "mayor": "No",
+      "zona": "Zona Sur",
+      "agente": "Noe",
+      "etapa": "Comparativa",
+      "empate": "",
+      "pref": "No",
+      "obs": "Todos los precios con IVA incluido. Cardiopack da precio sin y con IVA: se toma con IVA. Armada desde las ofertas escaneadas (apertura 02/12/2026 09:30) y cruzada contra el Anexo III de la LP 1/2027. R1: el pliego pide calibre 1, aguja 40 mm 1/2 círculo punta cilíndrica, hebra 90 cm. ABLE cotiza hebra 70 cm; Cardiopack (Surgikal, India) punta reforzada, hebra 75 cm. R2: el pliego pide aguja 26 mm, hebra 70 cm. ABLE cotiza aguja 25 mm; Cardiopack hebra 45 cm. R9: el pliego pide aguja BV-1 13 mm; ABLE cotiza aguja 12 mm. Sedesa no cotiza. ABLE único oferente. R11: el pliego pide hebra 75 cm, aguja BV-1 9,3 mm; ABLE cotiza hebra 60 cm, aguja 9 mm. R20: el pliego pide aguja 22 mm; ABLE cotiza 25 mm. Otros oferentes sin renglones de ABLE: Cardiomedic (R13, R14, R19) y Nipro (R12, R13).",
+      "tabla": {
+        "oferentes": [
+          "ABLE S.A.",
+          "Sedesa",
+          "Cardiopack"
+        ],
+        "renglones": [
+          {
+            "reng": "1",
+            "cant": 150,
+            "desc": "Sutura ácido poliglicólico N° 1, aguja 40 mm 1/2 círc. punta redonda, hebra 70 cm - Surgimax (Ind. Arg.)",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 1250,
+                "marca": "PGM014070A - Surgimax",
+                "bg_precio": "amarillo",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": 4106.84,
+                "marca": "J&J XYVCP359H",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack",
+                "precio": 1242.67,
+                "marca": "SURGIKAL F6140 - India",
+                "bg_precio": "amarillo",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "2",
+            "cant": 150,
+            "desc": "Sutura ácido poliglicólico 2/0, aguja 25 mm 1/2 círc. punta redonda, hebra 70 cm - Surgimax (Ind. Arg.)",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 1205,
+                "marca": "PGM202570A - Surgimax",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": 3495.26,
+                "marca": "J&J XYVCP333H",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack",
+                "precio": 1242.67,
+                "marca": "SURGIKAL 6226 - India, 45 cm",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "3",
+            "cant": 100,
+            "desc": "Sutura nylon monofilamento 3/0, aguja recta 60 mm, rev. cort., hebra 75 cm - Surgimax (Ind. Arg.)",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 604,
+                "marca": "NYM306075J - Surgimax",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": 1828.48,
+                "marca": "J&J 627H",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "4",
+            "cant": 100,
+            "desc": "Sutura nylon monofilamento 2/0, aguja 3/8 círc. rev. cort., hebra 45 cm - Surgimax (Ind. Arg.)",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 604,
+                "marca": "NYM202645F - Surgimax",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": 1828.48,
+                "marca": "J&J 628H",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack",
+                "precio": 710.27,
+                "marca": "SURGIKAL 5220 - India",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "9",
+            "cant": 200,
+            "desc": "Sutura polipropileno 6/0, doble aguja 12 mm 3/8 círc. punta redonda, hebra 75 cm - Surgimax (Ind. Arg.)",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 4000,
+                "marca": "PPM601275G - Surgimax",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "9",
+            "cant": 200,
+            "desc": "ALT 1: Sutura polipropileno 6/0, doble aguja 12 mm 3/8 círc., hebra 75 cm - marca ABLE (Ind. Arg.)",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 5980,
+                "marca": "PPA601275G - ABLE",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "10",
+            "cant": 100,
+            "desc": "Sutura polipropileno 7/0, doble aguja 9 mm 3/8 círc. punta redonda, hebra 60 cm - marca ABLE (Ind. Arg.)",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 5980,
+                "marca": "PPA700960G - ABLE",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": 57831.86,
+                "marca": "J&J EP8735H",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "11",
+            "cant": 100,
+            "desc": "Sutura polipropileno 7/0, doble aguja 9 mm 3/8 círc. punta redonda, hebra 60 cm - marca ABLE (Ind. Arg.)",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 5980,
+                "marca": "PPA700960G - ABLE",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": 14331.24,
+                "marca": "J&J M8703T",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "20",
+            "cant": 200,
+            "desc": "Sutura polipropileno 4/0, aguja 25 mm 1/2 círc. punta redonda, hebra 75 cm - marca ABLE (Ind. Arg.)",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 1600,
+                "marca": "PPA402575A - ABLE",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": 6925,
+                "marca": "J&J 9521T",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          }
+        ],
+        "notas": "Todos los precios con IVA incluido. Cardiopack da precio sin y con IVA: se toma con IVA. Armada desde las ofertas escaneadas (apertura 02/12/2026 09:30) y cruzada contra el Anexo III de la LP 1/2027. R1: el pliego pide calibre 1, aguja 40 mm 1/2 círculo punta cilíndrica, hebra 90 cm. ABLE cotiza hebra 70 cm; Cardiopack (Surgikal, India) punta reforzada, hebra 75 cm. R2: el pliego pide aguja 26 mm, hebra 70 cm. ABLE cotiza aguja 25 mm; Cardiopack hebra 45 cm. R9: el pliego pide aguja BV-1 13 mm; ABLE cotiza aguja 12 mm. Sedesa no cotiza. ABLE único oferente. R11: el pliego pide hebra 75 cm, aguja BV-1 9,3 mm; ABLE cotiza hebra 60 cm, aguja 9 mm. R20: el pliego pide aguja 22 mm; ABLE cotiza 25 mm. Otros oferentes sin renglones de ABLE: Cardiomedic (R13, R14, R19) y Nipro (R12, R13)."
+      },
+      "preadj_fecha": "",
+      "preadj_empate_ok": "",
+      "preadj_pref_ok": "",
+      "gestion_pre": "",
+      "gestion_pre_resultado": "",
+      "adj_recibida": false,
+      "adj_fecha": "",
+      "adj_monto_able": 0,
+      "adj_resumen": "",
+      "adj_alertas": "",
+      "adj_tiene_alerta": false,
+      "gestion_post": "",
+      "gestion_post_resultado": "",
+      "oc": "Pendiente",
+      "oc_fecha": "",
+      "oc_alertas": "",
+      "creado": "2026-12-21T16:33:03.003Z",
+      "gestion_manual": false,
+      "gestion_manual_nota": "",
+      "adelanto": false,
+      "adelanto_monto": 0,
+      "adelanto_total_preadj": 0,
+      "adelanto_obs": "",
+      "ampliaciones": []
     }
   ],
-  "nextId": 646
+  "nextId": 647
 }
