@@ -26070,7 +26070,7 @@
       "fecha": "2026-07-01",
       "monto": 370260,
       "mayor": "No",
-      "zona": "Zona Norte",
+      "zona": "CABA",
       "agente": "Diego",
       "etapa": "OC",
       "empate": "No",
@@ -37635,7 +37635,7 @@
       "fecha": "2026-07-24",
       "monto": 7819400,
       "mayor": "Sí",
-      "zona": "Zona Norte",
+      "zona": "CABA",
       "agente": "Diego",
       "etapa": "Pendiente",
       "empate": "",
@@ -206437,47 +206437,6 @@
       "gestion_manual": false,
       "gestion_manual_nota": "",
       "ampliaciones": [],
-      "tabla": null,
-      "id": 592,
-      "entidad": "HTAL Santojanni",
-      "nro": "CM 434-3879",
-      "tipo": "Contratacion Menor",
-      "fecha": "2026-12-18",
-      "monto": 3939199,
-      "mayor": "No",
-      "zona": "Zona Norte",
-      "agente": "Diego",
-      "etapa": "Pendiente",
-      "empate": "",
-      "pref": "",
-      "obs": "",
-      "creado": "2026-12-14T20:27:13.961Z"
-    },
-    {
-      "preadj_fecha": "",
-      "preadj_empate_ok": "",
-      "preadj_pref_ok": "",
-      "renglones_preadj": null,
-      "gestion_pre": "",
-      "gestion_pre_resultado": "",
-      "gestion_post": "",
-      "gestion_post_resultado": "",
-      "adj_recibida": false,
-      "adj_fecha": "",
-      "adj_monto_able": 0,
-      "adj_resumen": "",
-      "adj_alertas": "",
-      "adj_tiene_alerta": false,
-      "oc": "Pendiente",
-      "oc_fecha": "",
-      "oc_alertas": "",
-      "adelanto": false,
-      "adelanto_monto": 0,
-      "adelanto_total_preadj": 0,
-      "adelanto_obs": "",
-      "gestion_manual": false,
-      "gestion_manual_nota": "",
-      "ampliaciones": [],
       "tabla": {
         "oferentes": [
           "ABLE S.A.",
@@ -223394,7 +223353,444 @@
       "adelanto_total_preadj": 0,
       "adelanto_obs": "",
       "ampliaciones": []
+    },
+    {
+      "id": 654,
+      "entidad": "HTAL Santojanni",
+      "nro": "CM 434-3879",
+      "tipo": "Contratacion Menor",
+      "fecha": "2026-12-18",
+      "monto": 3639220,
+      "mayor": "No",
+      "zona": "CABA",
+      "agente": "Diego",
+      "etapa": "Comparativa",
+      "empate": "No",
+      "pref": "No",
+      "obs": "Hospital de CABA: sin empate técnico ni preferencia nacional, solo se marca el menor precio. Todos los precios con IVA incluido. Armada desde el cuadro comparativo de BAC del proceso 434-3879-CME26 (suturas de catgut simple y otras, Servicio Farmacia), apertura 18/12/2026. Sin pliego aparte: las ofertas se cruzaron contra la descripción técnica de cada renglón del cuadro. R1: Sedesa cotiza como alternativa Vicryl Rapide (dice catgut discontinuado), hebra 90 cm; el pliego pide catgut simple calibre 1, hebra 69-71 cm. R2: Cardiomedic cotiza 492 u y Covidien 468 u (múltiplos de 36), de 500 pedidas. R3: el pliego pide aguja 3/8 corte invertido de 12-14 mm. ABLE cotiza 16 mm; Cardiopack (Surgikal, India) 12 mm y cumple. Gana Cardiopack $601,37 (ABLE +4,76%). R4: el pliego pide punta redonda y hebra 69-71 cm. Cardiopack cotiza punta reforzada y hebra 75 cm; va como observación, sin (obj). ABLE (70 cm, punta redonda) cumple. Gana Cardiopack $1.201,53 (ABLE +11,11%). Covidien cotiza 576 u de 600. Sedesa (J&J Ethicon), Dispromed (Sutumed) y Cardiomedic no declaran origen: no se asume importado. R5 (poliglecaprone 3/0): ABLE no cotiza.",
+      "tabla": {
+        "oferentes": [
+          "ABLE S.A.",
+          "Cardiopack",
+          "Cirugía Argentina",
+          "Dispromed",
+          "Cardiomedic",
+          "Covidien",
+          "Sedesa"
+        ],
+        "renglones": [
+          {
+            "reng": "1",
+            "cant": 800,
+            "desc": "Catgut Simple N° 1 con aguja de 35mm, 1/2 círc., punta Redonda, hebra de 70cm - Marca ABLE (Ind. Arg.)",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 2600,
+                "marca": "ABLE",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cirugía Argentina",
+                "precio": 2990,
+                "marca": "TAGUM S1417.J - Perú",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Dispromed",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiomedic",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Covidien",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": 10385.82,
+                "marca": "J&J VR9964G Vicryl Rapide obs. alternativa (catgut discontinuado), hebra 90 cm",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "2",
+            "cant": 500,
+            "desc": "Ácido Poliglicólico N° 3/0 con aguja de 25mm, 1/2 Círc., punta Redonda, hebra de 70cm - Marca Surgimax (Ind. Arg.)",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 1335,
+                "marca": "Surgimax",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cirugía Argentina",
+                "precio": 1818,
+                "marca": "TAGUM GS1015.J - Perú",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Dispromed",
+                "precio": 1878,
+                "marca": "SUTUMED AG 316",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiomedic",
+                "precio": 2705.56,
+                "marca": "R2693 - cotiza 492 u",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Covidien",
+                "precio": 2722.5,
+                "marca": "Dexon 241030 - Brasil, cotiza 468 u",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": 2838.14,
+                "marca": "J&J XYVCP316H",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "2",
+            "cant": 500,
+            "desc": "ALT 1: Ácido Poliglicólico N° 3/0 con aguja de 25mm, 1/2 Círc., punta Redonda, hebra de 70cm - Marca ABLE (Ind. Arg.)",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 1470,
+                "marca": "ABLE",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cirugía Argentina",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Dispromed",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiomedic",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Covidien",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "3",
+            "cant": 144,
+            "desc": "Nylon Monofilamento N° 6/0 con aguja de 16mm, 3/8 círc., punta Rev. cort., hebra de 45cm - Marca Surgimax (Ind. Arg.)",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 630,
+                "marca": "Surgimax",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack",
+                "precio": 601.37,
+                "marca": "SURGIKAL 5612 - India",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cirugía Argentina",
+                "precio": 1487,
+                "marca": "TAGUM NN0722.G - Perú",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Dispromed",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiomedic",
+                "precio": 2673.36,
+                "marca": "ATRAMAT CE1246-N - México",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Covidien",
+                "precio": 3921.61,
+                "marca": "Monosof-Dermalon - EE.UU./Rep. Dominicana",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": 2849.3,
+                "marca": "J&J P1698T",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "4",
+            "cant": 600,
+            "desc": "Ácido Poliglicólico N° 0 con aguja de 35mm, 1/2 Círc., punta Redonda, hebra de 70cm - Marca Surgimax (Ind. Arg.)",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 1335,
+                "marca": "Surgimax",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack",
+                "precio": 1201.53,
+                "marca": "SURGIKAL F6036 - India obs. punta reforzada, hebra 75 cm ≠ pliego",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cirugía Argentina",
+                "precio": 1878,
+                "marca": "TAGUM GS1317.J - Perú",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Dispromed",
+                "precio": 1878,
+                "marca": "SUTUMED AG 340",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiomedic",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Covidien",
+                "precio": 2342.56,
+                "marca": "Dexon 261000 - Brasil, cotiza 576 u",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": 2871.93,
+                "marca": "J&J XYVCP340H",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "4",
+            "cant": 600,
+            "desc": "ALT 1: Ácido Poliglicólico N° 0 con aguja de 35mm, 1/2 Círc., punta Redonda, hebra de 70cm - Marca ABLE (Ind. Arg.)",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 1470,
+                "marca": "ABLE",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cirugía Argentina",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Dispromed",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiomedic",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Covidien",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          }
+        ],
+        "notas": "Hospital de CABA: sin empate técnico ni preferencia nacional, solo se marca el menor precio. Todos los precios con IVA incluido. Armada desde el cuadro comparativo de BAC del proceso 434-3879-CME26 (suturas de catgut simple y otras, Servicio Farmacia), apertura 18/12/2026. Sin pliego aparte: las ofertas se cruzaron contra la descripción técnica de cada renglón del cuadro. R1: Sedesa cotiza como alternativa Vicryl Rapide (dice catgut discontinuado), hebra 90 cm; el pliego pide catgut simple calibre 1, hebra 69-71 cm. R2: Cardiomedic cotiza 492 u y Covidien 468 u (múltiplos de 36), de 500 pedidas. R3: el pliego pide aguja 3/8 corte invertido de 12-14 mm. ABLE cotiza 16 mm; Cardiopack (Surgikal, India) 12 mm y cumple. Gana Cardiopack $601,37 (ABLE +4,76%). R4: el pliego pide punta redonda y hebra 69-71 cm. Cardiopack cotiza punta reforzada y hebra 75 cm; va como observación, sin (obj). ABLE (70 cm, punta redonda) cumple. Gana Cardiopack $1.201,53 (ABLE +11,11%). Covidien cotiza 576 u de 600. Sedesa (J&J Ethicon), Dispromed (Sutumed) y Cardiomedic no declaran origen: no se asume importado. R5 (poliglecaprone 3/0): ABLE no cotiza."
+      },
+      "preadj_fecha": "",
+      "preadj_empate_ok": "",
+      "preadj_pref_ok": "",
+      "gestion_pre": "",
+      "gestion_pre_resultado": "",
+      "adj_recibida": false,
+      "adj_fecha": "",
+      "adj_monto_able": 0,
+      "adj_resumen": "",
+      "adj_alertas": "",
+      "adj_tiene_alerta": false,
+      "gestion_post": "",
+      "gestion_post_resultado": "",
+      "oc": "Pendiente",
+      "oc_fecha": "",
+      "oc_alertas": "",
+      "creado": "2026-12-21T20:48:28.663Z",
+      "gestion_manual": false,
+      "gestion_manual_nota": "",
+      "adelanto": false,
+      "adelanto_monto": 0,
+      "adelanto_total_preadj": 0,
+      "adelanto_obs": "",
+      "ampliaciones": []
     }
   ],
-  "nextId": 654
+  "nextId": 655
 }
