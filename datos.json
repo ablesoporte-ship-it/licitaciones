@@ -214673,47 +214673,6 @@
       "gestion_manual_nota": "",
       "ampliaciones": [],
       "tabla": null,
-      "id": 622,
-      "entidad": "Htal Paroissien",
-      "nro": "LP 31",
-      "tipo": "Privada",
-      "fecha": "2026-12-21",
-      "monto": 8160620,
-      "mayor": "Sí",
-      "zona": "Zona Oeste",
-      "agente": "Gonzalo",
-      "etapa": "Pendiente",
-      "empate": "",
-      "pref": "",
-      "obs": "",
-      "creado": "2026-12-17T20:09:10.717Z"
-    },
-    {
-      "preadj_fecha": "",
-      "preadj_empate_ok": "",
-      "preadj_pref_ok": "",
-      "renglones_preadj": null,
-      "gestion_pre": "",
-      "gestion_pre_resultado": "",
-      "gestion_post": "",
-      "gestion_post_resultado": "",
-      "adj_recibida": false,
-      "adj_fecha": "",
-      "adj_monto_able": 0,
-      "adj_resumen": "",
-      "adj_alertas": "",
-      "adj_tiene_alerta": false,
-      "oc": "Pendiente",
-      "oc_fecha": "",
-      "oc_alertas": "",
-      "adelanto": false,
-      "adelanto_monto": 0,
-      "adelanto_total_preadj": 0,
-      "adelanto_obs": "",
-      "gestion_manual": false,
-      "gestion_manual_nota": "",
-      "ampliaciones": [],
-      "tabla": null,
       "id": 623,
       "entidad": "",
       "nro": "",
@@ -218225,7 +218184,217 @@
       "adelanto_total_preadj": 0,
       "adelanto_obs": "",
       "ampliaciones": []
+    },
+    {
+      "id": 643,
+      "entidad": "Htal Paroissien",
+      "nro": "LP 31",
+      "tipo": "Privada",
+      "fecha": "2026-12-21",
+      "monto": 8160660,
+      "mayor": "Sí",
+      "zona": "Zona Oeste",
+      "agente": "Gonzalo",
+      "etapa": "Comparativa",
+      "empate": "No",
+      "pref": "No",
+      "obs": "Todos los precios con IVA incluido. Armada desde las ofertas escaneadas y cruzada contra el Anexo III de la LP 31/2027. R6 y R7: ABLE no indica medida de la resma (pliego 80 × 120 y 60 × 90 cm, 20 kg). Igaltex cotiza 60 g; el pliego no pide gramaje. R9: el pliego pide bolsa 140 × 250 × 40-75 mm con fuelle; ABLE cotiza 140 × 50 × 330 mm. R15: el pliego pide calor húmedo + ETO + formaldehído \"NO OPCIONAL\"; ABLE declara calor húmedo + ETO. Carta de ABLE: R9 total $754.560 (10.000 × $75,46 = $754.600); total carta $8.160.620.",
+      "tabla": {
+        "oferentes": [
+          "ABLE S.A.",
+          "Poggi",
+          "Igaltex",
+          "KIMS"
+        ],
+        "renglones": [
+          {
+            "reng": "6",
+            "cant": 20,
+            "desc": "Resma de papel grado médico color blanco - marca Able",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 158300,
+                "marca": "RESMA20 - Able",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Poggi",
+                "precio": 499726,
+                "marca": "80 × 120 cm x 20 kg",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": 127414.04,
+                "marca": "GLOBAL PROTECTIVE - 60 g 80×120 cm 20 kg",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "KIMS",
+                "precio": 129500,
+                "marca": "KIMS - Ind. Arg.",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "7",
+            "cant": 20,
+            "desc": "Resma de papel grado médico color blanco - marca Able",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 158300,
+                "marca": "RESMA20 - Able",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Poggi",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "KIMS",
+                "precio": 129500,
+                "marca": "KIMS - 60 × 90 cm, Ind. Arg.",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "9",
+            "cant": 10000,
+            "desc": "Bolsa de papel grado médico 140 × 50 × 330 mm con indicador químico de calor húmedo - marca Able",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 75.46,
+                "marca": "BOX140X050X330 - Able",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Poggi",
+                "precio": 331,
+                "marca": "140 × 250 × 40-75 mm",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": 54.82,
+                "marca": "STERILYS - 140×40×250",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "KIMS",
+                "precio": 59,
+                "marca": "YELLOW PACK (KIMS) - Ind. Arg.",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "15",
+            "cant": 18,
+            "desc": "Bobina de pouch papel uso médico y lámina transparente 300 mm × 200 m, indicador calor húmedo + ETO - marca Able",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 59670,
+                "marca": "PO.300.200 - Able",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Poggi",
+                "precio": 330000,
+                "marca": "300 mm × 200 m",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": 62086.79,
+                "marca": "STERILYS - 300 mm × 200 m",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "KIMS",
+                "precio": 74100,
+                "marca": "YELLOW PACK (KIMS) - Ind. Arg.",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          }
+        ],
+        "notas": "Todos los precios con IVA incluido. Armada desde las ofertas escaneadas y cruzada contra el Anexo III de la LP 31/2027. R6 y R7: ABLE no indica medida de la resma (pliego 80 × 120 y 60 × 90 cm, 20 kg). Igaltex cotiza 60 g; el pliego no pide gramaje. R9: el pliego pide bolsa 140 × 250 × 40-75 mm con fuelle; ABLE cotiza 140 × 50 × 330 mm. R15: el pliego pide calor húmedo + ETO + formaldehído \"NO OPCIONAL\"; ABLE declara calor húmedo + ETO. Carta de ABLE: R9 total $754.560 (10.000 × $75,46 = $754.600); total carta $8.160.620."
+      },
+      "preadj_fecha": "",
+      "preadj_empate_ok": "",
+      "preadj_pref_ok": "",
+      "gestion_pre": "",
+      "gestion_pre_resultado": "",
+      "adj_recibida": false,
+      "adj_fecha": "",
+      "adj_monto_able": 0,
+      "adj_resumen": "",
+      "adj_alertas": "",
+      "adj_tiene_alerta": false,
+      "gestion_post": "",
+      "gestion_post_resultado": "",
+      "oc": "Pendiente",
+      "oc_fecha": "",
+      "oc_alertas": "",
+      "creado": "2026-12-21T14:31:29.062Z",
+      "gestion_manual": false,
+      "gestion_manual_nota": "",
+      "adelanto": false,
+      "adelanto_monto": 0,
+      "adelanto_total_preadj": 0,
+      "adelanto_obs": "",
+      "ampliaciones": []
     }
   ],
-  "nextId": 643
+  "nextId": 644
 }
