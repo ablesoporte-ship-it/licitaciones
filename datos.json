@@ -210412,47 +210412,6 @@
       "gestion_manual_nota": "",
       "ampliaciones": [],
       "tabla": null,
-      "id": 605,
-      "entidad": "H.I.G.A. Prof. Dr. Rodolfo Rossi",
-      "nro": "LP 56",
-      "tipo": "Privada",
-      "fecha": "2026-12-21",
-      "monto": 64838000,
-      "mayor": "Sí",
-      "zona": "Zona Sur",
-      "agente": "Noe",
-      "etapa": "Pendiente",
-      "empate": "",
-      "pref": "",
-      "obs": "",
-      "creado": "2026-12-16T14:19:09.103Z"
-    },
-    {
-      "preadj_fecha": "",
-      "preadj_empate_ok": "",
-      "preadj_pref_ok": "",
-      "renglones_preadj": null,
-      "gestion_pre": "",
-      "gestion_pre_resultado": "",
-      "gestion_post": "",
-      "gestion_post_resultado": "",
-      "adj_recibida": false,
-      "adj_fecha": "",
-      "adj_monto_able": 0,
-      "adj_resumen": "",
-      "adj_alertas": "",
-      "adj_tiene_alerta": false,
-      "oc": "Pendiente",
-      "oc_fecha": "",
-      "oc_alertas": "",
-      "adelanto": false,
-      "adelanto_monto": 0,
-      "adelanto_total_preadj": 0,
-      "adelanto_obs": "",
-      "gestion_manual": false,
-      "gestion_manual_nota": "",
-      "ampliaciones": [],
-      "tabla": null,
       "id": 606,
       "entidad": "H.Z.E.R. El Dique",
       "nro": "PA 4",
@@ -218960,7 +218919,7 @@
       "ampliaciones": [],
       "tabla": null,
       "id": 640,
-      "entidad": "Htal Rossi",
+      "entidad": "H.I.G.A. Prof. Dr. Rodolfo Rossi",
       "nro": "LP 29",
       "tipo": "Privada",
       "fecha": "2026-12-23",
@@ -219828,7 +219787,451 @@
       "adelanto_total_preadj": 0,
       "adelanto_obs": "",
       "ampliaciones": []
+    },
+    {
+      "id": 648,
+      "entidad": "H.I.G.A. Prof. Dr. Rodolfo Rossi",
+      "nro": "LP 56",
+      "tipo": "Procedimiento Abreviado",
+      "fecha": "2026-12-21",
+      "monto": 64838000,
+      "mayor": "Sí",
+      "zona": "Zona Sur",
+      "agente": "Noe",
+      "etapa": "Comparativa",
+      "empate": "No",
+      "pref": "No",
+      "obs": "Todos los precios con IVA incluido. Armada desde el acta de apertura con las 7 ofertas (21/12/2026 11:00) y cruzada contra el Anexo del pliego (PLIEG-2026-44254446). Poggi cotiza solo guantes (R1-R3, R5-R7). R4: el pliego pide barbijo tricapa con 4 tiras de sujeción. La ALT de Euro Swiss es con elástico (Xiantao Xingrong) y va en fila aparte. R14: el pliego pide TNT SMS 30 g/m². La base de ABLE es SP 30 grs y la ALT 1 SP 20 grs; la ALT 2 es SMS 30 grs ($810). Pharma Center ($703) y Ceos ($908,10) cotizan SMS 30. R15: el pliego pide SMS 45 gr con puño de algodón elastizado. Igaltex (obj): camisolín paciente con puños elásticos, sin gramaje ni SMS. Max cotiza SMS 40 gr; Ceos y Euro Swiss puño ribb. Pharma Center: el encabezado de su planilla dice LP 53/2027, expediente EX-2026-34026713; está dentro del sobre de la LP 56. Carta de ABLE: el encabezado dice expediente 2026-4145136; la tabla dice 41145136, que es el del pliego.",
+      "tabla": {
+        "oferentes": [
+          "ABLE S.A.",
+          "Ceos Médica",
+          "Max Continental",
+          "Pharma Center",
+          "Euro Swiss",
+          "Igaltex"
+        ],
+        "renglones": [
+          {
+            "reng": "4",
+            "cant": 80000,
+            "desc": "Barbijo quirúrgico descartable hemorrepelente, tricapa, triple tableado - marca ArgentCare",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 30.1,
+                "marca": "BQ - ArgentCare",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Ceos Médica",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Pharma Center",
+                "precio": 32.1,
+                "marca": "DPC MEDICAL",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": 70.26,
+                "marca": "PADEMED - c/tiras",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": 34.01,
+                "marca": "GLOBAL PROTECTIVE",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "4",
+            "cant": 80000,
+            "desc": "ALT Euro Swiss: barbijo recto triple capa con elástico - Euromix",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Ceos Médica",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Pharma Center",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": 32.8,
+                "marca": "XIANTAO XINGRONG - elástico",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "14",
+            "cant": 90000,
+            "desc": "Camisolín no estéril, no hemorrepelente, tela SP 30 grs, puños elásticos - marca ArgentCare",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 685,
+                "marca": "CN.OSP.100.EL.30.C - SP 30",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Ceos Médica",
+                "precio": 908.1,
+                "marca": "CLOTHIER - SMS 30",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Pharma Center",
+                "precio": 703,
+                "marca": "DPC - SMS 30",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": 1532.67,
+                "marca": "KRATEC - 30 grs",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "14",
+            "cant": 90000,
+            "desc": "ALT 1: Camisolín no estéril, no hemorrepelente, tela SP 20 grs - marca ArgentCare",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 600,
+                "marca": "CN.OSP.100-EL20.C - SP 20",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Ceos Médica",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Pharma Center",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "14",
+            "cant": 90000,
+            "desc": "ALT 2: Camisolín no estéril, hemorrepelente, tela SMS 30 grs - marca ArgentCare",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 810,
+                "marca": "CN.SMS.120.EL.30A - SMS 30",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Ceos Médica",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Pharma Center",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "15",
+            "cant": 600,
+            "desc": "Camisolín no estéril, hemorrepelente, SMS 45 grs, puños de algodón - marca ArgentCare",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 1300,
+                "marca": "C.SMS.120.A.LG.45.A - SMS 45",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Ceos Médica",
+                "precio": 2111.6,
+                "marca": "CLOTHIER - SMS 45 puño ribb",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": 1964.16,
+                "marca": "MEDIC ON - SMS 40",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Pharma Center",
+                "precio": 1333,
+                "marca": "DPC - SMS 45 algodón",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": 2122,
+                "marca": "KRATEC - SMS 45 ribb",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": 760.09,
+                "marca": "GLOBAL PROTECTIVE - puño elástico",
+                "bg_precio": "obj",
+                "bg_marca": "",
+                "obj": true
+              }
+            ]
+          },
+          {
+            "reng": "15",
+            "cant": 600,
+            "desc": "ALT 1: Camisolín no estéril, hemorrepelente, SMS 30 grs, puños de algodón - marca ArgentCare",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 860,
+                "marca": "CN.SMS.120.ALG.30.A - SMS 30",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Ceos Médica",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Pharma Center",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          }
+        ],
+        "notas": "Todos los precios con IVA incluido. Armada desde el acta de apertura con las 7 ofertas (21/12/2026 11:00) y cruzada contra el Anexo del pliego (PLIEG-2026-44254446). Poggi cotiza solo guantes (R1-R3, R5-R7). R4: el pliego pide barbijo tricapa con 4 tiras de sujeción. La ALT de Euro Swiss es con elástico (Xiantao Xingrong) y va en fila aparte. R14: el pliego pide TNT SMS 30 g/m². La base de ABLE es SP 30 grs y la ALT 1 SP 20 grs; la ALT 2 es SMS 30 grs ($810). Pharma Center ($703) y Ceos ($908,10) cotizan SMS 30. R15: el pliego pide SMS 45 gr con puño de algodón elastizado. Igaltex (obj): camisolín paciente con puños elásticos, sin gramaje ni SMS. Max cotiza SMS 40 gr; Ceos y Euro Swiss puño ribb. Pharma Center: el encabezado de su planilla dice LP 53/2027, expediente EX-2026-34026713; está dentro del sobre de la LP 56. Carta de ABLE: el encabezado dice expediente 2026-4145136; la tabla dice 41145136, que es el del pliego."
+      },
+      "preadj_fecha": "",
+      "preadj_empate_ok": "",
+      "preadj_pref_ok": "",
+      "gestion_pre": "",
+      "gestion_pre_resultado": "",
+      "adj_recibida": false,
+      "adj_fecha": "",
+      "adj_monto_able": 0,
+      "adj_resumen": "",
+      "adj_alertas": "",
+      "adj_tiene_alerta": false,
+      "gestion_post": "",
+      "gestion_post_resultado": "",
+      "oc": "Pendiente",
+      "oc_fecha": "",
+      "oc_alertas": "",
+      "creado": "2026-12-21T17:49:47.259Z",
+      "gestion_manual": false,
+      "gestion_manual_nota": "",
+      "adelanto": false,
+      "adelanto_monto": 0,
+      "adelanto_total_preadj": 0,
+      "adelanto_obs": "",
+      "ampliaciones": []
     }
   ],
-  "nextId": 648
+  "nextId": 649
 }
