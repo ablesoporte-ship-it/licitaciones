@@ -219008,47 +219008,6 @@
       "gestion_manual_nota": "",
       "ampliaciones": [],
       "tabla": null,
-      "id": 635,
-      "entidad": "Htal Narciso Lopez",
-      "nro": "PA 32",
-      "tipo": "Procedimiento Abreviado",
-      "fecha": "2026-12-22",
-      "monto": 4860000,
-      "mayor": "No",
-      "zona": "Zona Sur",
-      "agente": "Noe",
-      "etapa": "Pendiente",
-      "empate": "",
-      "pref": "",
-      "obs": "",
-      "creado": "2026-12-18T19:35:12.828Z"
-    },
-    {
-      "preadj_fecha": "",
-      "preadj_empate_ok": "",
-      "preadj_pref_ok": "",
-      "renglones_preadj": null,
-      "gestion_pre": "",
-      "gestion_pre_resultado": "",
-      "gestion_post": "",
-      "gestion_post_resultado": "",
-      "adj_recibida": false,
-      "adj_fecha": "",
-      "adj_monto_able": 0,
-      "adj_resumen": "",
-      "adj_alertas": "",
-      "adj_tiene_alerta": false,
-      "oc": "Pendiente",
-      "oc_fecha": "",
-      "oc_alertas": "",
-      "adelanto": false,
-      "adelanto_monto": 0,
-      "adelanto_total_preadj": 0,
-      "adelanto_obs": "",
-      "gestion_manual": false,
-      "gestion_manual_nota": "",
-      "ampliaciones": [],
-      "tabla": null,
       "id": 636,
       "entidad": "Htal Cabred",
       "nro": "PA 39",
@@ -224574,7 +224533,177 @@
       "adelanto_total_preadj": 0,
       "adelanto_obs": "",
       "ampliaciones": []
+    },
+    {
+      "id": 660,
+      "entidad": "Htal Narciso Lopez",
+      "nro": "PA 32",
+      "tipo": "Procedimiento Abreviado",
+      "fecha": "2026-12-22",
+      "monto": 4860000,
+      "mayor": "No",
+      "zona": "Zona Sur",
+      "agente": "Noe",
+      "etapa": "Comparativa",
+      "empate": "No",
+      "pref": "No",
+      "obs": "Todos los precios con IVA incluido. Armada desde las 5 ofertas presentadas (22/12/2026 11:00) y cruzada contra el Anexo III del PA 32/2027. ABLE cotiza solo el R2; el R1 (cal sodada) lo cotizan Farmatec, Euro Swiss y Unic Company. R2: el pliego pide camisolín no estéril, hemorrepelente, desde cuello a debajo de rodillas, manga larga, tiras de ajuste en cuello y cintura, puños de algodón elastizados, distintos talles; no indica gramaje. R2: la base de ABLE es SMS 30 con puño elástico (difiere del pliego en el puño); la ALT 1 SMS 30 con puño de algodón cumple; la ALT 2 es SMS 45 con puño de algodón. Si objetan la base, la ALT 1 ($870) queda +3,57% sobre Live In BA ($840), ambas nacionales. R2: Live In BA cotiza marca Healthy Lab, origen nacional, con puños de algodón según pliego, sin declarar gramaje. Farmatec cotiza Bluemed 35 grs, 1,2 m de largo, puños de algodón elastizados. Euro Swiss cotiza Kratec SMS 30 grs, 1,20 m, puño ribb.",
+      "tabla": {
+        "oferentes": [
+          "ABLE S.A.",
+          "Droguería Farmatec",
+          "Live In BA (Healthy Lab)",
+          "Euro Swiss"
+        ],
+        "renglones": [
+          {
+            "reng": "2",
+            "cant": 6000,
+            "desc": "Camisolín no estéril, hemorrepelente, SMS 30 grs, desde cuello hasta debajo de rodillas, manga larga, tiras de ajuste en cuello y cintura, puños de elástico - marca ArgentCare",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 810,
+                "marca": "CN.SMS.120.EL.30.A - puño elástico",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Droguería Farmatec",
+                "precio": 1415.7,
+                "marca": "BLUEMED 35 grs",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Live In BA (Healthy Lab)",
+                "precio": 840,
+                "marca": "HEALTHY LAB (Origen: Nacional)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": 1532.67,
+                "marca": "KRATEC SMS 30 grs, puño ribb",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "2",
+            "cant": 6000,
+            "desc": "ALT 1: Camisolín no estéril, hemorrepelente, SMS 30 grs, puños de algodón ajustables - marca ArgentCare",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 870,
+                "marca": "CN.SMS.120.AL.30.A - puño algodón",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Droguería Farmatec",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Live In BA (Healthy Lab)",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "2",
+            "cant": 6000,
+            "desc": "ALT 2: Camisolín no estéril, hemorrepelente, SMS 45 grs, puños de algodón ajustables - marca ArgentCare",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 1300,
+                "marca": "C.SMS.120.ALG.45.A - puño algodón",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Droguería Farmatec",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Live In BA (Healthy Lab)",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          }
+        ],
+        "notas": "Todos los precios con IVA incluido. Armada desde las 5 ofertas presentadas (22/12/2026 11:00) y cruzada contra el Anexo III del PA 32/2027. ABLE cotiza solo el R2; el R1 (cal sodada) lo cotizan Farmatec, Euro Swiss y Unic Company. R2: el pliego pide camisolín no estéril, hemorrepelente, desde cuello a debajo de rodillas, manga larga, tiras de ajuste en cuello y cintura, puños de algodón elastizados, distintos talles; no indica gramaje. R2: la base de ABLE es SMS 30 con puño elástico (difiere del pliego en el puño); la ALT 1 SMS 30 con puño de algodón cumple; la ALT 2 es SMS 45 con puño de algodón. Si objetan la base, la ALT 1 ($870) queda +3,57% sobre Live In BA ($840), ambas nacionales. R2: Live In BA cotiza marca Healthy Lab, origen nacional, con puños de algodón según pliego, sin declarar gramaje. Farmatec cotiza Bluemed 35 grs, 1,2 m de largo, puños de algodón elastizados. Euro Swiss cotiza Kratec SMS 30 grs, 1,20 m, puño ribb."
+      },
+      "preadj_fecha": "",
+      "preadj_empate_ok": "",
+      "preadj_pref_ok": "",
+      "gestion_pre": "",
+      "gestion_pre_resultado": "",
+      "adj_recibida": false,
+      "adj_fecha": "",
+      "adj_monto_able": 0,
+      "adj_resumen": "",
+      "adj_alertas": "",
+      "adj_tiene_alerta": false,
+      "gestion_post": "",
+      "gestion_post_resultado": "",
+      "oc": "Pendiente",
+      "oc_fecha": "",
+      "oc_alertas": "",
+      "creado": "2026-12-22T21:02:00.400Z",
+      "gestion_manual": false,
+      "gestion_manual_nota": "",
+      "adelanto": false,
+      "adelanto_monto": 0,
+      "adelanto_total_preadj": 0,
+      "adelanto_obs": "",
+      "ampliaciones": []
     }
   ],
-  "nextId": 660
+  "nextId": 661
 }
