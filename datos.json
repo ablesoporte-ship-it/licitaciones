@@ -179456,10 +179456,10 @@
       "nro": "PA 46",
       "tipo": "Procedimiento Abreviado",
       "fecha": "2026-12-04",
-      "monto": 2204516,
+      "monto": 0,
       "mayor": "No",
-      "zona": "Zona Oeste",
-      "agente": "Gonzalo",
+      "zona": "Zona Sur",
+      "agente": "Noe",
       "etapa": "Comparativa",
       "empate": "No",
       "pref": "No",
@@ -206731,47 +206731,6 @@
       "gestion_manual": false,
       "gestion_manual_nota": "",
       "ampliaciones": [],
-      "tabla": null,
-      "id": 591,
-      "entidad": "H.I.G.A. Prof. Dr. Rodolfo Rossi",
-      "nro": "LP 53",
-      "tipo": "Privada",
-      "fecha": "2026-12-21",
-      "monto": 13356125,
-      "mayor": "Sí",
-      "zona": "Zona Sur",
-      "agente": "Noe",
-      "etapa": "Pendiente",
-      "empate": "",
-      "pref": "",
-      "obs": "",
-      "creado": "2026-12-14T20:27:13.897Z"
-    },
-    {
-      "preadj_fecha": "",
-      "preadj_empate_ok": "",
-      "preadj_pref_ok": "",
-      "renglones_preadj": null,
-      "gestion_pre": "",
-      "gestion_pre_resultado": "",
-      "gestion_post": "",
-      "gestion_post_resultado": "",
-      "adj_recibida": false,
-      "adj_fecha": "",
-      "adj_monto_able": 0,
-      "adj_resumen": "",
-      "adj_alertas": "",
-      "adj_tiene_alerta": false,
-      "oc": "Pendiente",
-      "oc_fecha": "",
-      "oc_alertas": "",
-      "adelanto": false,
-      "adelanto_monto": 0,
-      "adelanto_total_preadj": 0,
-      "adelanto_obs": "",
-      "gestion_manual": false,
-      "gestion_manual_nota": "",
-      "ampliaciones": [],
       "tabla": {
         "oferentes": [
           "ABLE S.A.",
@@ -224128,12 +224087,12 @@
     },
     {
       "id": 655,
-      "entidad": "Htal Eurnekian LPR 24",
-      "nro": "",
-      "tipo": "",
+      "entidad": "Htal Eurnekian",
+      "nro": "LP 24",
+      "tipo": "Procedimiento Abreviado",
       "fecha": "2026-12-28",
-      "monto": 0,
-      "mayor": "No",
+      "monto": 7028940,
+      "mayor": "Sí",
       "zona": "Zona Sur",
       "agente": "Noe",
       "etapa": "Pendiente",
@@ -224156,7 +224115,14 @@
       "oc": "Pendiente",
       "oc_fecha": "",
       "oc_alertas": "",
-      "creado": "2026-12-22T17:17:08.466Z"
+      "creado": "2026-12-22T17:17:08.466Z",
+      "gestion_manual": false,
+      "gestion_manual_nota": "",
+      "adelanto": false,
+      "adelanto_monto": 0,
+      "adelanto_total_preadj": 0,
+      "adelanto_obs": "",
+      "ampliaciones": []
     },
     {
       "id": 656,
@@ -224253,7 +224219,217 @@
       "oc_fecha": "",
       "oc_alertas": "",
       "creado": "2026-12-22T17:33:55.220Z"
+    },
+    {
+      "id": 659,
+      "entidad": "H.I.G.A. Prof. Dr. Rodolfo Rossi",
+      "nro": "LP 53",
+      "tipo": "Procedimiento Abreviado",
+      "fecha": "2026-12-21",
+      "monto": 13212125,
+      "mayor": "Sí",
+      "zona": "Zona Sur",
+      "agente": "Noe",
+      "etapa": "Comparativa",
+      "empate": "",
+      "pref": "No",
+      "obs": "Todos los precios con IVA incluido. Armada desde las 18 ofertas escaneadas (apertura 21/12/2026 10:00) y cruzada contra el Anexo del pliego (PLIEG-2026-43475962). En los renglones de ABLE (R13, R15, R17) cotizan solo Martorani, Euro Swiss y Farmatec. R13: el pliego pide bajalengua caja x 100 unidades; todos cotizan por caja de 100. Euro Swiss cotiza bajalenguas marca ABLE (Suturas Argentinas) a $1.400. Martorani (Aurinco, Uruguay) $995,90: ABLE en empate técnico (+1,92%). R15: el pliego pide bolsa p/colostomía adhesiva varias medidas. Martorani (Pharmacare, extranjera) $1.239,40: ABLE en empate técnico (+1,82%). Euro Swiss Euromix recortable 10-70 mm. R17: el pliego pide bolsa p/ileostomía autoadhesiva 64 mm c/protector. ABLE cotiza aro recortable 15 a 70 mm con filtro y Euro Swiss 10-70 mm; Martorani repite la descripción del pliego. Euro Swiss la presenta solo como ALT (fila aparte). Total de la carta de ABLE: $13.212.125.",
+      "tabla": {
+        "oferentes": [
+          "ABLE S.A.",
+          "Droguería Martorani",
+          "Euro Swiss",
+          "Farmatec"
+        ],
+        "renglones": [
+          {
+            "reng": "13",
+            "cant": 75,
+            "desc": "Bajalenguas adultos por 100 unidades - Marca ABLE (Industria argentina)",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 1015,
+                "marca": "BAJA.AD - ABLE",
+                "bg_precio": "amarillo",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Droguería Martorani",
+                "precio": 995.9,
+                "marca": "AURINCO (Origen: Uruguay)",
+                "bg_precio": "amarillo",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": 1400,
+                "marca": "ABLE - Suturas Argentinas",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Farmatec",
+                "precio": 1152,
+                "marca": "CLERICOT/LISFAR",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "15",
+            "cant": 3000,
+            "desc": "Bolsa de colostomía cerrada, transparente, 1 pieza con aro recortable de 15 a 70 mm (contiene filtro) - Marca ABLE (Industria argentina)",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 1262,
+                "marca": "BCO.CT.1P.70 - ABLE",
+                "bg_precio": "amarillo",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Droguería Martorani",
+                "precio": 1239.4,
+                "marca": "PHARMACARE (extranjera)",
+                "bg_precio": "amarillo",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": 1319.66,
+                "marca": "EUROMIX - rec. 10-70 mm",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Farmatec",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "17",
+            "cant": 5000,
+            "desc": "Bolsa de ileostomía con desagote, transparente, 1 pieza con aro recortable de 15 a 70 mm (contiene filtro) - Marca ABLE (Industria argentina)",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 1870,
+                "marca": "BIL.AT.1P.70 - ABLE",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Droguería Martorani",
+                "precio": 2149.9,
+                "marca": "PHARMACARE (extranjera)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Farmatec",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "17",
+            "cant": 5000,
+            "desc": "ALT Euro Swiss: bolsa de ileostomía recortable 10-70 mm, transparente - Euromix",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Droguería Martorani",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": 2165.78,
+                "marca": "EUROMIX - rec. 10-70 mm",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Farmatec",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          }
+        ],
+        "notas": "Todos los precios con IVA incluido. Armada desde las 18 ofertas escaneadas (apertura 21/12/2026 10:00) y cruzada contra el Anexo del pliego (PLIEG-2026-43475962). En los renglones de ABLE (R13, R15, R17) cotizan solo Martorani, Euro Swiss y Farmatec. R13: el pliego pide bajalengua caja x 100 unidades; todos cotizan por caja de 100. Euro Swiss cotiza bajalenguas marca ABLE (Suturas Argentinas) a $1.400. Martorani (Aurinco, Uruguay) $995,90: ABLE en empate técnico (+1,92%). R15: el pliego pide bolsa p/colostomía adhesiva varias medidas. Martorani (Pharmacare, extranjera) $1.239,40: ABLE en empate técnico (+1,82%). Euro Swiss Euromix recortable 10-70 mm. R17: el pliego pide bolsa p/ileostomía autoadhesiva 64 mm c/protector. ABLE cotiza aro recortable 15 a 70 mm con filtro y Euro Swiss 10-70 mm; Martorani repite la descripción del pliego. Euro Swiss la presenta solo como ALT (fila aparte). Total de la carta de ABLE: $13.212.125."
+      },
+      "preadj_fecha": "",
+      "preadj_empate_ok": "",
+      "preadj_pref_ok": "",
+      "gestion_pre": "",
+      "gestion_pre_resultado": "",
+      "adj_recibida": false,
+      "adj_fecha": "",
+      "adj_monto_able": 0,
+      "adj_resumen": "",
+      "adj_alertas": "",
+      "adj_tiene_alerta": false,
+      "gestion_post": "",
+      "gestion_post_resultado": "",
+      "oc": "Pendiente",
+      "oc_fecha": "",
+      "oc_alertas": "",
+      "creado": "2026-12-22T18:42:46.265Z",
+      "gestion_manual": false,
+      "gestion_manual_nota": "",
+      "adelanto": false,
+      "adelanto_monto": 0,
+      "adelanto_total_preadj": 0,
+      "adelanto_obs": "",
+      "ampliaciones": []
     }
   ],
-  "nextId": 659
+  "nextId": 660
 }
