@@ -113249,26 +113249,40 @@
       ]
     },
     {
-      "preadj_fecha": "",
-      "preadj_empate_ok": "",
-      "preadj_pref_ok": "",
-      "renglones_preadj": null,
+      "preadj_fecha": "2026-12-22",
+      "preadj_empate_ok": "N/A",
+      "preadj_pref_ok": "N/A",
+      "renglones_preadj": [
+        {
+          "reng": "1",
+          "desc": "Clip quirúrgico de titanio tamaño \"medium\" para cierre de elementos vasculares, modelo tipo \"EXTRA\", compatible con clipadora Johnson & Johnson (5000803 CLIPS TITANIUM MEDIUM)",
+          "cant": 360,
+          "precio_able": 9500,
+          "marca": "",
+          "resultado": "adj",
+          "precio_siguiente": 0,
+          "ganador_sig": "",
+          "motivo": "menor_precio",
+          "gestion_pre": "",
+          "gestion_pre_resultado": ""
+        }
+      ],
       "gestion_pre": "",
       "gestion_pre_resultado": "",
       "gestion_post": "",
       "gestion_post_resultado": "",
       "adj_recibida": false,
-      "adj_fecha": "",
-      "adj_monto_able": 0,
-      "adj_resumen": "",
+      "adj_fecha": "2026-12-22",
+      "adj_monto_able": 3420000,
+      "adj_resumen": "ABLE adjudicada en R1 por $3.420.000,00. Acto de adjudicación DI-2026-496-INSSJP-GESP#INSSJP; fecha tomada de la OC 4500607687 (la disposición no vino).",
       "adj_alertas": "",
       "adj_tiene_alerta": false,
-      "oc": "Pendiente",
-      "oc_fecha": "",
-      "oc_alertas": "",
+      "oc": "Correcta",
+      "oc_fecha": "2026-12-22",
+      "oc_alertas": "OC Nro. 4500607687/2026, fecha 22/12/2026, vigencia desde 23/12/2026. PAMI (INSSJP), Compulsa Abreviada por Monto 109/2026, EX-2026-59265406- -INSSJP-GESP#INSSJP, adjudicación DI-2026-496-INSSJP-GESP#INSSJP. Destino: Hospital del Bicentenario de Ituzaingó, Brandsen 2898/2768, Ituzaingó. Reng.1 clips de titanio medium tipo EXTRA compatible clipadora J&J (5000803): 360 u. x $9.500,00 = $3.420.000,00. Total OC $3.420.000,00. Orden de compra cerrada, entrega única dentro de los 7 días corridos de notificada la OC (fecha de entrega 31/12/2026), transporte y descarga a cargo del proveedor; coordinar antes con el área requirente (Luis Menendez, int. 187). Antes de facturar, contactar al área contable del hospital (int. 161). Pago a 60 días fecha factura.",
       "adelanto": false,
       "adelanto_monto": 0,
-      "adelanto_total_preadj": 0,
+      "adelanto_total_preadj": 3420000,
       "adelanto_obs": "",
       "gestion_manual": false,
       "gestion_manual_nota": "",
@@ -113283,11 +113297,24 @@
       "mayor": "No",
       "zona": "Zona Oeste",
       "agente": "Gonzalo",
-      "etapa": "Pendiente",
+      "etapa": "OC",
       "empate": "",
       "pref": "",
       "obs": "",
-      "creado": "2026-09-28T19:24:19.975Z"
+      "creado": "2026-09-28T19:24:19.975Z",
+      "renglones_adj": [
+        {
+          "reng": "1",
+          "desc": "Clip quirúrgico de titanio tamaño \"medium\" para cierre de elementos vasculares, modelo tipo \"EXTRA\", compatible con clipadora Johnson & Johnson (5000803 CLIPS TITANIUM MEDIUM)",
+          "cant": 360,
+          "precio_able": 9500,
+          "marca": "",
+          "resultado": "adj",
+          "precio_siguiente": 0,
+          "ganador_sig": "",
+          "motivo": "menor_precio"
+        }
+      ]
     },
     {
       "preadj_fecha": "",
@@ -193139,44 +193166,206 @@
       ]
     },
     {
+      "id": 537,
+      "entidad": "Htal Mi Pueblo",
+      "nro": "PA 191",
+      "tipo": "Procedimiento Abreviado",
+      "fecha": "2026-12-14",
+      "monto": 4371500,
+      "mayor": "No",
+      "zona": "Zona Sur",
+      "agente": "Noe",
+      "etapa": "Comparativa",
+      "empate": "No",
+      "pref": "No",
+      "obs": "Todos los precios con IVA incluido. Armada desde el cuadro comparativo del hospital (IF-2026-44426751, 14/12/2026). Fecha del cuadro; el cuadro no trae la fecha de apertura. R8: el hospital cotiza cubrecalzados por par. ABLE $135 y Ceos (Clothier) $174 por par. Martorani (Pemed) cotiza $69,90 por unidad, según el cuadro; para comparar se toma por par, 2 × $69,90 = $139,80. R14: ABLE único oferente, equipo de cirugía de alto riesgo HIV con camisolines SMS 45 grs laminados en pechera y manga. R15 y R16: ABLE cotiza marca Ebano; Ceos, Clothier; Max Continental, Protbarrie (solo R16).",
+      "tabla": {
+        "oferentes": [
+          "ABLE S.A.",
+          "Martorani",
+          "Ceos Médica",
+          "Max Continental"
+        ],
+        "renglones": [
+          {
+            "reng": "8",
+            "cant": 18000,
+            "desc": "Cubrecalzado (botas p/cirugía) descartable, no estéril, con cintas ajustables, tela no tejida, hemorrepelente, no deslizable - por par - marca ArgentCare",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 135,
+                "marca": "ArgentCare - por par",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": 139.8,
+                "marca": "Pemed - $69,90 por unidad (×2)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Ceos Médica",
+                "precio": 174,
+                "marca": "Clothier - por par",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "14",
+            "cant": 20,
+            "desc": "Equipo de bioseguridad estéril, uso cirugía mayor cardiovascular: equipo de cirugía de alto riesgo HIV con camisolines SMS 45 grs, laminados en pechera y manga - marca ArgentCare",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 27300,
+                "marca": "ArgentCare",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Ceos Médica",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "15",
+            "cant": 15,
+            "desc": "Equipo para parto de alto riesgo: 1 cubre mesa, 1 campo quirúrgico, 1 compresa 90x90 cm, 2 camisolines, 2 pierneras, hemorrepelente - marca Ebano",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 21300,
+                "marca": "Ebano",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Ceos Médica",
+                "precio": 21775,
+                "marca": "Clothier",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "16",
+            "cant": 40,
+            "desc": "Equipo de cirugía descartable hemorrepelente estéril: 4 camisolines, 2 campos grandes, 2 medianos, 2 chicos - marca Ebano",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 26900,
+                "marca": "Ebano",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Ceos Médica",
+                "precio": 27218,
+                "marca": "Clothier",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": 33289.2,
+                "marca": "Protbarrie",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          }
+        ],
+        "notas": "Todos los precios con IVA incluido. Armada desde el cuadro comparativo del hospital (IF-2026-44426751, 14/12/2026). Fecha del cuadro; el cuadro no trae la fecha de apertura. R8: el hospital cotiza cubrecalzados por par. ABLE $135 y Ceos (Clothier) $174 por par. Martorani (Pemed) cotiza $69,90 por unidad, según el cuadro; para comparar se toma por par, 2 × $69,90 = $139,80. R14: ABLE único oferente, equipo de cirugía de alto riesgo HIV con camisolines SMS 45 grs laminados en pechera y manga. R15 y R16: ABLE cotiza marca Ebano; Ceos, Clothier; Max Continental, Protbarrie (solo R16)."
+      },
       "preadj_fecha": "",
       "preadj_empate_ok": "",
       "preadj_pref_ok": "",
-      "renglones_preadj": null,
       "gestion_pre": "",
       "gestion_pre_resultado": "",
-      "gestion_post": "",
-      "gestion_post_resultado": "",
       "adj_recibida": false,
       "adj_fecha": "",
       "adj_monto_able": 0,
       "adj_resumen": "",
       "adj_alertas": "",
       "adj_tiene_alerta": false,
+      "gestion_post": "",
+      "gestion_post_resultado": "",
       "oc": "Pendiente",
       "oc_fecha": "",
       "oc_alertas": "",
-      "adelanto": false,
-      "adelanto_monto": 0,
-      "adelanto_total_preadj": 0,
-      "adelanto_obs": "",
-      "gestion_manual": false,
-      "gestion_manual_nota": "",
-      "ampliaciones": [],
-      "tabla": null,
-      "id": 537,
-      "entidad": "Htal Mi Pueblo",
-      "nro": "PA 191",
-      "tipo": "Procedimiento Abreviado",
-      "fecha": "2026-12-11",
-      "monto": 4170798,
-      "mayor": "No",
-      "zona": "Zona Sur",
-      "agente": "Noe",
-      "etapa": "Pendiente",
-      "empate": "",
-      "pref": "",
-      "obs": "",
       "creado": "2026-12-04T10:52:16.787Z"
     },
     {
