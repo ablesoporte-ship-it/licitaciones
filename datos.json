@@ -219657,47 +219657,6 @@
       "gestion_manual_nota": "",
       "ampliaciones": [],
       "tabla": null,
-      "id": 636,
-      "entidad": "Htal Cabred",
-      "nro": "PA 39",
-      "tipo": "Procedimiento Abreviado",
-      "fecha": "2026-12-23",
-      "monto": 2906500,
-      "mayor": "No",
-      "zona": "Zona Oeste",
-      "agente": "Gonzalo",
-      "etapa": "Pendiente",
-      "empate": "",
-      "pref": "",
-      "obs": "",
-      "creado": "2026-12-18T19:35:12.932Z"
-    },
-    {
-      "preadj_fecha": "",
-      "preadj_empate_ok": "",
-      "preadj_pref_ok": "",
-      "renglones_preadj": null,
-      "gestion_pre": "",
-      "gestion_pre_resultado": "",
-      "gestion_post": "",
-      "gestion_post_resultado": "",
-      "adj_recibida": false,
-      "adj_fecha": "",
-      "adj_monto_able": 0,
-      "adj_resumen": "",
-      "adj_alertas": "",
-      "adj_tiene_alerta": false,
-      "oc": "Pendiente",
-      "oc_fecha": "",
-      "oc_alertas": "",
-      "adelanto": false,
-      "adelanto_monto": 0,
-      "adelanto_total_preadj": 0,
-      "adelanto_obs": "",
-      "gestion_manual": false,
-      "gestion_manual_nota": "",
-      "ampliaciones": [],
-      "tabla": null,
       "id": 637,
       "entidad": "Htal Melendez",
       "nro": "PA 48",
@@ -225545,7 +225504,151 @@
       "adelanto_total_preadj": 0,
       "adelanto_obs": "",
       "ampliaciones": []
+    },
+    {
+      "id": 664,
+      "entidad": "Htal Cabred",
+      "nro": "PA 39",
+      "tipo": "Procedimiento Abreviado",
+      "fecha": "2026-12-23",
+      "monto": 5891812,
+      "mayor": "No",
+      "zona": "Zona Oeste",
+      "agente": "Gonzalo",
+      "etapa": "Comparativa",
+      "empate": "No",
+      "pref": "No",
+      "obs": "Todos los precios con IVA incluido. Armada desde el escaneo de las ofertas (Papelera EP, Euro Swiss y ABLE; apertura 23/12/2026 09:30) y cruzada contra el Anexo III del pliego. En los renglones de ABLE (R6, R7, R46, R47) cotiza solo Euro Swiss; Papelera EP cotiza solo el R8. R6: el pliego pide bajalengua caja x 100 unidades. Euro Swiss cotiza bajalenguas marca ABLE (Suturas Argentinas) a $1.522,08. R7: el pliego pide bolsa p/ileostomía varias medidas, drenable, sin aro de karaya. ABLE cotiza bolsa con desagote, aro recortable 15 a 70 mm con filtro; Euro Swiss Euromix recortable 10-70 mm. R46 y R47: el pliego pide vaselina líquida envase x 1 litro y vaselina sólida x kg. ABLE cotiza Ladece y Euro Swiss Lafaro; ambos cumplen. ABLE gana los 4 renglones. Total de la carta de ABLE: $5.891.812.",
+      "tabla": {
+        "oferentes": [
+          "ABLE S.A.",
+          "Euro Swiss"
+        ],
+        "renglones": [
+          {
+            "reng": "6",
+            "cant": 100,
+            "desc": "Bajalenguas adultos por 100 unidades - Marca ABLE (Industria argentina)",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 1015,
+                "marca": "BAJA.AD - ABLE",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": 1522.08,
+                "marca": "ABLE - Suturas Argentinas",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "7",
+            "cant": 1500,
+            "desc": "Bolsa de ileostomía con desagote, transparente, de 1 pieza con aro recortable de 15 a 70 mm (contiene filtro) - Marca ABLE (Industria argentina)",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 1870,
+                "marca": "BIL.AT.1P.70 - ABLE",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": 2372.87,
+                "marca": "EUROMIX - rec. 10-70 mm",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "46",
+            "cant": 100,
+            "desc": "Vaselina líquida por litro, marca Ladece",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 17424,
+                "marca": "VASELINALT - LADECE",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": 20521.6,
+                "marca": "LAFARO",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "47",
+            "cant": 60,
+            "desc": "Vaselina sólida por kilo, marca Ladece",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 20715.2,
+                "marca": "VASELINAKG - LADECE",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": 29403,
+                "marca": "LAFARO",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          }
+        ],
+        "notas": "Todos los precios con IVA incluido. Armada desde el escaneo de las ofertas (Papelera EP, Euro Swiss y ABLE; apertura 23/12/2026 09:30) y cruzada contra el Anexo III del pliego. En los renglones de ABLE (R6, R7, R46, R47) cotiza solo Euro Swiss; Papelera EP cotiza solo el R8. R6: el pliego pide bajalengua caja x 100 unidades. Euro Swiss cotiza bajalenguas marca ABLE (Suturas Argentinas) a $1.522,08. R7: el pliego pide bolsa p/ileostomía varias medidas, drenable, sin aro de karaya. ABLE cotiza bolsa con desagote, aro recortable 15 a 70 mm con filtro; Euro Swiss Euromix recortable 10-70 mm. R46 y R47: el pliego pide vaselina líquida envase x 1 litro y vaselina sólida x kg. ABLE cotiza Ladece y Euro Swiss Lafaro; ambos cumplen. ABLE gana los 4 renglones. Total de la carta de ABLE: $5.891.812."
+      },
+      "preadj_fecha": "",
+      "preadj_empate_ok": "",
+      "preadj_pref_ok": "",
+      "gestion_pre": "",
+      "gestion_pre_resultado": "",
+      "adj_recibida": false,
+      "adj_fecha": "",
+      "adj_monto_able": 0,
+      "adj_resumen": "",
+      "adj_alertas": "",
+      "adj_tiene_alerta": false,
+      "gestion_post": "",
+      "gestion_post_resultado": "",
+      "oc": "Pendiente",
+      "oc_fecha": "",
+      "oc_alertas": "",
+      "creado": "2026-12-23T14:56:38.362Z",
+      "gestion_manual": false,
+      "gestion_manual_nota": "",
+      "adelanto": false,
+      "adelanto_monto": 0,
+      "adelanto_total_preadj": 0,
+      "adelanto_obs": "",
+      "ampliaciones": []
     }
   ],
-  "nextId": 664
+  "nextId": 665
 }
