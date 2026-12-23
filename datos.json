@@ -219739,47 +219739,6 @@
       "gestion_manual_nota": "",
       "ampliaciones": [],
       "tabla": null,
-      "id": 639,
-      "entidad": "Htal Oñativia",
-      "nro": "PA 29",
-      "tipo": "Procedimiento Abreviado",
-      "fecha": "2026-12-23",
-      "monto": 21909001,
-      "mayor": "Sí",
-      "zona": "Zona Sur",
-      "agente": "Noe",
-      "etapa": "Pendiente",
-      "empate": "",
-      "pref": "",
-      "obs": "",
-      "creado": "2026-12-19T10:56:04.722Z"
-    },
-    {
-      "preadj_fecha": "",
-      "preadj_empate_ok": "",
-      "preadj_pref_ok": "",
-      "renglones_preadj": null,
-      "gestion_pre": "",
-      "gestion_pre_resultado": "",
-      "gestion_post": "",
-      "gestion_post_resultado": "",
-      "adj_recibida": false,
-      "adj_fecha": "",
-      "adj_monto_able": 0,
-      "adj_resumen": "",
-      "adj_alertas": "",
-      "adj_tiene_alerta": false,
-      "oc": "Pendiente",
-      "oc_fecha": "",
-      "oc_alertas": "",
-      "adelanto": false,
-      "adelanto_monto": 0,
-      "adelanto_total_preadj": 0,
-      "adelanto_obs": "",
-      "gestion_manual": false,
-      "gestion_manual_nota": "",
-      "ampliaciones": [],
-      "tabla": null,
       "id": 641,
       "entidad": "Htal Peron",
       "nro": "PA 13",
@@ -225648,7 +225607,402 @@
       "adelanto_total_preadj": 0,
       "adelanto_obs": "",
       "ampliaciones": []
+    },
+    {
+      "id": 665,
+      "entidad": "Htal Oñativia",
+      "nro": "PA 29",
+      "tipo": "Procedimiento Abreviado",
+      "fecha": "2026-12-23",
+      "monto": 21909000,
+      "mayor": "Sí",
+      "zona": "Zona Sur",
+      "agente": "Noe",
+      "etapa": "Comparativa",
+      "empate": "",
+      "pref": "No",
+      "obs": "Todos los precios con IVA incluido. Armada desde el acta de apertura con las 8 ofertas (23/12/2026 10:30) y cruzada contra el Anexo III del PA 29/2027. Nipro (R1 a R6) y Max Continental (R4) cotizan solo guantes; ABLE no cotiza guantes. R7: el pliego pide camisolín laminado de 40/45 grs, hemorrepelente e impermeable, con puños de algodón elastizados y costuras reforzadas, con muestra. ABLE base SMS 45 grs con puño de algodón; ALT 1 SMS 30 grs con puño elástico. Pharma Center cotiza DPC SMS 40 grs puño Morley (ALT 1 SMS 45 grs $1.471, en fila aparte). Igaltex (obj): camisolín paciente con puños elásticos (Global Protective). Live In BA (Healthy Lab) declara origen nacional. R8: el pliego pide barbijo con 4 tiras de sujeción. ABLE y Pharma Center (DPC Medical) cotizan con elástico. Euro Swiss base Pademed con tiras; ALT Euromix (Xiantao Xingrong) con elástico, en fila aparte. Farmatec cotiza 50.000 unidades (el pliego pide 90.000). Live In BA (Healthy Lab) declara origen nacional.",
+      "tabla": {
+        "oferentes": [
+          "ABLE S.A.",
+          "Live In BA (Healthy Lab)",
+          "Pharma Center",
+          "Euro Swiss",
+          "Farmatec",
+          "Igaltex"
+        ],
+        "renglones": [
+          {
+            "reng": "7",
+            "cant": 15000,
+            "desc": "Camisolín no estéril, hemorrepelente, tela SMS 45 grs, descartable, de cuello a debajo de las rodillas, manga larga, tiras de ajuste en cuello y cintura, puños de algodón ajustables en muñeca - marca ArgentCare",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 1280,
+                "marca": "C.SMS.120.ALG.45.A - ArgentCare",
+                "bg_precio": "amarillo",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Live In BA (Healthy Lab)",
+                "precio": 2955.67,
+                "marca": "Healthy Lab - nacional",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Pharma Center",
+                "precio": 1271,
+                "marca": "DPC - SMS 40 grs puño Morley",
+                "bg_precio": "amarillo",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": 2708.34,
+                "marca": "Kratec - SMS 45 grs",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Farmatec",
+                "precio": 3250,
+                "marca": "Blumed 40/45 grs",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": 751.62,
+                "marca": "Global Protective - paciente, puño elástico",
+                "bg_precio": "obj",
+                "bg_marca": "",
+                "obj": true
+              }
+            ]
+          },
+          {
+            "reng": "7",
+            "cant": 15000,
+            "desc": "ALT 1: Camisolín no estéril, hemorrepelente, SMS 30 grs, puños elásticos - marca ArgentCare",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 870,
+                "marca": "CN.SMS.120.ALG.30.A - ArgentCare",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Live In BA (Healthy Lab)",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Pharma Center",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Farmatec",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "7",
+            "cant": 15000,
+            "desc": "ALT 1 Pharma Center: Camisolín descartable largo SMS 45 grs puño Morley - DPC",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Live In BA (Healthy Lab)",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Pharma Center",
+                "precio": 1471,
+                "marca": "DPC - SMS 45 grs puño Morley",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Farmatec",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "8",
+            "cant": 90000,
+            "desc": "Barbijo quirúrgico descartable con elástico, hemorrepelente, tricapa, triple tableado - marca ArgentCare",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 30.1,
+                "marca": "BQ - ArgentCare",
+                "bg_precio": "amarillo",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Live In BA (Healthy Lab)",
+                "precio": 30.46,
+                "marca": "Healthy Lab - nacional",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Pharma Center",
+                "precio": 30,
+                "marca": "DPC Medical - con elástico",
+                "bg_precio": "amarillo",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": 90.75,
+                "marca": "Pademed - con tiras",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Farmatec",
+                "precio": 48,
+                "marca": "DIYA/EURO - 50.000 u",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": 34.12,
+                "marca": "Global Protective",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "8",
+            "cant": 90000,
+            "desc": "ALT Euro Swiss: Barbijo recto triple capa con elástico - Euromix (Xiantao Xingrong)",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Live In BA (Healthy Lab)",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Pharma Center",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": 38.13,
+                "marca": "Euromix - Xiantao Xingrong",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Farmatec",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          }
+        ],
+        "notas": "Todos los precios con IVA incluido. Armada desde el acta de apertura con las 8 ofertas (23/12/2026 10:30) y cruzada contra el Anexo III del PA 29/2027. Nipro (R1 a R6) y Max Continental (R4) cotizan solo guantes; ABLE no cotiza guantes. R7: el pliego pide camisolín laminado de 40/45 grs, hemorrepelente e impermeable, con puños de algodón elastizados y costuras reforzadas, con muestra. ABLE base SMS 45 grs con puño de algodón; ALT 1 SMS 30 grs con puño elástico. Pharma Center cotiza DPC SMS 40 grs puño Morley (ALT 1 SMS 45 grs $1.471, en fila aparte). Igaltex (obj): camisolín paciente con puños elásticos (Global Protective). Live In BA (Healthy Lab) declara origen nacional. R8: el pliego pide barbijo con 4 tiras de sujeción. ABLE y Pharma Center (DPC Medical) cotizan con elástico. Euro Swiss base Pademed con tiras; ALT Euromix (Xiantao Xingrong) con elástico, en fila aparte. Farmatec cotiza 50.000 unidades (el pliego pide 90.000). Live In BA (Healthy Lab) declara origen nacional."
+      },
+      "preadj_fecha": "",
+      "preadj_empate_ok": "",
+      "preadj_pref_ok": "",
+      "gestion_pre": "",
+      "gestion_pre_resultado": "",
+      "adj_recibida": false,
+      "adj_fecha": "",
+      "adj_monto_able": 0,
+      "adj_resumen": "",
+      "adj_alertas": "",
+      "adj_tiene_alerta": false,
+      "gestion_post": "",
+      "gestion_post_resultado": "",
+      "oc": "Pendiente",
+      "oc_fecha": "",
+      "oc_alertas": "",
+      "creado": "2026-12-23T15:56:25.418Z",
+      "gestion_manual": false,
+      "gestion_manual_nota": "",
+      "adelanto": false,
+      "adelanto_monto": 0,
+      "adelanto_total_preadj": 0,
+      "adelanto_obs": "",
+      "ampliaciones": []
+    },
+    {
+      "id": 666,
+      "entidad": "HTAL ALENDE",
+      "nro": "PA 386",
+      "tipo": "Procedimiento Abreviado",
+      "fecha": "2026-12-23",
+      "monto": 18400000,
+      "mayor": "Sí",
+      "zona": "Zona Norte",
+      "agente": "Diego",
+      "etapa": "Comparativa",
+      "empate": "No",
+      "pref": "No",
+      "obs": "Todos los precios con IVA incluido. Armada desde el acta de apertura con las 3 ofertas (23/12/2026 09:30), la planilla de ABLE y el Anexo III del PA 386/2026 (bacteriología). R86: ABLE único oferente. Química Erovne no cotiza el renglón y De la Canal lo deja en blanco. R86: el pliego pide 1.000 ml de vaselina líquida (código LA199107). ABLE cotiza $18.400 por litro por 1.000 (total $18.400.000, igual al acta).",
+      "tabla": {
+        "oferentes": [
+          "ABLE S.A."
+        ],
+        "renglones": [
+          {
+            "reng": "86",
+            "cant": 1000,
+            "desc": "Vaselina líquida por litro - marca Ladece",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 18400,
+                "marca": "VAS.LIQ.LT - Ladece",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          }
+        ],
+        "notas": "Todos los precios con IVA incluido. Armada desde el acta de apertura con las 3 ofertas (23/12/2026 09:30), la planilla de ABLE y el Anexo III del PA 386/2026 (bacteriología). R86: ABLE único oferente. Química Erovne no cotiza el renglón y De la Canal lo deja en blanco. R86: el pliego pide 1.000 ml de vaselina líquida (código LA199107). ABLE cotiza $18.400 por litro por 1.000 (total $18.400.000, igual al acta)."
+      },
+      "preadj_fecha": "",
+      "preadj_empate_ok": "",
+      "preadj_pref_ok": "",
+      "gestion_pre": "",
+      "gestion_pre_resultado": "",
+      "adj_recibida": false,
+      "adj_fecha": "",
+      "adj_monto_able": 0,
+      "adj_resumen": "",
+      "adj_alertas": "",
+      "adj_tiene_alerta": false,
+      "gestion_post": "",
+      "gestion_post_resultado": "",
+      "oc": "Pendiente",
+      "oc_fecha": "",
+      "oc_alertas": "",
+      "creado": "2026-12-23T16:09:12.718Z",
+      "gestion_manual": false,
+      "gestion_manual_nota": "",
+      "adelanto": false,
+      "adelanto_monto": 0,
+      "adelanto_total_preadj": 0,
+      "adelanto_obs": "",
+      "ampliaciones": []
     }
   ],
-  "nextId": 665
+  "nextId": 667
 }
