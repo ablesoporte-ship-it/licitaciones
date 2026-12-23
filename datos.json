@@ -219775,47 +219775,6 @@
       "gestion_manual_nota": "",
       "ampliaciones": [],
       "tabla": null,
-      "id": 640,
-      "entidad": "H.I.G.A. Prof. Dr. Rodolfo Rossi",
-      "nro": "LP 29",
-      "tipo": "Privada",
-      "fecha": "2026-12-23",
-      "monto": 2104500,
-      "mayor": "No",
-      "zona": "Zona Sur",
-      "agente": "Noe",
-      "etapa": "Pendiente",
-      "empate": "",
-      "pref": "",
-      "obs": "",
-      "creado": "2026-12-19T10:56:04.794Z"
-    },
-    {
-      "preadj_fecha": "",
-      "preadj_empate_ok": "",
-      "preadj_pref_ok": "",
-      "renglones_preadj": null,
-      "gestion_pre": "",
-      "gestion_pre_resultado": "",
-      "gestion_post": "",
-      "gestion_post_resultado": "",
-      "adj_recibida": false,
-      "adj_fecha": "",
-      "adj_monto_able": 0,
-      "adj_resumen": "",
-      "adj_alertas": "",
-      "adj_tiene_alerta": false,
-      "oc": "Pendiente",
-      "oc_fecha": "",
-      "oc_alertas": "",
-      "adelanto": false,
-      "adelanto_monto": 0,
-      "adelanto_total_preadj": 0,
-      "adelanto_obs": "",
-      "gestion_manual": false,
-      "gestion_manual_nota": "",
-      "ampliaciones": [],
-      "tabla": null,
       "id": 641,
       "entidad": "Htal Peron",
       "nro": "PA 13",
@@ -225404,7 +225363,97 @@
       "adelanto_total_preadj": 0,
       "adelanto_obs": "",
       "ampliaciones": []
+    },
+    {
+      "id": 663,
+      "entidad": "H.I.G.A. Prof. Dr. Rodolfo Rossi",
+      "nro": "LP 29",
+      "tipo": "Procedimiento Abreviado",
+      "fecha": "2026-12-23",
+      "monto": 2104500,
+      "mayor": "No",
+      "zona": "Zona Sur",
+      "agente": "Noe",
+      "etapa": "Comparativa",
+      "empate": "No",
+      "pref": "No",
+      "obs": "Todos los precios con IVA incluido (Igaltex cotiza neto con el hospital exento). Armada desde las 10 ofertas escaneadas (apertura 23/12/2026 09:00) y cruzada contra el Anexo III del pliego (PLIEG-2026-44607649). ABLE cotiza solo el R18; lo cotizan también Bymed, Igaltex y Kims. ID Group, Terragene, Electron Plast, Flores Sebastián (Domus), Euro Swiss y Papelera EP no cotizan el R18. R18: el pliego pide bolsa termosoldable de papel uso médico liso 140 x 330 x 50 mm con fuelle e indicador químico de calor húmedo. ABLE (140 x 50 x 330 mm, indicador calor húmedo), Igaltex (Steril TS 140 x 50 x 330 mm) y Kims (Yellow Pack, Ind. Arg.) cumplen la medida; Bymed repite la descripción del pliego sin marca. Igaltex no declara origen: no se asume importado. ABLE gana el R18 con $70,15 frente a Igaltex $70,81 (+0,94%) y Kims $72,30 (+3,06%). Total de la carta de ABLE: $2.104.500 (coincide con el acta).",
+      "tabla": {
+        "oferentes": [
+          "ABLE S.A.",
+          "Bymed",
+          "Laboratorios Igaltex",
+          "Kims"
+        ],
+        "renglones": [
+          {
+            "reng": "18",
+            "cant": 30000,
+            "desc": "Bolsa de papel grado médico de 140 mm x 50 mm x 330 mm con indicador químico de calor húmedo, marca ABLE",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 70.15,
+                "marca": "BOX140X050X330 - ABLE",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Bymed",
+                "precio": 216.6,
+                "marca": "Sin marca declarada",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Laboratorios Igaltex",
+                "precio": 70.81,
+                "marca": "STERILTS - PM 414-29",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Kims",
+                "precio": 72.3,
+                "marca": "YELLOW PACK (Ind. Arg.) - PM 1454-47",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          }
+        ],
+        "notas": "Todos los precios con IVA incluido (Igaltex cotiza neto con el hospital exento). Armada desde las 10 ofertas escaneadas (apertura 23/12/2026 09:00) y cruzada contra el Anexo III del pliego (PLIEG-2026-44607649). ABLE cotiza solo el R18; lo cotizan también Bymed, Igaltex y Kims. ID Group, Terragene, Electron Plast, Flores Sebastián (Domus), Euro Swiss y Papelera EP no cotizan el R18. R18: el pliego pide bolsa termosoldable de papel uso médico liso 140 x 330 x 50 mm con fuelle e indicador químico de calor húmedo. ABLE (140 x 50 x 330 mm, indicador calor húmedo), Igaltex (Steril TS 140 x 50 x 330 mm) y Kims (Yellow Pack, Ind. Arg.) cumplen la medida; Bymed repite la descripción del pliego sin marca. Igaltex no declara origen: no se asume importado. ABLE gana el R18 con $70,15 frente a Igaltex $70,81 (+0,94%) y Kims $72,30 (+3,06%). Total de la carta de ABLE: $2.104.500 (coincide con el acta)."
+      },
+      "preadj_fecha": "",
+      "preadj_empate_ok": "",
+      "preadj_pref_ok": "",
+      "gestion_pre": "",
+      "gestion_pre_resultado": "",
+      "adj_recibida": false,
+      "adj_fecha": "",
+      "adj_monto_able": 0,
+      "adj_resumen": "",
+      "adj_alertas": "",
+      "adj_tiene_alerta": false,
+      "gestion_post": "",
+      "gestion_post_resultado": "",
+      "oc": "Pendiente",
+      "oc_fecha": "",
+      "oc_alertas": "",
+      "creado": "2026-12-23T13:49:18.910Z",
+      "gestion_manual": false,
+      "gestion_manual_nota": "",
+      "adelanto": false,
+      "adelanto_monto": 0,
+      "adelanto_total_preadj": 0,
+      "adelanto_obs": "",
+      "ampliaciones": []
     }
   ],
-  "nextId": 663
+  "nextId": 664
 }
