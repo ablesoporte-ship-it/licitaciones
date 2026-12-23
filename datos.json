@@ -159319,14 +159319,14 @@
       "gestion_post": "",
       "gestion_post_resultado": "",
       "adj_recibida": false,
-      "adj_fecha": "",
+      "adj_fecha": "2026-12-22",
       "adj_monto_able": 0,
-      "adj_resumen": "",
+      "adj_resumen": "Sin disposición. Cargada el 23/12 por vencer el 22/12 el plazo de 3 días hábiles de observaciones sin novedades. ABLE no adjudicada: R2 (base y ALT 1-3) desestimada por no ajustarse a lo solicitado; R1 y R2 a Live In BA S.A.",
       "adj_alertas": "",
       "adj_tiene_alerta": false,
-      "oc": "Pendiente",
-      "oc_fecha": "",
-      "oc_alertas": "",
+      "oc": "No otorgada",
+      "oc_fecha": "2026-12-22",
+      "oc_alertas": "Sin OC para ABLE: oferta desestimada por no ajustarse a lo solicitado (aviso de preadjudicación 17/12/2026). R1 y R2 a Live In BA S.A. Plazo de observaciones vencido el 22/12/2026 sin novedades.",
       "adelanto": false,
       "adelanto_monto": 0,
       "adelanto_total_preadj": 0,
@@ -159554,11 +159554,57 @@
       "mayor": "Sí",
       "zona": "Zona Oeste",
       "agente": "Gonzalo",
-      "etapa": "Pre-adjudicación",
+      "etapa": "OC",
       "empate": "No",
       "pref": "No",
       "obs": "Precios tal cual figuran en cada oferta; Propato indica precios C/IVA y el resto no discrimina IVA. Se cruzó contra el Anexo III del pliego. El acta de apertura registra 5 sobres; Flosan cotiza solo el R1 (barbijo) y no figura en esta comparativa. R2: el pliego pide camisolín hemorrepelente con puños de algodón elastizados y no fija gramaje. La base y la ALT 3 de ABLE llevan puños de elástico; la ALT 1 y la ALT 2, de algodón. La ALT 3 además es no hemorrepelente. R2: Martorani ($752,20) cotiza SMS 22 g con puño elástico, distinto del algodón del pliego, igual que la base de ABLE. ABLE queda +5,7% y Martorani no declara origen, por eso no se aplica preferencia nacional. R2: Live In BA ($793,25, origen nacional, puños de algodón) queda 0,2% por debajo de la base de ABLE ($795). R2: Live In BA cotiza además una alternativa de $552, en fila aparte; no indica en qué se diferencia de su base. R2: Propato cotiza camisolín 30 SMS con puño de algodón a $1.832,76. El pliego pide muestras en la oficina del Servicio de Farmacia (lunes a viernes, 8 a 12 hs). Monto base ABLE $7.155.000 (solo la base); el total de $32.400.000 de su oferta suma las cuatro opciones.",
-      "creado": "2026-11-17T17:46:16.127Z"
+      "creado": "2026-11-17T17:46:16.127Z",
+      "renglones_adj": [
+        {
+          "reng": "2",
+          "desc": "Camisolín no estéril hemorrepelente SMS 30 g, puños de elástico - ArgentCare",
+          "cant": 9000,
+          "precio_able": 795,
+          "marca": "ArgentCare",
+          "resultado": "no_adj",
+          "precio_siguiente": 793.25,
+          "ganador_sig": "Live In BA S.A. (Healthy Lab)",
+          "motivo": "ajustarse_a_lo_solicitado"
+        },
+        {
+          "reng": "2 ALT 1",
+          "desc": "Camisolín no estéril hemorrepelente SMS 30 g, puños de algodón - ArgentCare",
+          "cant": 9000,
+          "precio_able": 855,
+          "marca": "ArgentCare",
+          "resultado": "no_adj",
+          "precio_siguiente": 793.25,
+          "ganador_sig": "Live In BA S.A. (Healthy Lab)",
+          "motivo": "ajustarse_a_lo_solicitado"
+        },
+        {
+          "reng": "2 ALT 2",
+          "desc": "Camisolín no estéril hemorrepelente SMS 45 g, puños de algodón - ArgentCare",
+          "cant": 9000,
+          "precio_able": 1280,
+          "marca": "ArgentCare",
+          "resultado": "no_adj",
+          "precio_siguiente": 793.25,
+          "ganador_sig": "Live In BA S.A. (Healthy Lab)",
+          "motivo": "ajustarse_a_lo_solicitado"
+        },
+        {
+          "reng": "2 ALT 3",
+          "desc": "Camisolín no estéril no hemorrepelente 30 g, puños de elástico - ArgentCare",
+          "cant": 9000,
+          "precio_able": 670,
+          "marca": "ArgentCare",
+          "resultado": "no_adj",
+          "precio_siguiente": 793.25,
+          "ganador_sig": "Live In BA S.A. (Healthy Lab)",
+          "motivo": "ajustarse_a_lo_solicitado"
+        }
+      ]
     },
     {
       "preadj_fecha": "2026-11-19",
@@ -225123,9 +225169,9 @@
       "gestion_post": "",
       "gestion_post_resultado": "",
       "adj_recibida": false,
-      "adj_fecha": "",
+      "adj_fecha": "2026-12-22",
       "adj_monto_able": 0,
-      "adj_resumen": "",
+      "adj_resumen": "Sin disposición. Cargada el 23/12 por vencer el 22/12 el plazo de 3 días hábiles de observaciones sin novedades. ABLE no adjudicada: R2 (base y ALT 1-3) desestimada por no ajustarse a lo solicitado; R1 y R2 a Live In BA S.A.",
       "adj_alertas": "",
       "adj_tiene_alerta": false,
       "oc": "Pendiente",
@@ -225282,7 +225328,53 @@
       "empate": "No",
       "pref": "No",
       "obs": "Todos los precios con IVA incluido. Armada desde las 5 ofertas presentadas (22/12/2026 11:00) y cruzada contra el Anexo III del PA 32/2027. ABLE cotiza solo el R2; el R1 (cal sodada) lo cotizan Farmatec, Euro Swiss y Unic Company. R2: el pliego pide camisolín no estéril, hemorrepelente, desde cuello a debajo de rodillas, manga larga, tiras de ajuste en cuello y cintura, puños de algodón elastizados, distintos talles; no indica gramaje. R2: la base de ABLE es SMS 30 con puño elástico (difiere del pliego en el puño); la ALT 1 SMS 30 con puño de algodón cumple; la ALT 2 es SMS 45 con puño de algodón. Si objetan la base, la ALT 1 ($870) queda +3,57% sobre Live In BA ($840), ambas nacionales. R2: Live In BA cotiza marca Healthy Lab, origen nacional, con puños de algodón según pliego, sin declarar gramaje. Farmatec cotiza Bluemed 35 grs, 1,2 m de largo, puños de algodón elastizados. Euro Swiss cotiza Kratec SMS 30 grs, 1,20 m, puño ribb.",
-      "creado": "2026-12-22T21:02:00.400Z"
+      "creado": "2026-12-22T21:02:00.400Z",
+      "renglones_adj": [
+        {
+          "reng": "2",
+          "desc": "Camisolín no estéril hemorrepelente SMS 30 g, puños de elástico - ArgentCare",
+          "cant": 9000,
+          "precio_able": 795,
+          "marca": "ArgentCare",
+          "resultado": "no_adj",
+          "precio_siguiente": 793.25,
+          "ganador_sig": "Live In BA S.A. (Healthy Lab)",
+          "motivo": "ajustarse_a_lo_solicitado"
+        },
+        {
+          "reng": "2 ALT 1",
+          "desc": "Camisolín no estéril hemorrepelente SMS 30 g, puños de algodón - ArgentCare",
+          "cant": 9000,
+          "precio_able": 855,
+          "marca": "ArgentCare",
+          "resultado": "no_adj",
+          "precio_siguiente": 793.25,
+          "ganador_sig": "Live In BA S.A. (Healthy Lab)",
+          "motivo": "ajustarse_a_lo_solicitado"
+        },
+        {
+          "reng": "2 ALT 2",
+          "desc": "Camisolín no estéril hemorrepelente SMS 45 g, puños de algodón - ArgentCare",
+          "cant": 9000,
+          "precio_able": 1280,
+          "marca": "ArgentCare",
+          "resultado": "no_adj",
+          "precio_siguiente": 793.25,
+          "ganador_sig": "Live In BA S.A. (Healthy Lab)",
+          "motivo": "ajustarse_a_lo_solicitado"
+        },
+        {
+          "reng": "2 ALT 3",
+          "desc": "Camisolín no estéril no hemorrepelente 30 g, puños de elástico - ArgentCare",
+          "cant": 9000,
+          "precio_able": 670,
+          "marca": "ArgentCare",
+          "resultado": "no_adj",
+          "precio_siguiente": 793.25,
+          "ganador_sig": "Live In BA S.A. (Healthy Lab)",
+          "motivo": "ajustarse_a_lo_solicitado"
+        }
+      ]
     },
     {
       "preadj_fecha": "",
