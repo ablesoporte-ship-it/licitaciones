@@ -219616,47 +219616,6 @@
       "gestion_manual_nota": "",
       "ampliaciones": [],
       "tabla": null,
-      "id": 633,
-      "entidad": "Htal Peron",
-      "nro": "PA 47",
-      "tipo": "Procedimiento Abreviado",
-      "fecha": "2026-12-22",
-      "monto": 21006000,
-      "mayor": "Sí",
-      "zona": "Zona Sur",
-      "agente": "Noe",
-      "etapa": "Pendiente",
-      "empate": "",
-      "pref": "",
-      "obs": "",
-      "creado": "2026-12-18T18:57:32.779Z"
-    },
-    {
-      "preadj_fecha": "",
-      "preadj_empate_ok": "",
-      "preadj_pref_ok": "",
-      "renglones_preadj": null,
-      "gestion_pre": "",
-      "gestion_pre_resultado": "",
-      "gestion_post": "",
-      "gestion_post_resultado": "",
-      "adj_recibida": false,
-      "adj_fecha": "",
-      "adj_monto_able": 0,
-      "adj_resumen": "",
-      "adj_alertas": "",
-      "adj_tiene_alerta": false,
-      "oc": "Pendiente",
-      "oc_fecha": "",
-      "oc_alertas": "",
-      "adelanto": false,
-      "adelanto_monto": 0,
-      "adelanto_total_preadj": 0,
-      "adelanto_obs": "",
-      "gestion_manual": false,
-      "gestion_manual_nota": "",
-      "ampliaciones": [],
-      "tabla": null,
       "id": 637,
       "entidad": "Htal Melendez",
       "nro": "PA 48",
@@ -219740,7 +219699,7 @@
       "ampliaciones": [],
       "tabla": null,
       "id": 641,
-      "entidad": "Htal Peron",
+      "entidad": "H.I.G.A. Presidente Peron",
       "nro": "PA 13",
       "tipo": "Procedimiento Abreviado",
       "fecha": "2026-12-22",
@@ -225961,7 +225920,177 @@
       "adelanto_total_preadj": 0,
       "adelanto_obs": "",
       "ampliaciones": []
+    },
+    {
+      "id": 667,
+      "entidad": "HIGA Presidente Peron",
+      "nro": "PA 47",
+      "tipo": "Procedimiento Abreviado",
+      "fecha": "2026-12-22",
+      "monto": 21006000,
+      "mayor": "Sí",
+      "zona": "Zona Sur",
+      "agente": "Noe",
+      "etapa": "Comparativa",
+      "empate": "No",
+      "pref": "No",
+      "obs": "Todos los precios con IVA incluido. Armada desde las 5 ofertas escaneadas (apertura 22/12/2026 09:30) y cruzada contra el Anexo III del PA 47/2027. Poggi cotiza solo el R6 y Max Continental además el R5 (guantes); ABLE no cotiza guantes. R7: el pliego pide camisolín no estéril, hemorrepelente, SMS 45 grs, puño de algodón elastizado, con muestra. ABLE base SMS 45 grs con puño de algodón; ALT 1 SMS 30 grs con puño elástico. Pharma Center cotiza DPC SMS 45 grs puño Morley; Max Continental, Medicon SMS 40 grs. R8: el pliego pide barbijo tricapa, triple tableado, con elástico. ABLE, Pharma Center (DPC Medical, con elástico) e Igaltex (Global Protective) cotizan el renglón.",
+      "tabla": {
+        "oferentes": [
+          "ABLE S.A.",
+          "Pharma Center",
+          "Max Continental",
+          "Igaltex"
+        ],
+        "renglones": [
+          {
+            "reng": "7",
+            "cant": 15000,
+            "desc": "Camisolín no estéril, hemorrepelente, tela SMS 45 grs, descartable, de cuello a debajo de las rodillas, manga larga, tiras de ajuste en cuello y cintura, puños de algodón ajustables en muñeca - marca ArgentCare",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 1280,
+                "marca": "C.SMS.120.ALG.45.A - ArgentCare",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Pharma Center",
+                "precio": 1471,
+                "marca": "DPC - SMS 45 grs puño Morley",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": 1964.16,
+                "marca": "Medicon - SMS 40 grs",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "7",
+            "cant": 15000,
+            "desc": "ALT 1: Camisolín no estéril, hemorrepelente, SMS 30 grs, puños elásticos - marca ArgentCare",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 795,
+                "marca": "CN.SMS.120.EL.30.A - ArgentCare",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Pharma Center",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "8",
+            "cant": 60000,
+            "desc": "Barbijo quirúrgico descartable con elástico, hemorrepelente, tricapa, triple tableado - marca ArgentCare",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 30.1,
+                "marca": "BQ - ArgentCare",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Pharma Center",
+                "precio": 33,
+                "marca": "DPC Medical - con elástico",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": 34.16,
+                "marca": "Global Protective",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          }
+        ],
+        "notas": "Todos los precios con IVA incluido. Armada desde las 5 ofertas escaneadas (apertura 22/12/2026 09:30) y cruzada contra el Anexo III del PA 47/2027. Poggi cotiza solo el R6 y Max Continental además el R5 (guantes); ABLE no cotiza guantes. R7: el pliego pide camisolín no estéril, hemorrepelente, SMS 45 grs, puño de algodón elastizado, con muestra. ABLE base SMS 45 grs con puño de algodón; ALT 1 SMS 30 grs con puño elástico. Pharma Center cotiza DPC SMS 45 grs puño Morley; Max Continental, Medicon SMS 40 grs. R8: el pliego pide barbijo tricapa, triple tableado, con elástico. ABLE, Pharma Center (DPC Medical, con elástico) e Igaltex (Global Protective) cotizan el renglón."
+      },
+      "preadj_fecha": "",
+      "preadj_empate_ok": "",
+      "preadj_pref_ok": "",
+      "gestion_pre": "",
+      "gestion_pre_resultado": "",
+      "adj_recibida": false,
+      "adj_fecha": "",
+      "adj_monto_able": 0,
+      "adj_resumen": "",
+      "adj_alertas": "",
+      "adj_tiene_alerta": false,
+      "gestion_post": "",
+      "gestion_post_resultado": "",
+      "oc": "Pendiente",
+      "oc_fecha": "",
+      "oc_alertas": "",
+      "creado": "2026-12-23T16:36:17.286Z",
+      "gestion_manual": false,
+      "gestion_manual_nota": "",
+      "adelanto": false,
+      "adelanto_monto": 0,
+      "adelanto_total_preadj": 0,
+      "adelanto_obs": "",
+      "ampliaciones": []
     }
   ],
-  "nextId": 667
+  "nextId": 668
 }
