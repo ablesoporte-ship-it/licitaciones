@@ -220385,47 +220385,6 @@
       "gestion_manual_nota": "",
       "ampliaciones": [],
       "tabla": null,
-      "id": 618,
-      "entidad": "HIGA General San Martin",
-      "nro": "PA 20",
-      "tipo": "Procedimiento Abreviado",
-      "fecha": "2026-12-23",
-      "monto": 7676400,
-      "mayor": "Sí",
-      "zona": "Zona Sur",
-      "agente": "Noe",
-      "etapa": "Pendiente",
-      "empate": "",
-      "pref": "",
-      "obs": "",
-      "creado": "2026-12-17T18:54:27.945Z"
-    },
-    {
-      "preadj_fecha": "",
-      "preadj_empate_ok": "",
-      "preadj_pref_ok": "",
-      "renglones_preadj": null,
-      "gestion_pre": "",
-      "gestion_pre_resultado": "",
-      "gestion_post": "",
-      "gestion_post_resultado": "",
-      "adj_recibida": false,
-      "adj_fecha": "",
-      "adj_monto_able": 0,
-      "adj_resumen": "",
-      "adj_alertas": "",
-      "adj_tiene_alerta": false,
-      "oc": "Pendiente",
-      "oc_fecha": "",
-      "oc_alertas": "",
-      "adelanto": false,
-      "adelanto_monto": 0,
-      "adelanto_total_preadj": 0,
-      "adelanto_obs": "",
-      "gestion_manual": false,
-      "gestion_manual_nota": "",
-      "ampliaciones": [],
-      "tabla": null,
       "id": 619,
       "entidad": "Htal San Jose de Pergamino",
       "nro": "PA 36",
@@ -230747,7 +230706,337 @@
       "pref": "",
       "obs": "",
       "creado": "2026-12-24T18:34:09.205Z"
+    },
+    {
+      "id": 682,
+      "entidad": "Htal San Juan de Dios",
+      "nro": "PA 43",
+      "tipo": "Procedimiento Abreviado",
+      "fecha": "2027-01-05",
+      "monto": 782225,
+      "mayor": "No",
+      "zona": "Zona Sur",
+      "agente": "Noe",
+      "etapa": "Pendiente",
+      "empate": "",
+      "pref": "",
+      "obs": "",
+      "preadj_fecha": "",
+      "preadj_empate_ok": "",
+      "preadj_pref_ok": "",
+      "gestion_pre": "",
+      "gestion_pre_resultado": "",
+      "adj_recibida": false,
+      "adj_fecha": "",
+      "adj_monto_able": 0,
+      "adj_resumen": "",
+      "adj_alertas": "",
+      "adj_tiene_alerta": false,
+      "gestion_post": "",
+      "gestion_post_resultado": "",
+      "oc": "Pendiente",
+      "oc_fecha": "",
+      "oc_alertas": "",
+      "creado": "2026-12-28T13:05:01.477Z",
+      "gestion_manual": false,
+      "gestion_manual_nota": "",
+      "adelanto": false,
+      "adelanto_monto": 0,
+      "adelanto_total_preadj": 0,
+      "adelanto_obs": "",
+      "ampliaciones": []
+    },
+    {
+      "id": 683,
+      "entidad": "HIGA General San Martin",
+      "nro": "PA 20",
+      "tipo": "Procedimiento Abreviado",
+      "fecha": "2026-12-23",
+      "monto": 7676400,
+      "mayor": "Sí",
+      "zona": "Zona Sur",
+      "agente": "Noe",
+      "etapa": "Comparativa",
+      "empate": "",
+      "pref": "No",
+      "obs": "Todos los precios con IVA incluido. Armada desde las ofertas escaneadas de los 7 oferentes (apertura 23/12/2026 11:00). Dealer Médica y Sondas y Catéteres no cotizan renglones de ABLE. R8: Martorani (Aurinco) $995,90 vs ABLE $1.015, +1,92%: empate técnico. Euro Swiss cotiza bajalenguas marca ABLE (Suturas Argentinas) a $1.674,29. R16: Martorani (Pharmacare) $1.239,40 vs ABLE $1.262, +1,82%: empate técnico. Martorani ofrece bolsa de 1 pieza recortable 70 mm, cerrada, transparente, sin mencionar filtro; la de ABLE trae filtro. R2 y R16: Euro Swiss cotiza como alternativa (Euromix, recortable 10-70 mm), en fila aparte.",
+      "tabla": {
+        "oferentes": [
+          "ABLE S.A.",
+          "Martorani",
+          "Euro Swiss",
+          "MG Droguería",
+          "Max Continental"
+        ],
+        "renglones": [
+          {
+            "reng": "2",
+            "cant": 3500,
+            "desc": "Bolsa de ileostomía con desagote, transparente, 1 pieza con aro recortable de 15 a 70 mm (contiene filtro) - Marca ABLE (industria argentina)",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 1870,
+                "marca": "BIL.AT.1P.70 - ABLE",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "MG Droguería",
+                "precio": 2390,
+                "marca": "Coloplast 5985 (Alterna abierta)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "2 ALT",
+            "cant": 3500,
+            "desc": "Bolsa de ileostomía recortable 10-70 mm, transparente - Euromix (alternativa Euro Swiss)",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": 2203.38,
+                "marca": "Euromix - Euro Swiss",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "MG Droguería",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "8",
+            "cant": 120,
+            "desc": "Bajalenguas adultos por 100 unidades - Marca ABLE (industria argentina)",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 1015,
+                "marca": "BAJAD - ABLE",
+                "bg_precio": "amarillo",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": 995.9,
+                "marca": "AURINCO (Uruguay)",
+                "bg_precio": "amarillo",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": 1674.29,
+                "marca": "ABLE - Suturas Argentinas",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "MG Droguería",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "16",
+            "cant": 800,
+            "desc": "Bolsa de colostomía cerrada, transparente, 1 pieza con aro recortable de 15 a 70 mm (contiene filtro) - Marca ABLE (industria argentina)",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 1262,
+                "marca": "BCC.CT.1P.70 - ABLE",
+                "bg_precio": "amarillo",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": 1239.4,
+                "marca": "PHARMACARE",
+                "bg_precio": "amarillo",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "MG Droguería",
+                "precio": 2128,
+                "marca": "Coloplast 5687/5787 (Alterna cerrada)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": 2138.53,
+                "marca": "INTRATUB",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "16 ALT",
+            "cant": 800,
+            "desc": "Bolsa de colostomía recortable 10-70 mm, transparente - Euromix (alternativa Euro Swiss)",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": 1342.57,
+                "marca": "Euromix - Euro Swiss",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "MG Droguería",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Max Continental",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          }
+        ],
+        "notas": "Todos los precios con IVA incluido. Armada desde las ofertas escaneadas de los 7 oferentes (apertura 23/12/2026 11:00). Dealer Médica y Sondas y Catéteres no cotizan renglones de ABLE. R8: Martorani (Aurinco) $995,90 vs ABLE $1.015, +1,92%: empate técnico. Euro Swiss cotiza bajalenguas marca ABLE (Suturas Argentinas) a $1.674,29. R16: Martorani (Pharmacare) $1.239,40 vs ABLE $1.262, +1,82%: empate técnico. Martorani ofrece bolsa de 1 pieza recortable 70 mm, cerrada, transparente, sin mencionar filtro; la de ABLE trae filtro. R2 y R16: Euro Swiss cotiza como alternativa (Euromix, recortable 10-70 mm), en fila aparte."
+      },
+      "preadj_fecha": "",
+      "preadj_empate_ok": "",
+      "preadj_pref_ok": "",
+      "gestion_pre": "",
+      "gestion_pre_resultado": "",
+      "adj_recibida": false,
+      "adj_fecha": "",
+      "adj_monto_able": 0,
+      "adj_resumen": "",
+      "adj_alertas": "",
+      "adj_tiene_alerta": false,
+      "gestion_post": "",
+      "gestion_post_resultado": "",
+      "oc": "Pendiente",
+      "oc_fecha": "",
+      "oc_alertas": "",
+      "creado": "2026-12-28T13:24:31.356Z",
+      "gestion_manual": false,
+      "gestion_manual_nota": "",
+      "adelanto": false,
+      "adelanto_monto": 0,
+      "adelanto_total_preadj": 0,
+      "adelanto_obs": "",
+      "ampliaciones": []
     }
   ],
-  "nextId": 682
+  "nextId": 684
 }
