@@ -220990,44 +220990,326 @@
       "creado": "2026-12-17T19:25:29.571Z"
     },
     {
+      "id": 621,
+      "entidad": "Htal Melendez UPA 5",
+      "nro": "PA 48",
+      "tipo": "Procedimiento Abreviado",
+      "fecha": "2026-12-23",
+      "monto": 21995000,
+      "mayor": "Sí",
+      "zona": "Zona Sur",
+      "agente": "Noe",
+      "etapa": "Comparativa",
+      "empate": "No",
+      "pref": "No",
+      "obs": "Todos los precios con IVA incluido. Armada desde el cuadro comparativo del hospital (2 hojas). Sin pliego: se cruzó contra la descripción del cuadro. R1: ABLE es el único que cotiza por unidad ($73). Pharma Center ($160) y Euro Swiss ($653,40) cotizan por par y se comparan con la ALT 1 por par de ABLE ($135), que queda más barata. R1: el renglón pide cintas ajustables y hemorrepelente; ABLE cotiza con elástico (base y ALT 1) y no declara hemorrepelente. R2: gana ABLE $685; sigue Igaltex $751,62 (+9,73%), camisolín paciente sin gramaje (obs.). La ALT 1 de ABLE es de 20 grs (el renglón pide 30 g/m²). R3: gana Igaltex $30,74 (Global Protective, no declara elastizada); ABLE $31,50 queda +2,47%, sin color. Pharma Center copia el texto del renglón en R1, R2 y R3. Su alternativa del R2 ($1.053, SMS puño Morley) va en fila aparte. Monto base ABLE $21.995.000; total de la carta con ALT $65.545.000. Zona Sur / Noé.",
+      "tabla": {
+        "oferentes": [
+          "ABLE S.A.",
+          "Igaltex",
+          "Pharma Center",
+          "Euro Swiss"
+        ],
+        "renglones": [
+          {
+            "reng": "1",
+            "cant": 24000,
+            "desc": "Cubrecalzado con elástico, descartable, no estéril, con tela no tejida, no deslizable y resistente a las rasgaduras - marca ArgentCare",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 73,
+                "marca": "CUBRE.1E.40.23.A - ArgentCare (unidad)",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Pharma Center",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "1 ALT 1",
+            "cant": 24000,
+            "desc": "Par de cubrecalzados con elástico, descartables, no estériles, con tela no tejida, no deslizables y resistentes a las rasgaduras - marca ArgentCare",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 135,
+                "marca": "CUBRE.1E.23.PAR - ArgentCare (par)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Pharma Center",
+                "precio": 160,
+                "marca": "Bota caña media con tiras (par) - copia texto del renglón",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": 653.4,
+                "marca": "KRATEC botas largas con tiras 40x38 cm 30 grs (par) (Origen: Importado)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "2",
+            "cant": 29000,
+            "desc": "Camisolín no estéril, no hemorrepelente de 30 grs, descartable, desde cuello hasta debajo de las rodillas, manga larga, c/tiras de ajuste en cuello y cintura, con puños de elástico - marca ArgentCare",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 685,
+                "marca": "C.OSP.110.ELA.30.A - ArgentCare",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": 751.62,
+                "marca": "GLOBAL PROTECTIVE - obs. camisolín paciente, sin gramaje",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Pharma Center",
+                "precio": 884,
+                "marca": "SMS 30 grs largo, puño elástico - copia texto del renglón",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": 1839.2,
+                "marca": "KRATEC atención diaria 30 grs (Origen: Importado)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "2 ALT 1",
+            "cant": 29000,
+            "desc": "Camisolín no estéril, no hemorrepelente de 20 grs, descartable, manga larga, c/tiras de ajuste en cuello y cintura, con puños de elástico - marca ArgentCare",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 595,
+                "marca": "C.OSP.110.ELA.20.A - ArgentCare",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Pharma Center",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "2 ALT 2",
+            "cant": 29000,
+            "desc": "Camisolín no estéril, hemorrepelente, tela SMS de 30 grs, descartable, manga larga, c/tiras de ajuste en cuello y cintura, con puños de elástico - marca ArgentCare",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 795,
+                "marca": "CN.SMS.120.EL.30.A - ArgentCare",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Pharma Center",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "2 ALT Pharma Center",
+            "cant": 29000,
+            "desc": "Camisolín descartable largo SMS 30 grs, puño Morley (alternativa de Pharma Center)",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Pharma Center",
+                "precio": 1053,
+                "marca": "SMS 30 grs largo, puño Morley (ALT)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "3",
+            "cant": 12000,
+            "desc": "Cofia descartable elastizada - marca ArgentCare",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 31.5,
+                "marca": "COFIA.2E.12 - ArgentCare",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": 30.74,
+                "marca": "GLOBAL PROTECTIVE - no declara elastizada",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Pharma Center",
+                "precio": 41,
+                "marca": "Cofia plisada blanca - copia texto del renglón",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": 54.1,
+                "marca": "EUROMIX cofia plisada 15 grs (Origen: Importado)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          }
+        ],
+        "notas": "Todos los precios con IVA incluido. Armada desde el cuadro comparativo del hospital (2 hojas). Sin pliego: se cruzó contra la descripción del cuadro. R1: ABLE es el único que cotiza por unidad ($73). Pharma Center ($160) y Euro Swiss ($653,40) cotizan por par y se comparan con la ALT 1 por par de ABLE ($135), que queda más barata. R1: el renglón pide cintas ajustables y hemorrepelente; ABLE cotiza con elástico (base y ALT 1) y no declara hemorrepelente. R2: gana ABLE $685; sigue Igaltex $751,62 (+9,73%), camisolín paciente sin gramaje (obs.). La ALT 1 de ABLE es de 20 grs (el renglón pide 30 g/m²). R3: gana Igaltex $30,74 (Global Protective, no declara elastizada); ABLE $31,50 queda +2,47%, sin color. Pharma Center copia el texto del renglón en R1, R2 y R3. Su alternativa del R2 ($1.053, SMS puño Morley) va en fila aparte. Monto base ABLE $21.995.000; total de la carta con ALT $65.545.000. Zona Sur / Noé."
+      },
       "preadj_fecha": "",
       "preadj_empate_ok": "",
       "preadj_pref_ok": "",
-      "renglones_preadj": null,
       "gestion_pre": "",
       "gestion_pre_resultado": "",
-      "gestion_post": "",
-      "gestion_post_resultado": "",
       "adj_recibida": false,
       "adj_fecha": "",
       "adj_monto_able": 0,
       "adj_resumen": "",
       "adj_alertas": "",
       "adj_tiene_alerta": false,
+      "gestion_post": "",
+      "gestion_post_resultado": "",
       "oc": "Pendiente",
       "oc_fecha": "",
       "oc_alertas": "",
-      "adelanto": false,
-      "adelanto_monto": 0,
-      "adelanto_total_preadj": 0,
-      "adelanto_obs": "",
-      "gestion_manual": false,
-      "gestion_manual_nota": "",
-      "ampliaciones": [],
-      "tabla": null,
-      "id": 621,
-      "entidad": "Htal Melendez UPA 5",
-      "nro": "PA 40",
-      "tipo": "Procedimiento Abreviado",
-      "fecha": "2026-12-23",
-      "monto": 13813000,
-      "mayor": "Sí",
-      "zona": "Zona Sur",
-      "agente": "Noe",
-      "etapa": "Pendiente",
-      "empate": "",
-      "pref": "",
-      "obs": "",
       "creado": "2026-12-17T19:49:45.864Z"
     },
     {
