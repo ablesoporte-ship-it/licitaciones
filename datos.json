@@ -224912,11 +224912,34 @@
       "creado": "2026-12-21T16:33:03.003Z"
     },
     {
-      "preadj_fecha": "",
-      "preadj_empate_ok": "",
-      "preadj_pref_ok": "",
-      "renglones_preadj": null,
-      "gestion_pre": "",
+      "preadj_fecha": "2026-12-14",
+      "preadj_empate_ok": "N/A",
+      "preadj_pref_ok": "No",
+      "renglones_preadj": [
+        {
+          "reng": "13",
+          "desc": "Bolsa de colostomía cerrada, transparente, 1 pieza con aro recortable de 15 a 70 mm (con filtro) - marca ABLE (Ind. Arg.)",
+          "cant": 500,
+          "precio_able": 1355,
+          "marca": "ABLE",
+          "resultado": "no_adj",
+          "precio_siguiente": 1239.4,
+          "ganador_sig": "Droguería Martorani S.A. (Pharmacare)",
+          "motivo": "menor_precio"
+        },
+        {
+          "reng": "20",
+          "desc": "Cofia descartable elastizada - marca ArgentCare",
+          "cant": 10000,
+          "precio_able": 29.5,
+          "marca": "ArgentCare",
+          "resultado": "adj",
+          "precio_siguiente": 32.09,
+          "ganador_sig": "Laboratorios Igaltex S.R.L.",
+          "motivo": "menor_precio"
+        }
+      ],
+      "gestion_pre": "Preadjudicación APROBADA Licitación Privada 2/2027 HIGA Presidente Perón (Sarandí), EX-2026-31862258- -GDEBA-HIPPMSALGP, acta del 14/12/2026. Vigencia 01/01/2027 al 30/06/2027. ABLE preadjudicada en R20 cofia elastizada ArgentCare, 10.000 × $29,50 = $295.000. R13 (bolsa de colostomía) a Martorani Pharmacare $1.239,40 por menor precio; ABLE cotizó $1.355 (+9,33%), la comparativa lo marcaba en naranja por preferencia nacional y el hospital no la aplicó. Total general del acta $189.634.804,40.",
       "gestion_pre_resultado": "",
       "gestion_post": "",
       "gestion_post_resultado": "",
@@ -224931,7 +224954,7 @@
       "oc_alertas": "",
       "adelanto": false,
       "adelanto_monto": 0,
-      "adelanto_total_preadj": 0,
+      "adelanto_total_preadj": 295000,
       "adelanto_obs": "",
       "gestion_manual": false,
       "gestion_manual_nota": "",
@@ -225053,7 +225076,7 @@
       "mayor": "No",
       "zona": "Zona Sur",
       "agente": "Noe",
-      "etapa": "Comparativa",
+      "etapa": "Pre-adjudicación",
       "empate": "No",
       "pref": "",
       "obs": "Todos los precios con IVA incluido (Igaltex cotiza como hospital exento). Armada desde las ofertas escaneadas (apertura 02/12/2026 10:00, 45 páginas) y cruzada contra el Anexo III de la LP 2/2027. R13: el pliego pide bolsa p/colostomía adhesiva c/orificio, varias medidas. Martorani (Pharmacare, marca extranjera, posiblemente china) no da detalle; Euro Swiss cotiza recortable 10-70 mm transparente (Euromix, fabricante Euro Swiss SA). Preferencia nacional: ABLE +9,33%. R20: el pliego pide cofia descartable elastizada. Euro Swiss cotiza cofia plisada 15 gr (Euromix); Igaltex cofia a granel sin marca. Carta de ABLE: el encabezado dice expediente 2026-32862258; la tabla dice 31862258, que es el del pliego. Otros oferentes sin renglones de ABLE: Electronplast, Papelera EP, Sulan, Pañales Liberty, Potenza (FAVE), Poggi, Sondas y Catéteres, Synergya, Unic, KFF, Dealer Médica, Higiene 3000 y Ceos Médica.",
