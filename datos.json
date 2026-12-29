@@ -236596,31 +236596,6 @@
       "creado": "2026-12-23T20:30:28.770Z"
     },
     {
-      "preadj_fecha": "",
-      "preadj_empate_ok": "",
-      "preadj_pref_ok": "",
-      "renglones_preadj": null,
-      "gestion_pre": "",
-      "gestion_pre_resultado": "",
-      "gestion_post": "",
-      "gestion_post_resultado": "",
-      "adj_recibida": false,
-      "adj_fecha": "",
-      "adj_monto_able": 0,
-      "adj_resumen": "",
-      "adj_alertas": "",
-      "adj_tiene_alerta": false,
-      "oc": "Pendiente",
-      "oc_fecha": "",
-      "oc_alertas": "",
-      "adelanto": false,
-      "adelanto_monto": 0,
-      "adelanto_total_preadj": 0,
-      "adelanto_obs": "",
-      "gestion_manual": false,
-      "gestion_manual_nota": "",
-      "ampliaciones": [],
-      "tabla": null,
       "id": 674,
       "entidad": "Htal Pirovano",
       "nro": "CM 427-4358",
@@ -236630,10 +236605,263 @@
       "mayor": "No",
       "zona": "Zona Norte",
       "agente": "Diego",
-      "etapa": "Pendiente",
-      "empate": "",
-      "pref": "",
-      "obs": "",
+      "etapa": "Comparativa",
+      "empate": "No",
+      "pref": "No",
+      "obs": "Hospital de CABA: sin empate técnico ni preferencia nacional, solo se marca el menor precio. Todos los precios con IVA incluido. Precios de ABLE: el Excel de la oferta y el cuadro de BAC coinciden (total $5.918.400). Sin pliego aparte: cruzado contra la descripción de cada renglón del cuadro; ABLE cumple en los 4. Resultado: ABLE gana los 4 renglones. R1 $1.250, le sigue Igaltex $1.289,46 (+3,16%); R2 $1.250, le sigue Igaltex $1.430,02 (+14,40%); R3 $1.250, le sigue Igaltex $1.289,46 (+3,16%); R5 $1.220, le sigue Igaltex $1.384,27 (+13,46%).",
+      "tabla": {
+        "oferentes": [
+          "ABLE S.A.",
+          "Covidien",
+          "Propato",
+          "Igaltex",
+          "Sedesa",
+          "Cardiomedic"
+        ],
+        "renglones": [
+          {
+            "reng": "1",
+            "cant": 1152,
+            "desc": "Sutura de Ácido Poliglicólico N° 3/0 con aguja de 25mm, 1/2 Círc., punta Redonda, hebra de 70cm - Marca Surgimax (Industria argentina)",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 1250,
+                "marca": "Surgimax",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Covidien",
+                "precio": 39658.96,
+                "marca": "V-LOC 180 VLOCL2145 (Origen: EE.UU.) obs. calibre 2-0 (pide 3/0), hebra 23 cm (pide 69-71), cotiza 144 u de 1152",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Propato",
+                "precio": 1590.93,
+                "marca": "CLYSTER APC08092302A4 obs. no declara aguja ni hebra",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": 1289.46,
+                "marca": "MEDONE (Origen: China)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": 2815.62,
+                "marca": "ETHICON J&J VICRYL PLUS XYVCP316H",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiomedic",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "2",
+            "cant": 2160,
+            "desc": "Sutura de Ácido Poliglicólico N° 1 con aguja de 40mm, 1/2 Círc., punta Redonda, hebra de 70cm - Marca Surgimax (Industria argentina)",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 1250,
+                "marca": "Surgimax",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Covidien",
+                "precio": 2342.56,
+                "marca": "DEXON 2710-01 (Origen: Brasil)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Propato",
+                "precio": 1627.75,
+                "marca": "CLYSTER APC08123002A4 obs. no declara aguja ni hebra",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": 1430.02,
+                "marca": "MEDONE (Origen: China) obs. aguja 37 mm (pide 39-41)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": 2839.47,
+                "marca": "ETHICON J&J VICRYL PLUS VCP353H",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiomedic",
+                "precio": 2733.32,
+                "marca": "ATRAMAT G4098-75 (Origen: México) obs. hebra 75 cm (pide 69-71)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "3",
+            "cant": 720,
+            "desc": "Sutura de Ácido Poliglicólico N° 4/0 con aguja de 25mm, 1/2 Círc., punta Redonda, hebra de 70cm - Marca Surgimax (Industria argentina)",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 1250,
+                "marca": "Surgimax",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Covidien",
+                "precio": 2722.5,
+                "marca": "DEXON 2410-40 (Origen: Brasil)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Propato",
+                "precio": 1590.93,
+                "marca": "CLYSTER APC08082302A4 obs. no declara aguja ni hebra",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": 1289.46,
+                "marca": "MEDONE (Origen: China)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": 2815.62,
+                "marca": "ETHICON J&J VICRYL PLUS VCP315H",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiomedic",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "5",
+            "cant": 720,
+            "desc": "Sutura de Ácido Poliglicólico N° 0 con aguja de 40mm, 1/2 Círc., punta Redonda, hebra de 70cm - Marca Surgimax (Industria argentina)",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 1220,
+                "marca": "Surgimax",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Covidien",
+                "precio": 2342.56,
+                "marca": "DEXON 2710-00 (Origen: Brasil)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Propato",
+                "precio": 1664.75,
+                "marca": "CLYSTER APC08113002A4 obs. no declara aguja ni hebra",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": 1384.27,
+                "marca": "MEDONE (Origen: China)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": 2878.78,
+                "marca": "ETHICON J&J VICRYL PLUS YVCP352H",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiomedic",
+                "precio": 3058.88,
+                "marca": "ATRAMAT G4091-75 (Origen: México) obs. hebra 75 cm (pide 69-71)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          }
+        ],
+        "notas": "Hospital de CABA: sin empate técnico ni preferencia nacional, solo se marca el menor precio. Todos los precios con IVA incluido. Precios de ABLE: el Excel de la oferta y el cuadro de BAC coinciden (total $5.918.400). Sin pliego aparte: cruzado contra la descripción de cada renglón del cuadro; ABLE cumple en los 4. Resultado: ABLE gana los 4 renglones. R1 $1.250, le sigue Igaltex $1.289,46 (+3,16%); R2 $1.250, le sigue Igaltex $1.430,02 (+14,40%); R3 $1.250, le sigue Igaltex $1.289,46 (+3,16%); R5 $1.220, le sigue Igaltex $1.384,27 (+13,46%)."
+      },
+      "preadj_fecha": "",
+      "preadj_empate_ok": "",
+      "preadj_pref_ok": "",
+      "gestion_pre": "",
+      "gestion_pre_resultado": "",
+      "adj_recibida": false,
+      "adj_fecha": "",
+      "adj_monto_able": 0,
+      "adj_resumen": "",
+      "adj_alertas": "",
+      "adj_tiene_alerta": false,
+      "gestion_post": "",
+      "gestion_post_resultado": "",
+      "oc": "Pendiente",
+      "oc_fecha": "",
+      "oc_alertas": "",
       "creado": "2026-12-23T20:30:28.849Z"
     },
     {
