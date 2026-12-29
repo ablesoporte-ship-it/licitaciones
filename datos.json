@@ -148815,7 +148815,7 @@
       },
       "id": 399,
       "entidad": "Htal Ntra Sra de Lujan",
-      "nro": "PA 135/",
+      "nro": "PA 135",
       "tipo": "Procedimiento Abreviado",
       "fecha": "2026-11-02",
       "monto": 1285960,
@@ -183028,9 +183028,9 @@
           "precio_able": 579,
           "marca": "Surgimax",
           "resultado": "no_adj",
-          "precio_siguiente": 785,
-          "ganador_sig": "ABLE S.A. (ALT 1)",
-          "motivo": "no_preadjudicado - se preadjudica la ALT 1 de ABLE"
+          "precio_siguiente": null,
+          "ganador_sig": null,
+          "motivo": "alternativa no preadjudicada - se evaluó la ALT 1 de ABLE, rechazada por precio excesivo"
         },
         {
           "reng": "15 ALT 1",
@@ -183038,10 +183038,10 @@
           "cant": 300,
           "precio_able": 785,
           "marca": "ABLE",
-          "resultado": "adj",
-          "precio_siguiente": 569.97,
-          "ganador_sig": "Max Continental S.A.",
-          "motivo": "preferencia_nac"
+          "resultado": "no_adj",
+          "precio_siguiente": null,
+          "ganador_sig": "Rechazado por precio excesivo (acta lo lista a $780); no se preadjudica a nadie",
+          "motivo": "precio_excesivo"
         },
         {
           "reng": "17",
@@ -183110,8 +183110,8 @@
           "motivo": "alternativa no preadjudicada - se preadjudica la oferta base"
         }
       ],
-      "gestion_pre": "Acta de preadjudicación modificada (11/12/2026): el hospital agregó el R8 a ABLE, que faltaba en la primera versión. ABLE: $11.139.720 en 15 renglones. Empate con Max Continental resuelto a favor de ABLE por origen nacional en R2, R12, R15, R20, R21. R15 se preadjudica la ALT 1 ($785, aguja recta 60 mm) en lugar de la base.",
-      "gestion_pre_resultado": "Ganado: 15 renglones $11.139.720 (R8 incorporado en el acta modificada)",
+      "gestion_pre": "Acta aprobada (11/12/2026). ABLE: $10.904.220 en 14 renglones. Empate con Max Continental resuelto a favor de ABLE por origen nacional en R2, R12, R20, R21. R15 ALT 1 rechazado por precio excesivo (antes figuraba preadjudicado).",
+      "gestion_pre_resultado": "Ganado: 14 renglones $10.904.220; R15 rechazado por precio excesivo",
       "gestion_post": "",
       "gestion_post_resultado": "",
       "adj_recibida": false,
@@ -230771,44 +230771,561 @@
       "creado": "2026-12-21T20:48:28.663Z"
     },
     {
+      "id": 655,
+      "entidad": "Htal Eurnekian",
+      "nro": "LP 24/",
+      "tipo": "Licitacion Privada",
+      "fecha": "2026-12-28",
+      "monto": 7028940,
+      "mayor": "Sí",
+      "zona": "Zona Sur",
+      "agente": "Noe",
+      "etapa": "Comparativa",
+      "empate": "Si",
+      "pref": "No",
+      "obs": "Todos los precios con IVA incluido. Armada desde la apertura escaneada (63 páginas) y el Anexo III de la LP 24/2026 (180 renglones). Oferentes en la apertura: Pharma Center, Unic, Electromedik, KFF, Synergya, EXSA, Acher, Electronplast, ABLE, Driplan, Bymed, Sondas y Catéteres, Aupres, Alfredo Omar Potenza (FAVE), Igaltex, Martorani, Corso Domingo Alberto, Flosan, Farmatec, Dealer Médica y Poggi, entre otros. La carta de ABLE (folio 10) coincide con el Excel de la oferta: total $10.403.940. ABLE cotiza 6 renglones base + 2 ALT 1 (cubrecalzado por par). Gana 1: R3. Monto base ABLE $7.028.940,00; ALT 1 $3.375.000,00. Empate técnico (≤2%): R106 ABLE $71,00 vs Martorani PEMED $69,90 (+1,57%); R110 ABLE $1.264,00 vs Martorani PHARMACARE $1.239,40 (+1,98%); R180 ABLE $71,00 vs Martorani PEMED $69,90 (+1,57%). Pierde: R4 vs Pharma Center $517 (campo 100x100 50 g SMS, +105,03%; Igaltex $1.099,53) y R122 vs Igaltex MEDONE (China) $38,77 (+49,52%; Martorani AURINCO $39,90, Farmatec LISFAR $42). Sin preferencia nacional: las diferencias superan el 10%. Cruce contra el Anexo III. R4 pide campo quirúrgico chico doble envoltura, TNT 45 g/m², 1 x 1 m: ABLE cotiza 90 x 90 cm SMS 45 g (medida menor que la del pliego); Pharma Center 100 x 100 50 g SMS; Igaltex SMS 45 1 x 1 m doble pouch ($1.099,53); Sondas y Catéteres polietileno doble envoltura 100 x 100 (no es TNT: obs., sin obj, igual es más caro que ABLE). R180 pide cubrecalzado con cintas ajustables e indicar par o unidad: ABLE cotiza con elástico (por unidad y ALT por par); Martorani PEMED no aclara par o unidad (se toma por unidad, $69,90); Pharma Center cotiza bota caña media con tiras por par ($267), cargada en la ALT 1 por par. R3, R106, R110 y R122 sin desvíos. Igaltex: la 1ra hoja llegó aparte (foto del 29/12); con las dos hojas su total de $25.468.935,20 cuadra. En la 1ra hoja cotiza R4 a $1.099,53 (campo SMS 45 1x1 m doble pouch estéril) y no cotiza R3. Corso Domingo Alberto presentó la planilla del pliego sin precio en R3, R4, R106, R110, R122 y R180. Origen: Martorani PHARMACARE (R3, R110) y PEMED (R106, R180), Pharma Center DPC y Farmatec (EURO, BLUEMED, LISFAR) no declaran origen: no se asume importado. Igaltex MEDONE es china; AURINCO es de Uruguay. Columnas: solo oferentes que cotizan algún renglón de ABLE. Zona Sur / Noé (el sobre lo llevó Noé).",
+      "tabla": {
+        "oferentes": [
+          "ABLE S.A.",
+          "Pharma Center",
+          "Martorani",
+          "Farmatec",
+          "Igaltex",
+          "Aupres",
+          "Sondas y Catéteres"
+        ],
+        "renglones": [
+          {
+            "reng": "3",
+            "cant": 600,
+            "desc": "Bolsa de ileostomía con desagote, de 1 pieza con aro recortable de 15 a 70 mm (contiene filtro) - Marca ABLE (Industria argentina)",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 1870,
+                "marca": "BIL.AT.1P.70 - ABLE",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Pharma Center",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": 2749.17,
+                "marca": "PHARMACARE",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Farmatec",
+                "precio": 2790,
+                "marca": "EURO",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Aupres",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sondas y Catéteres",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "4",
+            "cant": 2000,
+            "desc": "Campo quirúrgico estéril hemorrepelente de tela SMS de 45 grs, medida 90 cm x 90 cm, marca ArgentCare (industria nacional)",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 1060,
+                "marca": "CAMPO90x90E - ArgentCare",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Pharma Center",
+                "precio": 517,
+                "marca": "DPC - campo 100x100 50 g SMS",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Farmatec",
+                "precio": 2598,
+                "marca": "BLUEMED - doble envoltura 45 g 1x1 m",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": 1099.53,
+                "marca": "Campo SMS 45 1x1 m doble pouch estéril",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Aupres",
+                "precio": 2124,
+                "marca": "Campo chico doble envoltura TNT 45 g 1x1 m",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sondas y Catéteres",
+                "precio": 1730,
+                "marca": "TOMFAC-FIRTS 110 - obs. polietileno (pliego TNT) 100x100",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "106",
+            "cant": 10000,
+            "desc": "Cubrecalzado con elástico, descartable, no estéril, tela no tejida, no deslizable y resistente a la rasgadura, marca ArgentCare",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 71,
+                "marca": "CUBRE.1E.40.23.A - ArgentCare",
+                "bg_precio": "amarillo",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Pharma Center",
+                "precio": 98,
+                "marca": "DPC - cubrecalzado c/elástico",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": 69.9,
+                "marca": "PEMED",
+                "bg_precio": "amarillo",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Farmatec",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Aupres",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sondas y Catéteres",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "106 ALT 1",
+            "cant": 10000,
+            "desc": "Par de cubrecalzados con elástico, descartables, no estériles, tela no tejida, no deslizables y resistentes a la rasgadura, marca ArgentCare",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 135,
+                "marca": "CUBRE.1E.23.PAR - ABLE",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Pharma Center",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Farmatec",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Aupres",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sondas y Catéteres",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "110",
+            "cant": 1500,
+            "desc": "Bolsa de colostomía cerrada, 1 pieza con aro recortable de 15 a 70 mm (contiene filtro) - Marca ABLE (Industria argentina)",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 1264,
+                "marca": "BCO.CT.1P.70 - ABLE",
+                "bg_precio": "amarillo",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Pharma Center",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": 1239.4,
+                "marca": "PHARMACARE",
+                "bg_precio": "amarillo",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Farmatec",
+                "precio": 1698,
+                "marca": "EURO",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Aupres",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sondas y Catéteres",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "122",
+            "cant": 2000,
+            "desc": "Espátula de Ayre descartable por unidad - marca Able (industria argentina)",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 57.97,
+                "marca": "ESPA001 - ABLE",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Pharma Center",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": 39.9,
+                "marca": "AURINCO (Origen: Uruguay)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Farmatec",
+                "precio": 42,
+                "marca": "LISFAR",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": 38.77,
+                "marca": "MEDONE (Origen: China)",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Aupres",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sondas y Catéteres",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "180",
+            "cant": 15000,
+            "desc": "Cubrecalzado con elástico, descartable, no estéril, tela no tejida, no deslizable y resistente a la rasgadura, marca ArgentCare",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 71,
+                "marca": "CUBRE.1E.40.23.A - ArgentCare",
+                "bg_precio": "amarillo",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Pharma Center",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": 69.9,
+                "marca": "PEMED - no aclara par/unidad",
+                "bg_precio": "amarillo",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Farmatec",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Aupres",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sondas y Catéteres",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "180 ALT 1",
+            "cant": 15000,
+            "desc": "Par de cubrecalzados con elástico, descartables, no estériles, tela no tejida, no deslizables y resistentes a la rasgadura, marca ArgentCare",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 135,
+                "marca": "CUBRE.1E.23.PAR - ABLE",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Pharma Center",
+                "precio": 267,
+                "marca": "DPC - bota caña media c/tiras (par)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Martorani",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Farmatec",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Igaltex",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Aupres",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sondas y Catéteres",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          }
+        ],
+        "notas": "Todos los precios con IVA incluido. Armada desde la apertura escaneada (63 páginas) y el Anexo III de la LP 24/2026 (180 renglones). Oferentes en la apertura: Pharma Center, Unic, Electromedik, KFF, Synergya, EXSA, Acher, Electronplast, ABLE, Driplan, Bymed, Sondas y Catéteres, Aupres, Alfredo Omar Potenza (FAVE), Igaltex, Martorani, Corso Domingo Alberto, Flosan, Farmatec, Dealer Médica y Poggi, entre otros. La carta de ABLE (folio 10) coincide con el Excel de la oferta: total $10.403.940. ABLE cotiza 6 renglones base + 2 ALT 1 (cubrecalzado por par). Gana 1: R3. Monto base ABLE $7.028.940,00; ALT 1 $3.375.000,00. Empate técnico (≤2%): R106 ABLE $71,00 vs Martorani PEMED $69,90 (+1,57%); R110 ABLE $1.264,00 vs Martorani PHARMACARE $1.239,40 (+1,98%); R180 ABLE $71,00 vs Martorani PEMED $69,90 (+1,57%). Pierde: R4 vs Pharma Center $517 (campo 100x100 50 g SMS, +105,03%; Igaltex $1.099,53) y R122 vs Igaltex MEDONE (China) $38,77 (+49,52%; Martorani AURINCO $39,90, Farmatec LISFAR $42). Sin preferencia nacional: las diferencias superan el 10%. Cruce contra el Anexo III. R4 pide campo quirúrgico chico doble envoltura, TNT 45 g/m², 1 x 1 m: ABLE cotiza 90 x 90 cm SMS 45 g (medida menor que la del pliego); Pharma Center 100 x 100 50 g SMS; Igaltex SMS 45 1 x 1 m doble pouch ($1.099,53); Sondas y Catéteres polietileno doble envoltura 100 x 100 (no es TNT: obs., sin obj, igual es más caro que ABLE). R180 pide cubrecalzado con cintas ajustables e indicar par o unidad: ABLE cotiza con elástico (por unidad y ALT por par); Martorani PEMED no aclara par o unidad (se toma por unidad, $69,90); Pharma Center cotiza bota caña media con tiras por par ($267), cargada en la ALT 1 por par. R3, R106, R110 y R122 sin desvíos. Igaltex: la 1ra hoja llegó aparte (foto del 29/12); con las dos hojas su total de $25.468.935,20 cuadra. En la 1ra hoja cotiza R4 a $1.099,53 (campo SMS 45 1x1 m doble pouch estéril) y no cotiza R3. Corso Domingo Alberto presentó la planilla del pliego sin precio en R3, R4, R106, R110, R122 y R180. Origen: Martorani PHARMACARE (R3, R110) y PEMED (R106, R180), Pharma Center DPC y Farmatec (EURO, BLUEMED, LISFAR) no declaran origen: no se asume importado. Igaltex MEDONE es china; AURINCO es de Uruguay. Columnas: solo oferentes que cotizan algún renglón de ABLE. Zona Sur / Noé (el sobre lo llevó Noé)."
+      },
       "preadj_fecha": "",
       "preadj_empate_ok": "",
       "preadj_pref_ok": "",
-      "renglones_preadj": null,
       "gestion_pre": "",
       "gestion_pre_resultado": "",
-      "gestion_post": "",
-      "gestion_post_resultado": "",
       "adj_recibida": false,
       "adj_fecha": "",
       "adj_monto_able": 0,
       "adj_resumen": "",
       "adj_alertas": "",
       "adj_tiene_alerta": false,
+      "gestion_post": "",
+      "gestion_post_resultado": "",
       "oc": "Pendiente",
       "oc_fecha": "",
       "oc_alertas": "",
-      "adelanto": false,
-      "adelanto_monto": 0,
-      "adelanto_total_preadj": 0,
-      "adelanto_obs": "",
-      "gestion_manual": false,
-      "gestion_manual_nota": "",
-      "ampliaciones": [],
-      "tabla": null,
-      "id": 655,
-      "entidad": "Htal Eurnekian",
-      "nro": "LP 24",
-      "tipo": "Procedimiento Abreviado",
-      "fecha": "2026-12-28",
-      "monto": 7028940,
-      "mayor": "Sí",
-      "zona": "Zona Sur",
-      "agente": "Noe",
-      "etapa": "Pendiente",
-      "empate": "",
-      "pref": "",
-      "obs": "",
       "creado": "2026-12-22T17:17:08.466Z"
     },
     {
@@ -233009,47 +233526,6 @@
       "pref": "No",
       "obs": "Todos los precios con IVA incluido. R1: el pliego pide aguja 1/2 círculo punta cilíndrica. ABLE base ofrece punta redonda; Cardiopack ofrece aguja de 40 mm punta reforzada, calibre 1, 75 cm. R2: ABLE es el único oferente (Sedesa lista el renglón sin precio). Sedesa no cotiza precio en R2 y R3. Precios tomados de las ofertas escaneadas de cada oferente.",
       "creado": "2026-12-24T17:23:52.520Z"
-    },
-    {
-      "preadj_fecha": "",
-      "preadj_empate_ok": "",
-      "preadj_pref_ok": "",
-      "renglones_preadj": null,
-      "gestion_pre": "",
-      "gestion_pre_resultado": "",
-      "gestion_post": "",
-      "gestion_post_resultado": "",
-      "adj_recibida": false,
-      "adj_fecha": "",
-      "adj_monto_able": 0,
-      "adj_resumen": "",
-      "adj_alertas": "",
-      "adj_tiene_alerta": false,
-      "oc": "Pendiente",
-      "oc_fecha": "",
-      "oc_alertas": "",
-      "adelanto": false,
-      "adelanto_monto": 0,
-      "adelanto_total_preadj": 0,
-      "adelanto_obs": "",
-      "gestion_manual": false,
-      "gestion_manual_nota": "",
-      "ampliaciones": [],
-      "tabla": null,
-      "id": 678,
-      "entidad": "Htal Ntra Sra de Lujan",
-      "nro": "PA 12",
-      "tipo": "Procedimiento Abreviado",
-      "fecha": "2026-12-29",
-      "monto": 12214500,
-      "mayor": "Sí",
-      "zona": "Zona Oeste",
-      "agente": "Gonzalo",
-      "etapa": "Pendiente",
-      "empate": "",
-      "pref": "",
-      "obs": "",
-      "creado": "2026-12-24T17:27:37.795Z"
     },
     {
       "preadj_fecha": "",
@@ -238087,7 +238563,305 @@
       "adelanto_total_preadj": 0,
       "adelanto_obs": "",
       "ampliaciones": []
+    },
+    {
+      "id": 699,
+      "entidad": "Htal Ntra Sra de Lujan",
+      "nro": "PA 12",
+      "tipo": "Procedimiento Abreviado",
+      "fecha": "2026-12-29",
+      "monto": 42439500,
+      "mayor": "Sí",
+      "zona": "Zona Oeste",
+      "agente": "Gonzalo",
+      "etapa": "Comparativa",
+      "empate": "Si",
+      "pref": "No",
+      "obs": "Todos los precios con IVA incluido. Cruzada contra el Anexo III (PLIEG-2026-45251784, 8 renglones). Los totales de Martorani y Aupres cuadran con sus renglones. R4: empate con Martorani PEMED $69,90 por unidad (+1,57%). Martorani copia el texto del pliego (c/cintas ajustables) sin describir su producto; ABLE cotiza con elástico. Obs., sin (obj). R3: el pliego pide 4 tiras de sujeción; ABLE cotiza con elástico. Martorani copia el texto del pliego. R5: Martorani (obj) cotiza SMS 40 grs con puño elastizado; el pliego pide SMS 45 grs con puño de algodón elastizado. ABLE cumple. R8: Aupres (Biokit) repite la composición del pliego sin tela ni gramaje. La ALT 1 de ABLE no declara hemorrepelente ni gramaje. Monto base ABLE $42.439.500; total de la carta $43.384.500 (suma la ALT 1 del R4, no la del R8). Zona Oeste / Gonzalo (asumido).",
+      "tabla": {
+        "oferentes": [
+          "ABLE S.A.",
+          "Droguería Martorani",
+          "Aupres"
+        ],
+        "renglones": [
+          {
+            "reng": "3",
+            "cant": 15000,
+            "desc": "Barbijo quirúrgico descartable con elástico, hemorrepelente, tricapa y con triple tableado, marca ArgentCare",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 30.6,
+                "marca": "BQ - ArgentCare",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Droguería Martorani",
+                "precio": 42.9,
+                "marca": "DIYA - obs. texto del pliego",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Aupres",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "4",
+            "cant": 7000,
+            "desc": "Cubrecalzado con elástico, descartable, no estéril, con tela no tejida, no deslizable y resistente a las rasgadura, marca ArgentCare",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 71,
+                "marca": "CUBRE.1E.40.23.A - ArgentCare",
+                "bg_precio": "amarillo",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Droguería Martorani",
+                "precio": 69.9,
+                "marca": "PEMED - por unidad, obs. texto del pliego",
+                "bg_precio": "amarillo",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Aupres",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "4 ALT 1",
+            "cant": 7000,
+            "desc": "Par de cubrecalzados con elástico, descartables, no estériles, con tela no tejida, no deslizables y resistentes a las rasgaduras, marca ArgentCare",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 135,
+                "marca": "CUBRE.1E.23.PAR - ArgentCare",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Droguería Martorani",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Aupres",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "5",
+            "cant": 6000,
+            "desc": "Camisolín no estéril, hemorrepelente tela SMS de 45 grs., descartable, desde cuello hasta debajo de las rodillas, manga larga, c/tiras de ajuste en cuello y cintura, con puños de algodón, ajustables en muñeca - marca ArgentCare",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 1295,
+                "marca": "C.SMS.120.ALG.45.A - ArgentCare",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Droguería Martorani",
+                "precio": 1395.95,
+                "marca": "PEMED (obj) SMS 40 grs ≠ pliego 45, puño elastizado",
+                "bg_precio": "obj",
+                "bg_marca": "",
+                "obj": true
+              },
+              {
+                "oferente": "Aupres",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "6",
+            "cant": 10000,
+            "desc": "Cofia descartable elastizada, marca ArgentCare",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 32.5,
+                "marca": "COFIA.2E.12 - ArgentCare",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Droguería Martorani",
+                "precio": 39.9,
+                "marca": "PEMED",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Aupres",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "7",
+            "cant": 300,
+            "desc": "Camisolín no estéril, hemorrepelente tela SMS de 45 grs., descartable, desde cuello hasta debajo de las rodillas, manga larga, c/tiras de ajuste en cuello y cintura, con puños de algodón, ajustables en muñeca - marca ArgentCare",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 1295,
+                "marca": "C.SMS.120.ALG.45.A - ArgentCare",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Droguería Martorani",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Aupres",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "8",
+            "cant": 1500,
+            "desc": "Equipo de cirugía hemorrepelente de tela SMS de 45 grs, descartable, estéril, que contiene 4 camisolines, 2 campos grandes, 2 campos medianos, 2 campos chicos y un cubre mesa de PE, marca ArgentCare",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 22000,
+                "marca": "EQ.CE.004 - ArgentCare",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Droguería Martorani",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Aupres",
+                "precio": 23800,
+                "marca": "BIOKIT - obs. texto del pliego, sin tela",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "8 ALT 1",
+            "cant": 1500,
+            "desc": "Equipo de cirugía estéril uso cirugía mayor, descartable, de tela SMS: 4 camisolines c/puño de algodón, 2 campos grandes, 2 medianos, 2 chicos y 1 cubre mesa de cirugía de polietileno - Marca ArgentCare",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 20150,
+                "marca": "EQ.CE - ArgentCare",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Droguería Martorani",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Aupres",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          }
+        ],
+        "notas": "Todos los precios con IVA incluido. Cruzada contra el Anexo III (PLIEG-2026-45251784, 8 renglones). Los totales de Martorani y Aupres cuadran con sus renglones. R4: empate con Martorani PEMED $69,90 por unidad (+1,57%). Martorani copia el texto del pliego (c/cintas ajustables) sin describir su producto; ABLE cotiza con elástico. Obs., sin (obj). R3: el pliego pide 4 tiras de sujeción; ABLE cotiza con elástico. Martorani copia el texto del pliego. R5: Martorani (obj) cotiza SMS 40 grs con puño elastizado; el pliego pide SMS 45 grs con puño de algodón elastizado. ABLE cumple. R8: Aupres (Biokit) repite la composición del pliego sin tela ni gramaje. La ALT 1 de ABLE no declara hemorrepelente ni gramaje. Monto base ABLE $42.439.500; total de la carta $43.384.500 (suma la ALT 1 del R4, no la del R8). Zona Oeste / Gonzalo (asumido)."
+      },
+      "preadj_fecha": "",
+      "preadj_empate_ok": "",
+      "preadj_pref_ok": "",
+      "gestion_pre": "",
+      "gestion_pre_resultado": "",
+      "adj_recibida": false,
+      "adj_fecha": "",
+      "adj_monto_able": 0,
+      "adj_resumen": "",
+      "adj_alertas": "",
+      "adj_tiene_alerta": false,
+      "gestion_post": "",
+      "gestion_post_resultado": "",
+      "oc": "Pendiente",
+      "oc_fecha": "",
+      "oc_alertas": "",
+      "creado": "2026-12-29T14:42:59.948Z"
     }
   ],
-  "nextId": 699
+  "nextId": 700
 }
