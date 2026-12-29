@@ -230812,44 +230812,286 @@
       "creado": "2026-12-22T17:17:08.466Z"
     },
     {
-      "preadj_fecha": "",
-      "preadj_empate_ok": "",
-      "preadj_pref_ok": "",
-      "renglones_preadj": null,
-      "gestion_pre": "",
-      "gestion_pre_resultado": "",
-      "gestion_post": "",
-      "gestion_post_resultado": "",
-      "adj_recibida": false,
-      "adj_fecha": "",
-      "adj_monto_able": 0,
-      "adj_resumen": "",
-      "adj_alertas": "",
-      "adj_tiene_alerta": false,
-      "oc": "Pendiente",
-      "oc_fecha": "",
-      "oc_alertas": "",
-      "adelanto": false,
-      "adelanto_monto": 0,
-      "adelanto_total_preadj": 0,
-      "adelanto_obs": "",
-      "gestion_manual": false,
-      "gestion_manual_nota": "",
-      "ampliaciones": [],
-      "tabla": null,
       "id": 656,
       "entidad": "Htal Guemes",
-      "nro": "PA 31",
+      "nro": "PA 31/",
       "tipo": "Procedimiento Abreviado",
       "fecha": "2026-12-29",
       "monto": 41100000,
       "mayor": "Sí",
       "zona": "Zona Oeste",
       "agente": "Gonzalo",
-      "etapa": "Pendiente",
-      "empate": "",
-      "pref": "",
-      "obs": "",
+      "etapa": "Comparativa",
+      "empate": "No",
+      "pref": "No",
+      "obs": "Todos los precios con IVA incluido. Armada desde la apertura escaneada (ABLE, Pharma Center, Live In BA / Healthy Lab y Somed Médica) y cruzada contra el Anexo III (renglón único: camisolín SMS 30 g/m², no hemorrepelente, puños de algodón elastizados). Los totales de los cuatro oferentes cuadran con sus renglones. R1: gana Somed Médica $603 (T/EBANO ó GRECIA, dos marcas, sin origen declarado). ABLE $685 queda +13,60%, sin color. Desvíos de ABLE: la base y la ALT 1 no declaran tela (por código, SP 30 y SP 20 grs) y son con puño de elástico; la ALT 2 es SMS 30 pero hemorrepelente y con puño de elástico (el pliego pide no hemorrepelente y puños de algodón). Healthy Lab (Live In BA, nacional) copia el texto del pliego en la base y en sus alternativas. Somed cotiza sobre el Anexo IV con la descripción del pliego. Alternativas de la competencia en filas aparte: Pharma Center $676 (puño elástico, sin tela ni gramaje); Healthy Lab ALT 1 SSMMS $735,62 y ALT 2 uso paciente $674,24. Monto base ABLE $41.100.000; total de la carta con ALT $124.500.000. Zona Oeste / Gonzalo (asumido).",
+      "tabla": {
+        "oferentes": [
+          "ABLE S.A.",
+          "Pharma Center",
+          "Live In BA (Healthy Lab)",
+          "Somed Médica"
+        ],
+        "renglones": [
+          {
+            "reng": "1",
+            "cant": 60000,
+            "desc": "Camisolín no estéril, no hemorrepelente de 30 grs, descartable, desde cuello hasta debajo de las rodillas, manga larga, c/tiras de ajuste en cuello y cintura, con puños de elástico - marca ArgentCare",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 685,
+                "marca": "CN.OSP.100.EL.30.A - ArgentCare",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Pharma Center",
+                "precio": 1053,
+                "marca": "DPC - SMS 30 grs puño morley",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Live In BA (Healthy Lab)",
+                "precio": 836.84,
+                "marca": "HEALTHY LAB - copia texto del pliego (Origen: Nacional)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Somed Médica",
+                "precio": 603,
+                "marca": "T/EBANO ó GRECIA",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "1 ALT 1",
+            "cant": 60000,
+            "desc": "Camisolín no estéril, no hemorrepelente de 20 grs, descartable, manga larga, c/tiras de ajuste en cuello y cintura, con puños de elástico - marca ArgentCare",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 595,
+                "marca": "C.OSP.110.ELA.20.A - ArgentCare",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Pharma Center",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Live In BA (Healthy Lab)",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Somed Médica",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "1 ALT 2",
+            "cant": 60000,
+            "desc": "Camisolín no estéril, hemorrepelente, tela SMS de 30 grs, descartable, manga larga, c/tiras de ajuste en cuello y cintura, con puños de elástico - marca ArgentCare",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 795,
+                "marca": "CN.SMS.120.EL.30.A - ArgentCare",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Pharma Center",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Live In BA (Healthy Lab)",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Somed Médica",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "1 ALT Pharma Center",
+            "cant": 60000,
+            "desc": "Camisolín descartable largo puño elástico - DPC (alternativa de Pharma Center)",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Pharma Center",
+                "precio": 676,
+                "marca": "DPC - largo puño elástico (ALT)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Live In BA (Healthy Lab)",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Somed Médica",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "1 ALT 1 Healthy Lab",
+            "cant": 60000,
+            "desc": "Camisolín SSMMS uso general 30 grs - Healthy Lab (alternativa 1 de Live In BA)",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Pharma Center",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Live In BA (Healthy Lab)",
+                "precio": 735.62,
+                "marca": "HEALTHY LAB - SSMMS uso general (ALT 1)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Somed Médica",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "1 ALT 2 Healthy Lab",
+            "cant": 60000,
+            "desc": "Camisolín uso paciente genérico 30 grs - Healthy Lab (alternativa 2 de Live In BA)",
+            "es_alt": true,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Pharma Center",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Live In BA (Healthy Lab)",
+                "precio": 674.24,
+                "marca": "HEALTHY LAB - uso paciente genérico (ALT 2)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Somed Médica",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          }
+        ],
+        "notas": "Todos los precios con IVA incluido. Armada desde la apertura escaneada (ABLE, Pharma Center, Live In BA / Healthy Lab y Somed Médica) y cruzada contra el Anexo III (renglón único: camisolín SMS 30 g/m², no hemorrepelente, puños de algodón elastizados). Los totales de los cuatro oferentes cuadran con sus renglones. R1: gana Somed Médica $603 (T/EBANO ó GRECIA, dos marcas, sin origen declarado). ABLE $685 queda +13,60%, sin color. Desvíos de ABLE: la base y la ALT 1 no declaran tela (por código, SP 30 y SP 20 grs) y son con puño de elástico; la ALT 2 es SMS 30 pero hemorrepelente y con puño de elástico (el pliego pide no hemorrepelente y puños de algodón). Healthy Lab (Live In BA, nacional) copia el texto del pliego en la base y en sus alternativas. Somed cotiza sobre el Anexo IV con la descripción del pliego. Alternativas de la competencia en filas aparte: Pharma Center $676 (puño elástico, sin tela ni gramaje); Healthy Lab ALT 1 SSMMS $735,62 y ALT 2 uso paciente $674,24. Monto base ABLE $41.100.000; total de la carta con ALT $124.500.000. Zona Oeste / Gonzalo (asumido)."
+      },
+      "preadj_fecha": "",
+      "preadj_empate_ok": "",
+      "preadj_pref_ok": "",
+      "gestion_pre": "",
+      "gestion_pre_resultado": "",
+      "adj_recibida": false,
+      "adj_fecha": "",
+      "adj_monto_able": 0,
+      "adj_resumen": "",
+      "adj_alertas": "",
+      "adj_tiene_alerta": false,
+      "gestion_post": "",
+      "gestion_post_resultado": "",
+      "oc": "Pendiente",
+      "oc_fecha": "",
+      "oc_alertas": "",
       "creado": "2026-12-22T17:17:08.529Z"
     },
     {
@@ -231682,7 +231924,7 @@
       "oc_alertas": "",
       "adelanto": false,
       "adelanto_monto": 0,
-      "adelanto_total_preadj": 0,
+      "adelanto_total_preadj": 21895500,
       "adelanto_obs": "",
       "gestion_manual": false,
       "gestion_manual_nota": "",
@@ -231982,7 +232224,7 @@
       },
       "id": 665,
       "entidad": "Htal Oñativia",
-      "nro": "PA 29/",
+      "nro": "PA 29",
       "tipo": "Procedimiento Abreviado",
       "fecha": "2026-12-23",
       "monto": 21909000,
