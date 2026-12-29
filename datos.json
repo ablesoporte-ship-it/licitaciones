@@ -232888,31 +232888,6 @@
       ]
     },
     {
-      "preadj_fecha": "",
-      "preadj_empate_ok": "",
-      "preadj_pref_ok": "",
-      "renglones_preadj": null,
-      "gestion_pre": "",
-      "gestion_pre_resultado": "",
-      "gestion_post": "",
-      "gestion_post_resultado": "",
-      "adj_recibida": false,
-      "adj_fecha": "",
-      "adj_monto_able": 0,
-      "adj_resumen": "",
-      "adj_alertas": "",
-      "adj_tiene_alerta": false,
-      "oc": "Pendiente",
-      "oc_fecha": "",
-      "oc_alertas": "",
-      "adelanto": false,
-      "adelanto_monto": 0,
-      "adelanto_total_preadj": 0,
-      "adelanto_obs": "",
-      "gestion_manual": false,
-      "gestion_manual_nota": "",
-      "ampliaciones": [],
-      "tabla": null,
       "id": 661,
       "entidad": "Htal Muñiz",
       "nro": "CD 423-4330",
@@ -232922,10 +232897,823 @@
       "mayor": "Sí",
       "zona": "Zona Norte",
       "agente": "Diego",
-      "etapa": "Pendiente",
-      "empate": "",
-      "pref": "",
-      "obs": "",
+      "etapa": "Comparativa",
+      "empate": "No",
+      "pref": "No",
+      "obs": "Hospital de CABA: sin empate técnico ni preferencia nacional, solo se marca el menor precio. Todos los precios con IVA incluido (el cuadro de BAC da un solo precio unitario en ARS por oferente). Armada desde el cuadro comparativo de BAC del proceso 423-4330-CME26 (EX-2026-55777840- -GCABA-HIFJM, adquisición de suturas), apertura 29/12/2026 10:00. ABLE figura como Suturas Argentinas SRL y cotiza R1 a R13 y R21;   Medidas: R4 pide hebra 44-46 cm; ABLE y Cardiopack cotizan 75 cm. R3: Cardiopack aguja 24 mm y hebra 75 cm (pide 25-27 mm y 44-46 cm), ABLE cumple. R7: Cardiopack punta reforzada 36 mm y hebra 75 cm (pide 69-71). R8: Cardiopack dice 75 cm en el título y 45 cm en el texto (pide 69-71), ABLE 70 cm cumple. R13: pide aguja 13-15 mm y hebra 70-75 cm; ABLE cotiza 17 mm y 75 cm; Tagum, Covidien y Sedesa hebra 60 cm. R1: Covidien punta cortante convencional (pide corte invertido). Cantidades parciales de la competencia: Covidien R11 96 de 108 y R12 108 de 180; Sedesa R12 168 de 180. Resultado: ABLE gana R1, R2, R3, R4, R5, R6, R9, R10, R11, R12, R13, R21. Pierde R7 vs Cardiopack $1.201,53 (+4,03%); R8 vs Cardiopack $1.201,53 (+0,29%). R3 y R4: ABLE $580 contra Cardiopack $580,80. Monto ABLE $7.714.260. ",
+      "tabla": {
+        "oferentes": [
+          "ABLE S.A.",
+          "Cirugía Argentina",
+          "Covidien",
+          "Dispromed",
+          "Sedesa",
+          "Cardiopack"
+        ],
+        "renglones": [
+          {
+            "reng": "1",
+            "cant": 4032,
+            "desc": "Sutura de Nylon Monofilamento N° 2/0 con aguja de 60mm, recta, punta Rev. cort., hebra de 75cm - Marca Surgimax (Industria argentina)",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 575,
+                "marca": "Surgimax",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cirugía Argentina",
+                "precio": 1222,
+                "marca": "TAGUM NN1119.K* (Origen: Perú)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Covidien",
+                "precio": 1664.96,
+                "marca": "MONOSOF/SURGILON NP69320E (Origen: Brasil) obs. punta cortante convencional (pide corte invertido)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Dispromed",
+                "precio": 1500,
+                "marca": "SUTUMED NN 628",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": 1636.6,
+                "marca": "ETHICON J&J ETHILON 628H",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "2",
+            "cant": 360,
+            "desc": "Sutura de Nylon Monofilamento N° 3/0 con aguja de 60mm, recta, punta Rev. cort., hebra de 75cm - Marca Surgimax (Industria argentina)",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 580,
+                "marca": "Surgimax",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cirugía Argentina",
+                "precio": 1222,
+                "marca": "TAGUM NN1019.K* (Origen: Perú)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Covidien",
+                "precio": 1664.96,
+                "marca": "MONOSOF/SURGILON NP69330E (Origen: Brasil)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Dispromed",
+                "precio": 1500,
+                "marca": "SUTUMED NN 627",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": 1636.6,
+                "marca": "ETHICON J&J ETHILON 627H",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "3",
+            "cant": 360,
+            "desc": "Sutura de Nylon Monofilamento N° 2/0 con aguja de 26mm, 3/8 círc., punta Rev. cort., hebra de 45cm - Marca Surgimax (Industria argentina)",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 580,
+                "marca": "Surgimax",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cirugía Argentina",
+                "precio": 1222,
+                "marca": "TAGUM NN1125.G* (Origen: Perú)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Covidien",
+                "precio": 1664.96,
+                "marca": "MONOSOF/SURGILON NP44320 (Origen: Brasil)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Dispromed",
+                "precio": 1550,
+                "marca": "SUTUMED NN 164",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": 1706.78,
+                "marca": "ETHICON J&J ETHILON 164T",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack",
+                "precio": 580.8,
+                "marca": "SURGIKAL (Origen: India) obs. aguja 24 mm y hebra 75 cm (pide 25-27 mm y 44-46 cm)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "4",
+            "cant": 360,
+            "desc": "Sutura de Nylon Monofilamento N° 3/0 con aguja de 24mm, 3/8 círc., punta Rev. cort., hebra de 75cm - Marca Surgimax (Industria argentina)",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 580,
+                "marca": "Surgimax",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cirugía Argentina",
+                "precio": 1222,
+                "marca": "TAGUM NN1025.G* (Origen: Perú)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Covidien",
+                "precio": 1664.96,
+                "marca": "MONOSOF/SURGILON NP44330 (Origen: Brasil)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Dispromed",
+                "precio": 1530,
+                "marca": "SUTUMED NN 163",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": 1706.78,
+                "marca": "ETHICON J&J ETHILON 163T",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack",
+                "precio": 580.8,
+                "marca": "SURGIKAL (Origen: India) obs. hebra 75 cm (pide 44-46 cm), igual que ABLE",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "5",
+            "cant": 360,
+            "desc": "Sutura de Nylon Monofilamento N° 4/0 con aguja de 20mm, 3/8 círc., punta Rev. cort., hebra de 45cm - Marca Surgimax (Industria argentina)",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 580,
+                "marca": "Surgimax",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cirugía Argentina",
+                "precio": 1222,
+                "marca": "TAGUM NN0924.G* (Origen: Perú)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Covidien",
+                "precio": 1664.96,
+                "marca": "MONOSOF/SURGILON NP43340 (Origen: Brasil)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Dispromed",
+                "precio": 1540,
+                "marca": "SUTUMED NN 14502",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": 1706.78,
+                "marca": "ETHICON J&J ETHILON 14502T",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "6",
+            "cant": 612,
+            "desc": "Sutura de Ácido Poliglicólico N° 1 con aguja de 50mm, 1/2 Círc., punta Redonda, hebra de 90cm - Marca ABLE (Industria argentina",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 1335,
+                "marca": "ABLE",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cirugía Argentina",
+                "precio": 3185,
+                "marca": "TAGUM GL1446.L* (Origen: Perú) obs. con clorhexidina, no triclosan",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Covidien",
+                "precio": 2934.25,
+                "marca": "DEXON 281001 (Origen: Brasil) obs. cotiza como alternativa, sin triclosan",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Dispromed",
+                "precio": 3100,
+                "marca": "SUTUMED PA 371",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": 3758.84,
+                "marca": "ETHICON J&J VICRYL PLUS XYVCP371H",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "7",
+            "cant": 612,
+            "desc": "Sutura de Ácido Poliglicólico N° 1 con aguja de 50mm, 1/2 Círc., punta Redonda, hebra de 90cm - Marca ABLE (Industria argentina",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 1250,
+                "marca": "ABLE (en BAC figura N° 1, 50 mm, 90 cm)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cirugía Argentina",
+                "precio": 2820,
+                "marca": "TAGUM GL1317.J* (Origen: Perú) obs. con clorhexidina, no triclosan",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Covidien",
+                "precio": 2073.94,
+                "marca": "DEXON 861000 (Origen: Brasil) obs. cotiza como alternativa, sin triclosan",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Dispromed",
+                "precio": 2880,
+                "marca": "SUTUMED PA 340",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": 2815.62,
+                "marca": "ETHICON J&J VICRYL PLUS XYVCP340H",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack",
+                "precio": 1201.53,
+                "marca": "SURGIKAL (Origen: India) obs. punta reforzada, hebra 75 cm (pide 69-71 cm), sin triclosan",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "8",
+            "cant": 1080,
+            "desc": "Sutura de Ácido Poliglicólico N° 2/0 con aguja de 25mm, 1/2 Círc., punta Redonda, hebra de 70cm - Marca Surgimax (Industria argentina)",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 1205,
+                "marca": "Surgimax",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cirugía Argentina",
+                "precio": 2680,
+                "marca": "TAGUM GL1115.J* (Origen: Perú) obs. con clorhexidina, no triclosan",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Covidien",
+                "precio": 2722.5,
+                "marca": "DEXON 2410-20 (Origen: Brasil) obs. cotiza como alternativa, sin triclosan",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Dispromed",
+                "precio": 2880,
+                "marca": "SUTUMED PA 317",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": 2815.62,
+                "marca": "ETHICON J&J VICRYL PLUS XYVCP317H",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack",
+                "precio": 1201.53,
+                "marca": "SURGIKAL (Origen: India) obs. hebra 45/75 cm (pide 69-71 cm), sin triclosan",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "9",
+            "cant": 72,
+            "desc": "Sutura de Ácido Poliglicólico N° 3/0 con aguja de 25mm, 1/2 Círc., punta Redonda, hebra de 70cm - Marca Surgimax (Industria argentina) — ABLE cotiza 72 u de las 720 pedidas",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 1205,
+                "marca": "Surgimax (cotiza 72 u de 720)",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cirugía Argentina",
+                "precio": 2680,
+                "marca": "TAGUM GL1015.J* (Origen: Perú) obs. con clorhexidina, no triclosan",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Covidien",
+                "precio": 2722.5,
+                "marca": "DEXON 241030 (Origen: Brasil) obs. cotiza como alternativa, sin triclosan",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Dispromed",
+                "precio": 2880,
+                "marca": "SUTUMED PA 316",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": 2815.62,
+                "marca": "ETHICON J&J VICRYL PLUS XYVCP316H",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "10",
+            "cant": 108,
+            "desc": "Sutura de Polipropileno N° 1 con aguja de 35mm, 1/2 Círc., punta Redonda, hebra de 75cm - Marca Able (Industria argentina)",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 1600,
+                "marca": "ABLE",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cirugía Argentina",
+                "precio": 2620,
+                "marca": "TAGUM PP1417.K* (Origen: Perú)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Covidien",
+                "precio": 5770.49,
+                "marca": "SURGIPRO CP-425 (Origen: EE.UU./Rep. Dominicana)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Dispromed",
+                "precio": 4100,
+                "marca": "SUTUMED PP 8425",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": 4269.76,
+                "marca": "ETHICON J&J PROLENE 8425H",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "11",
+            "cant": 108,
+            "desc": "Sutura de Polipropileno N° 1 con aguja de 65mm, 1/2 Círc., punta Redonda, hebra de 150cm - Marca ABLE (Industria argentina)",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 2160,
+                "marca": "ABLE",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cirugía Argentina",
+                "precio": 7985,
+                "marca": "TAGUM PP1489.P* (Origen: Perú)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Covidien",
+                "precio": 14672.46,
+                "marca": "SURGIPRO CP-824 (Origen: EE.UU./Rep. Dominicana) (cotiza 96 u de 108)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Dispromed",
+                "precio": 8460,
+                "marca": "SUTUMED PP 1489P",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": 8129.66,
+                "marca": "ETHICON J&J PROLENE 8824G",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "12",
+            "cant": 180,
+            "desc": "Sutura de Polipropileno N° 0 con aguja de 40mm, 1/2 Círc., punta Redonda, hebra de 75cm - Marca Surgimax (Industria argentina)",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 1500,
+                "marca": "Surgimax",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cirugía Argentina",
+                "precio": 2370,
+                "marca": "TAGUM PP1318.K* (Origen: Perú)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Covidien",
+                "precio": 5770.49,
+                "marca": "SURGIPRO CP-434 (Origen: EE.UU./Rep. Dominicana) (cotiza 108 u de 180)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Dispromed",
+                "precio": 4100,
+                "marca": "SUTUMED PP 8434",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": 4269.76,
+                "marca": "ETHICON J&J PROLENE 8434T (cotiza 168 u de 180)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "13",
+            "cant": 72,
+            "desc": "Sutura de Polipropileno N° 5/0 con doble aguja de 17mm, 1/2 Círc., punta Redonda, hebra de 75cm - Marca ABLE (Industria argentina)",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 3200,
+                "marca": "ABLE",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cirugía Argentina",
+                "precio": 5785,
+                "marca": "TAGUM PP0845ZI* (Origen: Perú) obs. hebra 60 cm, cotiza como alternativa",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Covidien",
+                "precio": 7702.86,
+                "marca": "SURGIPRO VP-205-X (Origen: EE.UU./Rep. Dominicana) obs. hebra 60 cm",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Dispromed",
+                "precio": 5800,
+                "marca": "SUTUMED PP 9556",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": 9870.12,
+                "marca": "ETHICON J&J PROLENE 8554H obs. hebra 60 cm",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          },
+          {
+            "reng": "21",
+            "cant": 360,
+            "desc": "Sutura de Ácido Poliglicólico N° 2 con aguja de 40mm, 1/2 Círc., punta Rev. Cort., hebra de 70cm - Marca ABLE (Industria argentina)",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 1900,
+                "marca": "ABLE",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cirugía Argentina",
+                "precio": 2870,
+                "marca": "TAGUM GS1510.J* (Origen: Perú)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Covidien",
+                "precio": 2624.49,
+                "marca": "DEXON 571002 (Origen: Brasil)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Dispromed",
+                "precio": 2800,
+                "marca": "SUTUMED AG 536",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": 4098.51,
+                "marca": "ETHICON J&J VICRYL J536H",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Cardiopack",
+                "precio": null,
+                "marca": "",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          }
+        ],
+        "notas": "Hospital de CABA: sin empate técnico ni preferencia nacional, solo se marca el menor precio. Todos los precios con IVA incluido (el cuadro de BAC da un solo precio unitario en ARS por oferente). Armada desde el cuadro comparativo de BAC del proceso 423-4330-CME26 (EX-2026-55777840- -GCABA-HIFJM, adquisición de suturas), apertura 29/12/2026 10:00. ABLE figura como Suturas Argentinas SRL y cotiza R1 a R13 y R21; en columnas van solo los que cotizan alguno de esos renglones. Precios de ABLE: se usan los del cuadro de BAC (total $7.714.260, igual al monto cargado en el dashboard). El Excel de la oferta de ABLE (total $14.421.528 con ALT) tiene otros precios en R1 ($604 vs $575 en BAC), R2 a R5 ($604 vs $580), R10 ($1.500 vs $1.600), R13 ($2.415 vs $3.200) y R21 ($1.824 vs $1.900), y ALT 1 marca ABLE en R1-R5 y R7-R9 que en BAC no figuran (cada oferente tiene una sola opción). R7: en BAC la descripción de ABLE es la de R6 (Ácido Poliglicólico N° 1, aguja 50 mm, hebra 90 cm) con precio $1.250, que es el de la base Surgimax N° 0 35 mm del Excel. El pliego pide calibre 0, aguja 35-37 mm, hebra 69-71 cm: el hospital puede leerla como fuera de pliego. R9: ABLE cotiza 72 unidades de las 720 pedidas (así en BAC y en el Excel). Monto R9: 72 × $1.205 = $86.760. Sin pliego aparte: las ofertas se cruzaron contra la descripción técnica de cada renglón del cuadro. R6 a R9 piden ácido poliglicólico o poliglactina impregnada en triclosan: ABLE (Surgimax/ABLE) no lo declara; Cirugía Argentina (Tagum) cotiza con clorhexidina; Covidien cotiza Dexon sin triclosan como alternativa; Cardiopack Poliglyd sin triclosan; Sedesa (Vicryl Plus) sí. Va como obs., sin (obj). Medidas: R4 pide hebra 44-46 cm; ABLE y Cardiopack cotizan 75 cm. R3: Cardiopack aguja 24 mm y hebra 75 cm (pide 25-27 mm y 44-46 cm), ABLE cumple. R7: Cardiopack punta reforzada 36 mm y hebra 75 cm (pide 69-71). R8: Cardiopack dice 75 cm en el título y 45 cm en el texto (pide 69-71), ABLE 70 cm cumple. R13: pide aguja 13-15 mm y hebra 70-75 cm; ABLE cotiza 17 mm y 75 cm; Tagum, Covidien y Sedesa hebra 60 cm. R1: Covidien punta cortante convencional (pide corte invertido). Todo como obs., sin (obj), como en Teodoro Álvarez y Santojanni. Cantidades parciales de la competencia: Covidien R11 96 de 108 y R12 108 de 180; Sedesa R12 168 de 180. Origen: Tagum Perú, Covidien Brasil (nylon y Dexon) y EE.UU./Rep. Dominicana (Surgipro), Surgikal India; Sutumed (Dispromed) y Ethicon (Sedesa) no declaran origen. Resultado: ABLE gana R1, R2, R3, R4, R5, R6, R9, R10, R11, R12, R13, R21. Pierde R7 vs Cardiopack $1.201,53 (+4,03%); R8 vs Cardiopack $1.201,53 (+0,29%). R3 y R4: ABLE $580 contra Cardiopack $580,80. Monto ABLE $7.714.260. Resto del cuadro (ABLE no cotiza): R14 a R20 y R22."
+      },
+      "preadj_fecha": "",
+      "preadj_empate_ok": "",
+      "preadj_pref_ok": "",
+      "gestion_pre": "",
+      "gestion_pre_resultado": "",
+      "adj_recibida": false,
+      "adj_fecha": "",
+      "adj_monto_able": 0,
+      "adj_resumen": "",
+      "adj_alertas": "",
+      "adj_tiene_alerta": false,
+      "gestion_post": "",
+      "gestion_post_resultado": "",
+      "oc": "Pendiente",
+      "oc_fecha": "",
+      "oc_alertas": "",
       "creado": "2026-12-22T23:37:04.716Z"
     },
     {
