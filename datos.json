@@ -224563,44 +224563,95 @@
       "creado": "2026-12-19T10:56:04.868Z"
     },
     {
+      "id": 642,
+      "entidad": "Htal Udaondo",
+      "nro": "CD 439-1475",
+      "tipo": "Directa",
+      "fecha": "2026-12-28",
+      "monto": 1692000,
+      "mayor": "No",
+      "zona": "Zona Norte",
+      "agente": "Diego",
+      "etapa": "Comparativa",
+      "empate": "No",
+      "pref": "No",
+      "obs": "Hospital de CABA: sin empate técnico ni preferencia nacional, solo se marca el menor precio. Todos los precios con IVA incluido (el cuadro de BAC da un solo precio unitario en ARS por oferente). Armada desde el cuadro comparativo de BAC del proceso 439-1475-CDI26 (EX-2026-55474864- -GCABA-HBU, insumos para Dpto. Cirugía, Emergencias, Farmacia y Morgue), apertura 28/12/2026 10:00, y la oferta de ABLE (figura como Suturas Argentinas SRL). Sin pliego aparte: la oferta se cruzó contra la descripción del renglón 4 del cuadro. ABLE solo cotiza R4; en columnas van solo los que cotizan R4. R4 pliego: bolsa para ileostomía drenable, con abertura inferior con cierre, filtro para gases y aro de fijación autoadhesivo con goma Karaya o hidrocoloide. Diámetro interno de la boca de 39,00 a 41,00 mm. Modelo: de 40 mm, drenable y autoadhesiva. Pack de no más de 30 unidades, cajas de no más de 50 packs. R4 ABLE (BIL.AT.1P.40): bolsa de ileostomía pediátrica con desagote, transparente, de 1 pieza, aro recortable de 15 a 40 mm, con filtro. Llega a 40 mm recortando. No declara el adhesivo (Karaya o hidrocoloide) ni el empaque, y es pediátrica (el pliego no dice adulto ni pediátrico). Competencia, toda convexa y con aro recortable que no llega a 39-41 mm: Tomarchio (Convatec 423626, 10 a 33 mm), Sedesa (Coloplast Sensura Mio 164460, 15 a 33 mm), Asar Farma (Coloplast 16446, 15 a 33 mm, caja x10) y Poggi (Coloplast convexidad profunda, 15 a 35 mm). Va como obs. por medida, sin (obj). Ninguno declara origen en el cuadro: no se asume importado. Resultado R4: gana ABLE $1.880. Le siguen Tomarchio $20.538,61, Sedesa $25.673,10, Asar Farma $29.628,96 y Poggi $34.368. Monto ABLE: 900 × $1.880 = $1.692.000 (dashboard $1.691.997). Resto del cuadro (ABLE no cotiza): R1 Barraca Acher y Bioforum; R2 Cirugía Argentina; R3 Barraca Acher; R5 Poggi y Tomarchio. El archivo del cuadro llegó cortado en la columna 50 (termina en el precio de ABLE): si hubiera un oferente después de ABLE, no está incluido.",
+      "tabla": {
+        "oferentes": [
+          "ABLE S.A.",
+          "Sedesa",
+          "Poggi",
+          "Asar Farma",
+          "Tomarchio Hnos"
+        ],
+        "renglones": [
+          {
+            "reng": "4",
+            "cant": 900,
+            "desc": "Bolsa de Ileostomía pediatrica con desagote, transparente, de 1 pieza con aro recortable de 15 a 40mm (contiene filtro) - BIL.AT.1P.40",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 1880,
+                "marca": "ABLE",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Sedesa",
+                "precio": 25673.1,
+                "marca": "COLOPLAST Sensura Mio 164460 (obs. aro 15-33 mm ≠ pliego 39-41 mm)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Poggi",
+                "precio": 34368,
+                "marca": "COLOPLAST (obs. aro 15-35 mm ≠ pliego 39-41 mm)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Asar Farma",
+                "precio": 29628.96,
+                "marca": "COLOPLAST 16446 (obs. aro 15-33 mm ≠ pliego 39-41 mm)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Tomarchio Hnos",
+                "precio": 20538.61,
+                "marca": "CONVATEC 423626 (obs. aro 10-33 mm ≠ pliego 39-41 mm)",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          }
+        ],
+        "notas": "Hospital de CABA: sin empate técnico ni preferencia nacional, solo se marca el menor precio. Todos los precios con IVA incluido (el cuadro de BAC da un solo precio unitario en ARS por oferente). Armada desde el cuadro comparativo de BAC del proceso 439-1475-CDI26 (EX-2026-55474864- -GCABA-HBU, insumos para Dpto. Cirugía, Emergencias, Farmacia y Morgue), apertura 28/12/2026 10:00, y la oferta de ABLE (figura como Suturas Argentinas SRL). Sin pliego aparte: la oferta se cruzó contra la descripción del renglón 4 del cuadro. ABLE solo cotiza R4; en columnas van solo los que cotizan R4. R4 pliego: bolsa para ileostomía drenable, con abertura inferior con cierre, filtro para gases y aro de fijación autoadhesivo con goma Karaya o hidrocoloide. Diámetro interno de la boca de 39,00 a 41,00 mm. Modelo: de 40 mm, drenable y autoadhesiva. Pack de no más de 30 unidades, cajas de no más de 50 packs. R4 ABLE (BIL.AT.1P.40): bolsa de ileostomía pediátrica con desagote, transparente, de 1 pieza, aro recortable de 15 a 40 mm, con filtro. Llega a 40 mm recortando. No declara el adhesivo (Karaya o hidrocoloide) ni el empaque, y es pediátrica (el pliego no dice adulto ni pediátrico). Competencia, toda convexa y con aro recortable que no llega a 39-41 mm: Tomarchio (Convatec 423626, 10 a 33 mm), Sedesa (Coloplast Sensura Mio 164460, 15 a 33 mm), Asar Farma (Coloplast 16446, 15 a 33 mm, caja x10) y Poggi (Coloplast convexidad profunda, 15 a 35 mm). Va como obs. por medida, sin (obj). Ninguno declara origen en el cuadro: no se asume importado. Resultado R4: gana ABLE $1.880. Le siguen Tomarchio $20.538,61, Sedesa $25.673,10, Asar Farma $29.628,96 y Poggi $34.368. Monto ABLE: 900 × $1.880 = $1.692.000 (dashboard $1.691.997). Resto del cuadro (ABLE no cotiza): R1 Barraca Acher y Bioforum; R2 Cirugía Argentina; R3 Barraca Acher; R5 Poggi y Tomarchio. El archivo del cuadro llegó cortado en la columna 50 (termina en el precio de ABLE): si hubiera un oferente después de ABLE, no está incluido."
+      },
       "preadj_fecha": "",
       "preadj_empate_ok": "",
       "preadj_pref_ok": "",
-      "renglones_preadj": null,
       "gestion_pre": "",
       "gestion_pre_resultado": "",
-      "gestion_post": "",
-      "gestion_post_resultado": "",
       "adj_recibida": false,
       "adj_fecha": "",
       "adj_monto_able": 0,
       "adj_resumen": "",
       "adj_alertas": "",
       "adj_tiene_alerta": false,
+      "gestion_post": "",
+      "gestion_post_resultado": "",
       "oc": "Pendiente",
       "oc_fecha": "",
       "oc_alertas": "",
-      "adelanto": false,
-      "adelanto_monto": 0,
-      "adelanto_total_preadj": 0,
-      "adelanto_obs": "",
-      "gestion_manual": false,
-      "gestion_manual_nota": "",
-      "ampliaciones": [],
-      "tabla": null,
-      "id": 642,
-      "entidad": "Htal Udaondo",
-      "nro": "CD 439-1475",
-      "tipo": "Directa",
-      "fecha": "2026-12-28",
-      "monto": 1691997,
-      "mayor": "No",
-      "zona": "Zona Norte",
-      "agente": "Diego",
-      "etapa": "Pendiente",
-      "empate": "",
-      "pref": "",
-      "obs": "",
       "creado": "2026-12-21T13:18:09.109Z"
     },
     {
