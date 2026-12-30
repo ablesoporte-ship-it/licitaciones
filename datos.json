@@ -212456,45 +212456,94 @@
       "creado": "2026-12-16T14:19:09.057Z"
     },
     {
+      "id": 606,
+      "entidad": "H.Z.E.R. El Dique",
+      "nro": "PA 4",
+      "tipo": "Procedimiento Abreviado",
+      "fecha": "2026-12-18",
+      "monto": 15502500,
+      "mayor": "Sí",
+      "zona": "Zona Sur",
+      "agente": "Noe",
+      "etapa": "Comparativa",
+      "empate": "No",
+      "pref": "No",
+      "obs": "Todos los precios con IVA incluido. ABLE con $795 (SMS 30), el precio que toma el cuadro del hospital como oferta original; la base SP 30 $685 y la ALT 2 SP 20 $600 de la carta no figuran en el cuadro. Cruce con el Anexo III: el R2 pide camisolín TNT SMS 30 g/m², manga larga, puño elastizado; ABLE cumple. Martorani cotiza SMS 22 grs: (obj) por gramaje. Resultado: Martorani $768,80 (obj) queda abajo de ABLE (+3,41%); sin el (obj) gana Martorani. Descontando a Martorani, gana ABLE vs Pharma Center $884 y Euro Swiss $1.314. El hospital pidió mejora de precio del R2 (mail del 29/12, 72 hs). Monto ABLE $15.502.500. Zona Sur / Noé.",
+      "tabla": {
+        "oferentes": [
+          "ABLE S.A.",
+          "Droguería Martorani",
+          "Pharma Center",
+          "Euro Swiss"
+        ],
+        "renglones": [
+          {
+            "reng": "2",
+            "cant": 19500,
+            "desc": "Camisolín no estéril, hemorrepelente, tela SMS de 30 grs, descartable, desde cuello hasta debajo de las rodillas, manga larga, c/tiras de ajuste en cuello y cintura, con puños de elástico ajustables en muñeca - marca ArgentCare",
+            "es_alt": false,
+            "celdas": [
+              {
+                "oferente": "ABLE S.A.",
+                "precio": 795,
+                "marca": "CN.SMS.120.EL.30.A - ArgentCare",
+                "bg_precio": "verde",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Droguería Martorani",
+                "precio": 768.8,
+                "marca": "PEMED (obj) SMS 22 grs ≠ 30 g/m² del pliego",
+                "bg_precio": "obj",
+                "bg_marca": "",
+                "obj": true
+              },
+              {
+                "oferente": "Pharma Center",
+                "precio": 884,
+                "marca": "DPC",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              },
+              {
+                "oferente": "Euro Swiss",
+                "precio": 1314,
+                "marca": "Kratec - 30 grs",
+                "bg_precio": "",
+                "bg_marca": "",
+                "obj": false
+              }
+            ]
+          }
+        ],
+        "notas": "Todos los precios con IVA incluido. ABLE con $795 (SMS 30), el precio que toma el cuadro del hospital como oferta original; la base SP 30 $685 y la ALT 2 SP 20 $600 de la carta no figuran en el cuadro. Cruce con el Anexo III: el R2 pide camisolín TNT SMS 30 g/m², manga larga, puño elastizado; ABLE cumple. Martorani cotiza SMS 22 grs: (obj) por gramaje. Resultado: Martorani $768,80 (obj) queda abajo de ABLE (+3,41%); sin el (obj) gana Martorani. Descontando a Martorani, gana ABLE vs Pharma Center $884 y Euro Swiss $1.314. El hospital pidió mejora de precio del R2 (mail del 29/12, 72 hs). Monto ABLE $15.502.500. Zona Sur / Noé."
+      },
       "preadj_fecha": "",
       "preadj_empate_ok": "",
       "preadj_pref_ok": "",
-      "renglones_preadj": null,
       "gestion_pre": "",
       "gestion_pre_resultado": "",
-      "gestion_post": "",
-      "gestion_post_resultado": "",
       "adj_recibida": false,
       "adj_fecha": "",
       "adj_monto_able": 0,
       "adj_resumen": "",
       "adj_alertas": "",
       "adj_tiene_alerta": false,
+      "gestion_post": "",
+      "gestion_post_resultado": "",
       "oc": "Pendiente",
       "oc_fecha": "",
       "oc_alertas": "",
+      "creado": "2026-12-16T14:19:09.141Z",
+      "gestion_manual": false,
+      "gestion_manual_nota": "",
       "adelanto": false,
       "adelanto_monto": 0,
       "adelanto_total_preadj": 0,
       "adelanto_obs": "",
-      "gestion_manual": false,
-      "gestion_manual_nota": "",
-      "ampliaciones": [],
-      "tabla": null,
-      "id": 606,
-      "entidad": "H.Z.E.R. El Dique",
-      "nro": "PA 4",
-      "tipo": "Procedimiento Abreviado",
-      "fecha": "2026-12-18",
-      "monto": 13357500,
-      "mayor": "Sí",
-      "zona": "Zona Sur",
-      "agente": "Noe",
-      "etapa": "Pendiente",
-      "empate": "",
-      "pref": "",
-      "obs": "",
-      "creado": "2026-12-16T14:19:09.141Z"
+      "ampliaciones": []
     },
     {
       "preadj_fecha": "",
@@ -243053,7 +243102,46 @@
       "oc_fecha": "",
       "oc_alertas": "",
       "creado": "2026-12-29T14:42:59.948Z"
+    },
+    {
+      "id": 700,
+      "entidad": "Htal Fiorito",
+      "nro": "LP 13",
+      "tipo": "Privada",
+      "fecha": "2027-01-07",
+      "monto": 25830250,
+      "mayor": "Sí",
+      "zona": "Zona Sur",
+      "agente": "Noe",
+      "etapa": "Pendiente",
+      "empate": "",
+      "pref": "",
+      "obs": "",
+      "preadj_fecha": "",
+      "preadj_empate_ok": "",
+      "preadj_pref_ok": "",
+      "gestion_pre": "",
+      "gestion_pre_resultado": "",
+      "adj_recibida": false,
+      "adj_fecha": "",
+      "adj_monto_able": 0,
+      "adj_resumen": "",
+      "adj_alertas": "",
+      "adj_tiene_alerta": false,
+      "gestion_post": "",
+      "gestion_post_resultado": "",
+      "oc": "Pendiente",
+      "oc_fecha": "",
+      "oc_alertas": "",
+      "creado": "2026-12-30T11:00:53.421Z",
+      "gestion_manual": false,
+      "gestion_manual_nota": "",
+      "adelanto": false,
+      "adelanto_monto": 0,
+      "adelanto_total_preadj": 0,
+      "adelanto_obs": "",
+      "ampliaciones": []
     }
   ],
-  "nextId": 700
+  "nextId": 701
 }
